@@ -29,7 +29,7 @@
 
 ### Notes
 
-July 13-15, 2012, IN-Berlin hackerspace; earliest well-documented in-person bitcoin-specific hackathon; organized by Amir Taaki; Bitstamp + LocalBitcoins sponsored; jury: yossarian + attendees; 5 ranked winners per Taaki's post-event summary (1st: Offline transactions for BitcoinJ/Android, Andreas Schildbach + grazcoin; 2nd: Bitcoin Pong, genjix; 3rd: acceptbit.com, Jeremias Kangas + Stefan Thomas; 4th: BitcoinJ Multisig, yellowhat + PK; 5th: Double-spend monitor, genjix); extras mentioned in summary: Mike Hearn's Bitcoin-autosave, Live-calculator by genjix, Bitcoin Mages, Embed block message by genjix; announcement thread [bitcointalk.org/index.php?topic=87760.0](https://bitcointalk.org/index.php?topic=87760.0); event video at [youtube.com/watch?v=EQ2rb4pHH1g](https://www.youtube.com/watch?v=EQ2rb4pHH1g); deep scrape pending (5-cap)
+July 13-15, 2012, IN-Berlin hackerspace; earliest well-documented in-person bitcoin-specific hackathon; organized by Amir Taaki; Bitstamp + LocalBitcoins sponsored; jury: yossarian + attendees; 5 ranked winners per Taaki's post-event summary (1st: Offline transactions for BitcoinJ/Android, Andreas Schildbach + grazcoin; 2nd: Bitcoin Pong, genjix; 3rd: acceptbit.com, Jeremias Kangas + Stefan Thomas; 4th: BitcoinJ Multisig, yellowhat + PK; 5th: Double-spend monitor, genjix); extras mentioned in summary: Mike Hearn's Bitcoin-autosave, Live-calculator by genjix, Bitcoin Mages, Embed block message by genjix; announcement thread [bitcointalk.org/index.php?topic=87760.0](https://bitcointalk.org/index.php?topic=87760.0); event video at [youtube.com/watch?v=EQ2rb4pHH1g](https://www.youtube.com/watch?v=EQ2rb4pHH1g); deep analysis pending
 
 ### Sources
 

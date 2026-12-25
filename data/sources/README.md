@@ -1,6 +1,6 @@
 # Sources
 
-118 per-hackathon canonical files. Each `.md` is one bitcoin-themed hackathon (or buildathon, grant cohort, makeathon). The slug is the filename and includes the year (e.g. `berlin-bitcoin-2012.md`).
+121 per-hackathon canonical files. Each `.md` is one bitcoin-themed hackathon (or buildathon, grant cohort, makeathon). The slug is the filename and includes the year (e.g. `berlin-bitcoin-2012.md`).
 
 These provide the per-event metadata that products reference via their `hackathon_slug` field.
 
