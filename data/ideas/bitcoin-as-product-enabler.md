@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | slug | bitcoin-as-product-enabler |
-| idea | Use instant permissionless value transfer to unlock new product categories or improve existing ones. |
+| idea | Use instant payments over Lightning to unlock new kinds of product. |
 | card_body | A bitcoin payment over Lightning settles in seconds. Forums, social apps and paid APIs use that to power a feature, and other kinds of app can too. What new product experiences can you build that use instant permissionless value transfer over Lightning as an enabler, not the main feature? |
 | body | A bitcoin payment over Lightning settles in seconds. [Stacker News](https://stacker.news/faq) builds a forum on that: posts and comments cost a small fee and earn sats from other users. Nostr clients use [zaps](https://github.com/nostr-protocol/nips/blob/master/57.md), Lightning payments between users, as tips. The [Lightning HTTP 402 Protocol](https://docs.lightning.engineering/the-lightning-network/l402) lets a service charge for API calls. What new product experiences can you build that use instant permissionless value transfer over Lightning as an enabler, not the main feature? |
 | category | reach |

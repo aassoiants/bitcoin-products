@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | slug | learn-by-doing |
-| idea | Give newcomers an end-to-end bitcoin learning flow from first click to confident self-custody. |
+| idea | Teach a newcomer self custody by having them do it with real sats, one guided step at a time. |
 | card_body | Bitcoin newcomers learn by piecing tools together. Each option covers a meaningful slice. Some order their own courses by level, but the route from one maker's material to the next is left to the learner. Give a newcomer one hands-on arc from first click to confident self custody. |
 | body | Bitcoin newcomers learn by piecing tools together: [Anders Brownworth's blockchain demo](https://andersbrownworth.com/blockchain) for how hashes link blocks, [Learn Me A Bitcoin](https://learnmeabitcoin.com/) for mechanics, [My First Bitcoin](https://myfirstbitcoin.org/) for an open source curriculum that local educators teach, [Plan ₿ Academy](https://planb.network/) and [Saylor University](https://learn.saylor.org/) for courses, and [BTC Sessions](https://www.youtube.com/@BTCSessions) for video walkthroughs. Each covers a meaningful slice. Plan ₿ Academy orders its courses by level, but the route from one maker's material to the next is left to the learner. Give a newcomer one hands-on arc from first click to confident self custody. |
 | category | visibility |

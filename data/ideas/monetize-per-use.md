@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | slug | monetize-per-use |
-| idea | Monetize per-use content or services via bitcoin micropayments. |
+| idea | Charge per use for content or services in bitcoin, with no payment backend to run. |
 | card_body | Creators want to charge for one article or song without asking readers to commit to a monthly subscription. Tipping flows exist but don't gate content. Build the per-use paywall creators and AI services can drop in with no payment backend to run. |
 | body | Most creator monetization comes through subscriptions. Substack asks readers to commit to a monthly fee, even if they only want one article. Nostr zaps let readers tip a creator per post, but tipping isn't a paywall: the reader gets the content for free either way. A creator (or AI service) who wants to charge for one specific piece has places to start: the [Lightning Publisher](https://github.com/getAlby/lightning-publisher-wordpress) plugin from Alby puts a paywall on a WordPress post, and [Aperture](https://github.com/lightninglabs/aperture) is a reverse proxy for Lightning HTTP 402 (L402) that charges for an API per request or per prepaid bundle. One needs a WordPress site, the other a proxy to operate. Build the paywall that drops into any page or API with no payment backend to run. |
 | category | commerce |

@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | slug | cross-border-remittance |
-| idea | Skip remittance fees when sending money across borders. |
+| idea | Cut remittance fees when sending money across borders. |
 | card_body | Sending money home still costs several percent on many corridors. Bitcoin and Lightning can route around the bank rails, but the map is a patchwork. Pick an underserved corridor or turn a receive-side rail into a sender product. |
 | body | Remittance is a daily lifeline; the cost varies wildly by corridor. Wise advertises sending fees that start under 1%, but many other corridors cost several times that, mobile money (M-Pesa, MTN MoMo) included. Bitcoin and Lightning can route around the bank rails. [Strike](https://strike.me) sends to about a dozen countries across Africa, Latin America and the Philippines, but not from Europe or the UK; [Bitnob](https://bitnob.com) offers businesses payouts across borders and an API; [Tando](https://tando.me) lands Lightning on M-Pesa; [Machankura](https://8333.mobi) brings Lightning to any phone through dial codes. The map is a patchwork. Pick an underserved corridor (EU to Africa, Gulf to South Asia), widen an existing service, or turn a receive-side rail into a complete sender product. |
 | category | reach |

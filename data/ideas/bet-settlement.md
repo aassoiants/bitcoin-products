@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | slug | bet-settlement |
-| idea | Settle a real-world bet or condition on-chain without a house. |
+| idea | Settle a bet between friends in bitcoin without a house holding the stakes. |
 | card_body | Friends settle bets on sports, elections, and weather every day. In bitcoin that often means trusting a sportsbook to hold the stakes or rolling your own Discreet Log Contract setup. The contract rails exist, but every bet needs an oracle to sign the outcome. Ship the consumer product. |
 | body | Friends settle bets on sports, elections, and weather every day. In bitcoin, that often means trusting a sportsbook to hold the stakes or building your own Discreet Log Contract (DLC) setup. [Thunderpick](https://thunderpick.io/) and its peers take custody. [Polymarket](https://polymarket.com/) proved prediction markets under self custody work at scale, but on Polygon with a token backed by USDC, not bitcoin. DLC Markets brought DLCs to institutional derivatives. [dlcdevkit](https://github.com/bennyhodl/dlcdevkit) is one developer toolkit, and it credits [rust-dlc](https://github.com/p2pderivatives/rust-dlc) as the original implementation. Atomic Finance shipped a consumer DLC app, since wound down. [Son of Liberty](https://web.archive.org/web/20251212070448/https://benschroth.com/blog/dlcdevkit-beyond/) was announced as a DLC app built on dlcdevkit for Umbrel and Start9 users. The contract rails exist, but every bet needs an oracle to sign the outcome. There's room for a consumer-friendly take. |
 | category | commerce |

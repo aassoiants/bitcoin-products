@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | slug | lightning-on-the-web |
-| idea | Pay or accept Lightning on a webpage without installing anything. |
+| idea | Let a first time visitor pay over Lightning without leaving the page. |
 | card_body | Visitors land on pages that ask for sats and bounce when the page wants a connected wallet, which often means installing an extension or copying connection strings. Scanning or copying the invoice into a wallet works too, but it hands the payment to an app outside the page. The primitives exist piece by piece. Pick one step that sends a visitor off the page and ship the version that keeps them on it. |
 | body | Visitors land on pages that ask for sats and bounce when the page wants a connected wallet, which often means installing an extension or copying connection strings. Scanning or copying the invoice into a wallet works too, but it hands the payment to an app outside the page. [Bitcoin Connect](https://github.com/getAlby/bitcoin-connect) ships the visitor-side connection for Nostr Wallet Connect wallets, the Alby extension and LNbits, among others, [BTCPay Server](https://btcpayserver.org) handles the merchant accept side, and [Lightning Address](https://lightningaddress.com/) turns username@domain into a paste-anywhere identifier. Each one serves a visitor who arrives with a wallet. Ship the flow that takes a first time visitor from landing to paid without leaving the page. |
 | category | reach |

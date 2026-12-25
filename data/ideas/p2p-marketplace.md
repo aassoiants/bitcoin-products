@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | slug | p2p-marketplace |
-| idea | Run a peer-to-peer bitcoin marketplace without a centralized merchant account. |
+| idea | Run a peer-to-peer bitcoin marketplace without a central operator. |
 | card_body | A bitcoin marketplace needs listings, reputation, escrow, and decentralized hosting. One early attempt was centralized and got shut down, and another dropped the central operator, ran out of funding, and restarted as an alpha. The primitives exist as separate pieces. Assemble them into a marketplace that resists shutdown. |
 | body | Silk Road ran the first bitcoin marketplace at scale, with thousands of sellers, search, reviews, and escrow. It was centralized, and the FBI shut it down. [OpenBazaar](https://openbazaar.org) tried to port that shape without a central operator, ran out of funding, and restarted as an alpha with escrow on test networks. [Plebeian Market](https://plebeian.market) ships a self-hostable Nostr marketplace with Lightning checkout, but no escrow or reputation layer. [Scrow](https://github.com/storopoli/scrow) (archived) built collaborative custody escrow, a multisig that buyer and seller sign with their Nostr keys, with an optional third party for disputes. The pieces exist. Add your angle to a marketplace that resists shutdown. |
 | category | commerce |

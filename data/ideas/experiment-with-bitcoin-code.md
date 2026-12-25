@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | slug | experiment-with-bitcoin-code |
-| idea | Build a way to experiment with bitcoin/L2 code or networks without touching mainnet. |
+| idea | Build a way to experiment with bitcoin or layer 2 code or networks without touching mainnet. |
 | card_body | Builders working on a new bitcoin or layer 2 protocol often roll their own regtest setup or stand up a custom signet. Lightning has a one-click regtest network with a graphical interface (GUI). For Cashu, Fedimint, Ark, and statechains, the setups we have seen run from the command line. Ship the GUI for one of those layers. |
 | body | Polar gives Lightning developers a one-click regtest network. It opens channels and pays invoices across LND, Core Lightning and Eclair nodes, and handles Taproot Assets. For Cashu, Fedimint, Ark, and statechains the setups we have seen run from the command line: [Nigiri](https://github.com/vulpemventures/nigiri) starts Ark beside a regtest bitcoin node with one flag, and the others come as docker scripts and shell demos. At the base layer, [btcdeb](https://github.com/bitcoin-core/btcdeb) steps through a script on the command line. Warnet handles network-scale experimentation for Bitcoin Core and Lightning research. Builders working on a new bitcoin or layer 2 protocol often roll their own regtest setup or stand up a custom signet. The shape exists. Build the one-click graphical interface for Cashu, Fedimint, Ark, or statechains. |
 | category | builder-tools |
