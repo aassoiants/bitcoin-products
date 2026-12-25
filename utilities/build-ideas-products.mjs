@@ -4,14 +4,16 @@
 // Reads data/ideas/*.md (canonical per-idea files) and emits a
 // `window.ideaProducts = {...}` JSON object inlined into site/ideas.html.
 //
-// Each per-idea .md has a `### Past products (...)` section with bullets:
-//   - ProductName (year, hackathon-slug, status, ...flags) — mechanism
+// Each per-idea .md has a `### Past products (N)` section with one bullet per product:
+//   - ProductName (year, hackathon-slug, status) — what it does
+//
+// Those bullets are written by a script from the product records, so the year,
+// event, status and description match the record. A product that only has a row
+// in the breadth catalog has no status in its bullet.
 //
 // Output shape per idea: { name, year, hack, status, mech }.
 // `hack` is the first hackathon-slug found in the bullet's parens.
-// `status` is 'alive' | 'dormant' | 'dead' | 'wound-down' | 'unknown'.
-// Multi-product bullets ("Foo, Bar (year, ...) — desc") emit one entry each
-// with the shared parens/mech.
+// `status` is 'alive' | 'dormant' | 'dead' | 'wound-down' | 'source-not-published' | 'unknown'.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -22,7 +24,7 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 const IDEAS_DIR = path.join(REPO_ROOT, 'data', 'ideas');
 const OUTPUT_HTML = path.join(REPO_ROOT, 'site', 'ideas.html');
 
-const KNOWN_STATUSES = new Set(['alive', 'dormant', 'dead', 'wound-down', 'wound down']);
+const KNOWN_STATUSES = new Set(['alive', 'dormant', 'dead', 'wound-down', 'wound down', 'source-not-published']);
 const HACK_SLUG_RE = /^[a-z][a-z0-9-]*-(?:20\d{2})(?:-[a-z]{3})?(?:\+[a-z][a-z0-9-]*-20\d{2}(?:-[a-z]{3})?)*$/;
 const YEAR_TOKEN_RE = /^(?:20\d{2})(?:[-+]20?\d{2}|\+)?(?:\+)?$/;
 
@@ -60,11 +62,10 @@ function parseBullet(line) {
       }
     }
     if (KNOWN_STATUSES.has(tl)) { status = tl.replace(' ', '-'); continue; }
-    if (/alive via canonical/i.test(t)) { status = 'alive'; continue; }
-    if (/^status as captured$/i.test(t)) { status = 'unknown'; continue; }
-    if (/^deeply analyzed|deep-scraped/i.test(t)) { deeplyAnalyzed = true; continue; }
-    // Anything else gets ignored gracefully (e.g. "Honorable Mentions", "1st Place")
+    // Anything else is ignored.
   }
+  // A bullet that states a status was written from a deep record.
+  deeplyAnalyzed = status !== 'unknown';
 
   // Slash-names ("Moneysocket / Costanza") are one product with alt-name — keep as
   // single entry. Comma-separated multi-product bullets are rare and would break
@@ -82,16 +83,14 @@ function parseIdeaFile(filepath) {
   const headerMatch = md.match(/^### Past products\s*\(([^)]*)\)/m);
   if (!headerMatch) return { slug, products: [] };
 
-  const meta = headerMatch[1];
-  if (/greenfield/i.test(meta)) return { slug, products: [] };
-
   const after = md.slice(headerMatch.index + headerMatch[0].length);
 
+  // An idea with no products in the archive carries one line that starts with "none".
   const bullets = after
     .split('\n')
     .filter(l => l.trim().startsWith('- '))
     .map(l => l.replace(/^\s*-\s*/, '').trim())
-    .filter(b => b && !/^none\s*\(greenfield\)$/i.test(b));
+    .filter(b => b && !/^none\b/i.test(b));
 
   const products = [];
   for (const b of bullets) {
@@ -115,7 +114,10 @@ function inlineIntoHtml(obj) {
   const json = JSON.stringify(obj, null, 4)
     .replace(/^/gm, '  ')          // indent the whole object 2 spaces
     .replace(/\n( {2})}/, '\n$1};') // close with semicolon
-    .replace(/^ {2}/, '');           // un-indent the leading {
+    .replace(/^ {2}/, '')            // un-indent the leading {
+    .replace(/</g, '\\u003c')        // keep the inline script safe from </script> in data
+    .replace(/\u2028/g, '\\u2028')
+    .replace(/\u2029/g, '\\u2029');
 
   // Match window.ideaProducts = { ... }; including trailing semicolon, balancing braces by lazy regex up to the closing };
   const pattern = /window\.ideaProducts\s*=\s*\{[\s\S]*?\n\s*\};/;

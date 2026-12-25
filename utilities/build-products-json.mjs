@@ -377,7 +377,11 @@ products.push(...stubs);
 
 products.sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
 
-const json = JSON.stringify(products, null, 2);
+// Escape < and the two line separators so data can never break out of the inline script.
+const json = JSON.stringify(products, null, 2)
+  .replace(/</g, '\\u003c')
+  .replace(/\u2028/g, '\\u2028')
+  .replace(/\u2029/g, '\\u2029');
 const html = fs.readFileSync(OUTPUT_HTML, 'utf8');
 const updated = html.replace(
   /const products = \[[\s\S]*?\];/,
