@@ -4,14 +4,14 @@
 |---|---|
 | slug | gen-z-bitcoin |
 | idea | Build something in bitcoin that Gen Z would actually use. |
-| card_body | Nothing in bitcoin is built for how Gen Z uses the internet. The interfaces, the language, the onboarding. What if you had to earn their attention first? |
-| body | Nothing in bitcoin is built for how Gen Z uses the internet. The interfaces, the language, the onboarding. What if you had to earn their attention first? For inspiration, check [skibidi.cash](https://skibidi.cash/). |
+| card_body | Gen Z has its own way of using the internet, and bitcoin products can be built around it. The interfaces, the language, the onboarding. What if you had to earn their attention first? |
+| body | Gen Z has its own way of using the internet, and bitcoin products can be built around it. The interfaces, the language, the onboarding. What if you had to earn their attention first? For inspiration, check the [archived skibidi.cash bounty page](https://web.archive.org/web/20260517154610/https://skibidi.cash/). |
 | category | reach |
 | archetype | build |
 | audiences | bitcoin-user,builder |
 | first_added | 2026-04-27 |
-| last_reviewed | 2026-04-27 |
+| last_reviewed | 2026-12-25 |
 
-### Past products (0, greenfield)
+### Past products (0)
 
-- none (greenfield)
+- none in the archive yet
