@@ -30,10 +30,10 @@ repo root/
 │       ├── products/                           the product archive
 │       │   ├── README.md                       schema + vocabulary docs
 │       │   ├── 0-masterlist.md                 977-row catalog (all scopes, all events)
-│       │   ├── nolooking.md                    76 deep entries
+│       │   ├── nolooking.md                    102 deep entries
 │       │   └── ...
 │       │
-│       └── sources/                            118 per-hackathon files
+│       └── sources/                            121 per-hackathon files
 │           ├── README.md                       schema + vocabulary docs
 │           ├── berlin-bitcoin-2012.md
 │           ├── lol-1-2022.md
@@ -69,13 +69,13 @@ Two layers in one folder.
 
 **Bulk index** (`0-masterlist.md`): 977 rows, one per submission across every event we've cataloged. Each row carries Name, Team, Tagline, Scope, Hackathons, Link, and a Deep flag. This is the raw inventory.
 
-**Deep entries** (`{slug}.md`): 76 files, one per deeply analyzed product. Rich schema (~20 fields including `description`, `status`, `awards`, `source_code`, `last_activity`, `hackathon_slug`).
+**Deep entries** (`{slug}.md`): 102 files, one per deeply analyzed product. Rich schema (~20 fields including `description`, `status`, `awards`, `source_code`, `last_activity`, `hackathon_slug`).
 
 Schema + scope vocabulary in [`data/products/README.md`](data/products/README.md).
 
 ### `data/sources/`: the hackathon registry
 
-118 files. Each is one canonical hackathon (or buildathon, grant cohort, makeathon). The slug includes the year (`berlin-bitcoin-2012`).
+121 files. Each is one canonical hackathon (or buildathon, grant cohort, makeathon). The slug includes the year (`berlin-bitcoin-2012`).
 
 Schema in [`data/sources/README.md`](data/sources/README.md). Key fields: `name`, `year`, `dates`, `organizer`, `type`, `gallery_url`, `products_indexed`, `products_deeply_analyzed`. Each file also carries a `### Notes` section (organizer / judge / sponsor / era flavor) and an auto-derived `### Products from this hackathon` cross-link list.
 
@@ -120,24 +120,24 @@ The numbers you'll see across the site and the data:
         the subset that passes the scope gate (rendered publicly)
         the rest: shitcoin, unclear, excluded, withdrawn (private record only)
 
- 76   deeply analyzed
+102   deeply analyzed
         have a per-product .md with full schema; rich modal card on the live site
 
-492   indexed but not deep
+515   indexed but not deep
         bitcoin-scope row in the masterlist, no per-product .md yet
         renders as a stub card with the dashed "indexed only" treatment
 
-568   total cards on /products.html
-        76 deep + 492 breadth (off by 1 from 569 due to a name-dedup at build time)
+617   total cards on /products.html
+        102 deep + 515 breadth (516 rows, less one duplicate name merged at build time)
 ```
 
 The hackathon side is simpler:
 
 ```
-118   per-hackathon files in data/sources/
+121   per-hackathon files in data/sources/
         the events we've cataloged at all, regardless of how many products surfaced
 
- ~50  events with at least one deep-scraped product
+  56  events with at least one deeply analyzed product
         the rest are registry-only or breadth-only
 ```
 
@@ -149,7 +149,7 @@ The hackathon side is simpler:
 |---|---|---|
 | `site/index.html` | landing page (manifesto, scoreboard, three teasers) | hardcoded numbers + 3-row teaser table linking to `/product/{slug}` |
 | `site/ideas.html` | 35 cards + filter + modal | cards hand-authored HTML; `window.ideaProducts` JS object built from `data/ideas/` past-products sections |
-| `site/products.html` | 568 cards + filter + modal | `const products = [...]` JSON inlined, built from `data/products/` (deep + masterlist), `data/ideas/` (for the ideas_matches field), `data/sources/` (for hackathon labels) |
+| `site/products.html` | 617 cards + filter + modal | `const products = [...]` JSON inlined, built from `data/products/` (deep + masterlist), `data/ideas/` (for the ideas_matches field), `data/sources/` (for hackathon labels) |
 | `site/404.html` | URL routing | regex rewrites `/idea/{slug}` → `/ideas.html#idea/{slug}`, `/product/{slug}` → `/products.html#product/{slug}` |
 | `site/og.png` | social preview image | shared across all three pages via og:image |
 | `site/CNAME` | custom domain | tells GitHub Pages to serve at `bitcoinproducts.xyz` |
@@ -161,9 +161,9 @@ The hackathon side is simpler:
 
 When someone opens `/products.html`:
 
-1. GitHub Pages serves the static `site/products.html` (all 568 products inlined as JSON).
-2. JS renders the 76 deep cards (default analysis filter is "deeply analyzed").
-3. User unticks the filter or adds "lightly analyzed" → 492 breadth cards render too.
+1. GitHub Pages serves the static `site/products.html` (all 617 products inlined as JSON).
+2. JS renders the 102 deep cards (default analysis filter is "deeply analyzed").
+3. User unticks the filter or adds "lightly analyzed" → 515 breadth cards render too.
 4. User clicks a card → modal opens with all schema fields from the inlined JSON.
 5. The modal's "ideas match" field shows links to `/idea/{slug}` for each idea this product addresses.
 6. Click → `/idea/{slug}` 404s → `site/404.html` rewrites to `/ideas.html#idea/{slug}` → ideas.html opens that idea's modal.

@@ -11,7 +11,7 @@ The bitcoin ecosystem's open problems are visible only to people already deep in
 We built bitcoinproducts.xyz to fix that. Two surfaces over one data layer:
 
 - **IDEAS.TXT** is 35 forward-looking ideas, each anchored in a decade of past attempts so you can see what's been tried and where the openings are.
-- **PRODUCTS.TXT** is 76 bitcoin products read end to end plus 492 indexed across 118 hackathons since 2012. Filterable by year, hackathon, status, category, spec, and more.
+- **PRODUCTS.TXT** is 102 bitcoin products read end to end plus 515 indexed across 121 hackathons since 2012. Filterable by year, hackathon, status, category, spec, and more.
 
 For motivated bitcoin builders picking their next project. For strategists mapping the arc. For researchers tracking who built what when. The archive collapses your search-cost from "scroll twelve dead galleries" to "open one page, filter, decide."
 
@@ -71,7 +71,7 @@ See [`data/ideas/wallet-less-recipient.md`](data/ideas/wallet-less-recipient.md)
 
 ### `data/products/`
 
-76 per-product canonical files. One `.md` per deeply analyzed product. The slug is the filename (no in-file field). Each file has these fields:
+102 per-product canonical files. One `.md` per deeply analyzed product. The slug is the filename (no in-file field). Each file has these fields:
 
 - **name**: the product's displayed name.
 - **year**: year of the hackathon submission. Comma-separated if multi-event.
@@ -98,7 +98,7 @@ See [`data/products/nolooking.md`](data/products/nolooking.md) for an example.
 
 ### `data/sources/`
 
-118 per-hackathon canonical files. One `.md` per hackathon. Each file has these fields:
+121 per-hackathon canonical files. One `.md` per hackathon. Each file has these fields:
 
 - **slug**: URL-safe identifier including the year (`berlin-bitcoin-2012`). Filename is `{slug}.md`.
 - **name**: display name as the organizer used.
@@ -125,7 +125,7 @@ See [`data/sources/berlin-bitcoin-2012.md`](data/sources/berlin-bitcoin-2012.md)
 
 ## Coming next
 
-- **Sources page** at [bitcoinproducts.xyz/sources.html](https://bitcoinproducts.xyz/sources.html). A filterable, searchable, sortable list of all 118 hackathons. Sort by year, organizer, type, count confidence, products indexed, products deeply analyzed. Built from [`data/sources/`](data/sources/).
+- **Sources page** at [bitcoinproducts.xyz/sources.html](https://bitcoinproducts.xyz/sources.html). A filterable, searchable, sortable list of all 121 hackathons. Sort by year, organizer, type, count confidence, products indexed, products deeply analyzed. Built from [`data/sources/`](data/sources/).
 - **Corpus expansion beyond hackathons.** The hackathon corpus is the starting point, not the ceiling. Bring in user-submitted products, VC-funded bitcoin companies, grant-funded products from organizations like HRF, Brink, Vinteum, Btrust, and other sources outside the hackathon track.
 - **Dashboard** at [bitcoinproducts.xyz/dashboard.html](https://bitcoinproducts.xyz/dashboard.html). A deep dive into bitcoin product history for strategists and researchers. How the space has shifted year by year, which problems got sustained attention, builder-recurrence patterns, alive-rates per category, era framing.
 - **Conversational interface over the archive.** Ask the data in plain English: "what bitcoin payment ideas have been tried, and which products are still alive?", "which builders shipped multiple products across years?", "what ideas have zero alive past attempts?" The per-idea, per-product, and per-hackathon files become a queryable knowledge base for builders deciding what to ship next.
