@@ -858,246 +858,246 @@
   <div class="board">
     <div class="dare" data-tags="build" data-category="reach" data-audience="bitcoin-user,newcomer" id="wallet-less-recipient">
       <h2>Pay someone who doesn't have a wallet yet.</h2>
-      <p class="card-summary">Bitcoin users want to send sats to friends, family, or gig workers who haven't set up a wallet yet. Today's claim link flows are custodial, regional, or wound down. Widen the geography, make it non-custodial, or ship the next version.</p>
-      <p class="card-full">Bitcoin users want to send sats to friends, family, or gig workers who haven't set up a wallet yet. Hackathon builders have attempted this many times: social-graph friend-loans, mobile proximity transfer, merchant-pushed loyalty rewards, LNURL claim pages. <a href="https://river.com/river-link" target="_blank" rel="noopener">River Link</a> generates a custodial claim link redeemable to any wallet (US-only). <a href="https://mutinywallet.com" target="_blank" rel="noopener">Mutiny Wallet</a> offered gift links with a temp web wallet but has since wound down. Cash App dropped $Cashtag bitcoin transfers. Widen the geography, make it non-custodial, or ship the next version.</p>
+      <p class="card-summary">Bitcoin users want to send sats to friends, family, or gig workers who haven't set up a wallet yet. Many claim link flows rely on third party custody, are regional, or have wound down. Widen the geography, move the claim to self custody, or ship the next version.</p>
+      <p class="card-full">Bitcoin users want to send sats to friends, family, or gig workers who haven't set up a wallet yet. Hackathon builders have attempted this many times: social-graph friend-loans, mobile proximity transfer, merchant-pushed loyalty rewards, Lightning claim pages. <a href="https://support.river.com/hc/en-us/articles/50078837918867-What-is-River-Link" target="_blank" rel="noopener">River Link</a> generates a claim link, held in third party custody by River until claimed, that redeems to any wallet (the sender needs a US River account). <a href="https://github.com/MutinyWallet/mutiny-web" target="_blank" rel="noopener">Mutiny Wallet</a> offered gift links with a web wallet but has since wound down. Cash App dropped $Cashtag bitcoin transfers. Widen the geography, move the claim to self custody, or ship the next version.</p>
       <div class="tag-footer"><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="wire,build" data-category="reach" data-audience="bitcoin-user,newcomer" id="cross-border-remittance">
       <h2>Skip remittance fees when sending money across borders.</h2>
-      <p class="card-summary">Remittance fees hit 4-8% on mobile-money corridors. Bitcoin rails can route around them, but the map is a patchwork. Pick an underserved corridor or turn a receive-side rail into a sender product.</p>
-      <p class="card-full">Remittance is a daily lifeline; the cost varies wildly by corridor. Wise drove USD and EUR sub-1%, but mobile-money corridors (M-Pesa, Pix, MTN MoMo) run 4-8%. Bitcoin and Lightning can route around the bank rails. <a href="https://strike.me" target="_blank" rel="noopener">Strike</a> sends US outbound; <a href="https://bitnob.com" target="_blank" rel="noopener">Bitnob</a> covers African receive; <a href="https://tando.me" target="_blank" rel="noopener">Tando</a> lands Lightning on M-Pesa; <a href="https://8333.mobi" target="_blank" rel="noopener">Machankura</a> brings Lightning to USSD phones. The map is a patchwork. Pick an underserved corridor (EU to Africa, Gulf to South Asia), widen an existing service, or turn a receive-side rail into a complete sender product.</p>
+      <p class="card-summary">Sending money home still costs several percent on many corridors. Bitcoin and Lightning can route around the bank rails, but the map is a patchwork. Pick an underserved corridor or turn a receive-side rail into a sender product.</p>
+      <p class="card-full">Remittance is a daily lifeline; the cost varies wildly by corridor. Wise advertises sending fees that start under 1%, but many other corridors cost several times that, mobile money (M-Pesa, MTN MoMo) included. Bitcoin and Lightning can route around the bank rails. <a href="https://strike.me" target="_blank" rel="noopener">Strike</a> sends to about a dozen countries across Africa, Latin America and the Philippines, but not from Europe or the UK; <a href="https://bitnob.com" target="_blank" rel="noopener">Bitnob</a> offers businesses payouts across borders and an API; <a href="https://tando.me" target="_blank" rel="noopener">Tando</a> lands Lightning on M-Pesa; <a href="https://8333.mobi" target="_blank" rel="noopener">Machankura</a> brings Lightning to any phone through dial codes. The map is a patchwork. Pick an underserved corridor (EU to Africa, Gulf to South Asia), widen an existing service, or turn a receive-side rail into a complete sender product.</p>
       <div class="tag-footer"><span class="tag-oval wire">wire it up</span><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="build" data-category="reach" data-audience="bitcoin-user,builder" id="offline-bitcoin">
       <h2>Make bitcoin work when the internet isn't.</h2>
-      <p class="card-summary">Bitcoin assumes internet. Where a regime cuts the connection or bandwidth is patchy, payments stop. Ship the wallet-level primitive for offline transfer that other wallets can plug into.</p>
-      <p class="card-full">Lightning assumes internet. So does most of bitcoin's payment flow. Where a regime cuts the connection, or connectivity is patchy, payments stop. Bitcoin has seen Bluetooth offline transactions, SMS bridges, and mesh-network experiments. Bitchat (Jack Dorsey's offline mesh messaging) shows how big the design space is.</p>
+      <p class="card-summary">Most bitcoin payments assume internet. Where a regime cuts the connection or bandwidth is patchy, those payments stop. Ecash tokens can pass between phones offline, but the receiver cannot rule out a double spend until the mint is reachable. Take offline transfer further, in a form other wallets can plug into.</p>
+      <p class="card-full">Lightning assumes internet. So does most of bitcoin's payment flow. Where a regime cuts the connection, or connectivity is patchy, payments stop. Bitcoin has seen Bluetooth offline transactions, SMS bridges, and mesh-network experiments. <a href="https://github.com/permissionlesstech/bitchat" target="_blank" rel="noopener">Bitchat</a> (Jack Dorsey's messaging app, on a Bluetooth mesh offline and on Nostr over the internet, with an optional Cashu ecash wallet) shows how big the design space is. A <a href="https://github.com/cashubtc/nuts" target="_blank" rel="noopener">Cashu</a> token can change hands with no connection, and a receiver can check the mint's signature offline when the token carries the proof for it, but cannot rule out a double spend until the mint is reachable. What would an offline transfer piece that other wallets can plug into look like?</p>
       <div class="tag-footer"><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="wire" data-category="reach" data-audience="bitcoin-user,creator-merchant" id="lightning-on-the-web">
       <h2>Pay or accept Lightning on a webpage without installing anything.</h2>
-      <p class="card-summary">Visitors land on pages that ask for sats and bounce because connecting a wallet means installing an extension or copying connection strings. The primitives exist piece by piece. Pick the slice the ecosystem leaves open and ship the next layer.</p>
-      <p class="card-full">Visitors land on pages that ask for sats and bounce because connecting a wallet means installing an extension or copying connection strings. <a href="https://github.com/getAlby/bitcoin-connect" target="_blank" rel="noopener">Bitcoin Connect</a> ships the visitor-side connection for any NWC wallet, <a href="https://btcpayserver.org" target="_blank" rel="noopener">BTCPay Server</a> handles the merchant accept side, and <a href="https://lightningaddress.com/" target="_blank" rel="noopener">Lightning Address</a> turns username@domain into a paste-anywhere identifier. Pick the slice the ecosystem leaves open and ship the next layer of Lightning's web story.</p>
+      <p class="card-summary">Visitors land on pages that ask for sats and bounce when the page wants a connected wallet, which often means installing an extension or copying connection strings. Scanning or copying the invoice into a wallet works too, but it hands the payment to an app outside the page. The primitives exist piece by piece. Pick one step that sends a visitor off the page and ship the version that keeps them on it.</p>
+      <p class="card-full">Visitors land on pages that ask for sats and bounce when the page wants a connected wallet, which often means installing an extension or copying connection strings. Scanning or copying the invoice into a wallet works too, but it hands the payment to an app outside the page. <a href="https://github.com/getAlby/bitcoin-connect" target="_blank" rel="noopener">Bitcoin Connect</a> ships the visitor-side connection for Nostr Wallet Connect wallets, the Alby extension and LNbits, among others, <a href="https://btcpayserver.org" target="_blank" rel="noopener">BTCPay Server</a> handles the merchant accept side, and <a href="https://lightningaddress.com/" target="_blank" rel="noopener">Lightning Address</a> turns username@domain into a paste-anywhere identifier. Each one serves a visitor who arrives with a wallet. Ship the flow that takes a first time visitor from landing to paid without leaving the page.</p>
       <div class="tag-footer"><span class="tag-oval wire">wire it up</span></div>
     </div>
 
     <div class="dare" data-tags="build" data-category="reach" data-audience="bitcoin-user,builder" id="gen-z-bitcoin">
       <h2>Build something in bitcoin that Gen Z would actually use.</h2>
-      <p class="card-summary">Nothing in bitcoin is built for how Gen Z uses the internet. The interfaces, the language, the onboarding. What if you had to earn their attention first?</p>
-      <p class="card-full">Nothing in bitcoin is built for how Gen Z uses the internet. The interfaces, the language, the onboarding. What if you had to earn their attention first? For inspiration, check <a href="https://skibidi.cash/" target="_blank" rel="noopener">skibidi.cash</a>.</p>
+      <p class="card-summary">Gen Z has its own way of using the internet, and bitcoin products can be built around it. The interfaces, the language, the onboarding. What if you had to earn their attention first?</p>
+      <p class="card-full">Gen Z has its own way of using the internet, and bitcoin products can be built around it. The interfaces, the language, the onboarding. What if you had to earn their attention first? For inspiration, check the <a href="https://web.archive.org/web/20260517154610/https://skibidi.cash/" target="_blank" rel="noopener">archived skibidi.cash bounty page</a>.</p>
       <div class="tag-footer"><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="build" data-category="reach" data-audience="builder" id="bitcoin-as-product-enabler">
       <h2>Use instant permissionless value transfer to unlock new product categories or improve existing ones.</h2>
-      <p class="card-summary">Most apps that could use bitcoin don't know it yet. What new product experiences can you build that use instant permissionless value transfer as an enabler, not the main feature?</p>
-      <p class="card-full">Most apps that could use bitcoin don't know it yet. What new product experiences can you build that use instant permissionless value transfer as an enabler, not the main feature?</p>
+      <p class="card-summary">A bitcoin payment over Lightning settles in seconds. Forums, social apps and paid APIs use that to power a feature, and other kinds of app can too. What new product experiences can you build that use instant permissionless value transfer over Lightning as an enabler, not the main feature?</p>
+      <p class="card-full">A bitcoin payment over Lightning settles in seconds. <a href="https://stacker.news/faq" target="_blank" rel="noopener">Stacker News</a> builds a forum on that: posts and comments cost a small fee and earn sats from other users. Nostr clients use <a href="https://github.com/nostr-protocol/nips/blob/master/57.md" target="_blank" rel="noopener">zaps</a>, Lightning payments between users, as tips. The <a href="https://docs.lightning.engineering/the-lightning-network/l402" target="_blank" rel="noopener">Lightning HTTP 402 Protocol</a> lets a service charge for API calls. What new product experiences can you build that use instant permissionless value transfer over Lightning as an enabler, not the main feature?</p>
       <div class="tag-footer"><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="build" data-category="reach" data-audience="bitcoin-user,newcomer,creator-merchant" id="cash-bitcoin-kiosk">
       <h2>Swap cash and bitcoin at a kiosk that's cheap, private, and self-custodial.</h2>
-      <p class="card-summary">Bitcoin ATMs charge 7-25% and require Know Your Customer identity checks. That leaves cash-preferring buyers without a cheap, private, self-custodial option. Shave the fee, drop the identity-check floor, or launch in an underserved geography.</p>
-      <p class="card-full">Public bitcoin ATMs let anyone (first-time buyers, privacy-conscious holders, cash-preferring travelers) swap between cash and bitcoin at 7-25% fees, with Know Your Customer (KYC) the norm. The landscape is country-bound: <a href="https://bitcoindepot.com" target="_blank" rel="noopener">Bitcoin Depot</a>, <a href="https://coinflip.tech" target="_blank" rel="noopener">CoinFlip</a>, <a href="https://libertyx.com" target="_blank" rel="noopener">LibertyX</a> (US); <a href="https://bitcoinwell.com" target="_blank" rel="noopener">Bitcoin Well</a> (Canada); <a href="https://athenabitcoin.com" target="_blank" rel="noopener">Athena</a> (LatAm); <a href="https://satoshipoint.io" target="_blank" rel="noopener">SatoshiPoint</a> (UK). <a href="https://www.bytefederal.com" target="_blank" rel="noopener">Byte Federal</a> pairs a self-custody wallet. None ship a sub-percent, non-KYC-for-small-buys, layer-2-first (Lightning, Liquid, Cashu, or Fedimint), self-custody-by-default, meetup-scale kiosk. <a href="https://github.com/21isenough/LightningATM" target="_blank" rel="noopener">LightningATM</a> is the DIY precedent. Launch in an underserved geography, shave the fee, drop the KYC floor, or package the hardware.</p>
+      <p class="card-summary">Bitcoin teller machines often charge 7-25% and usually require Know Your Customer identity checks. That leaves room for a cheap, private, self-custodial kiosk. Shave the fee, drop the identity-check floor, or launch in an underserved geography.</p>
+      <p class="card-full">Public bitcoin automated teller machines (ATMs) let anyone (first-time buyers, privacy-conscious holders, cash-preferring travelers) swap between cash and bitcoin, often at 7-25% fees, with Know Your Customer (KYC) the norm. The operators are regional: <a href="https://coinflip.tech" target="_blank" rel="noopener">CoinFlip</a> (US and other countries); <a href="https://bitcoinwell.com" target="_blank" rel="noopener">Bitcoin Well</a> (Canada); <a href="https://athenabitcoin.com" target="_blank" rel="noopener">Athena</a> (US and Latin America). <a href="https://www.bytefederal.com" target="_blank" rel="noopener">Byte Federal</a> pairs a self-custody wallet. None of them ships a meetup scale kiosk that charges under one percent, skips KYC on small buys and pays out over Lightning to the buyer's own wallet. Liquid, Cashu or Fedimint payouts also fit, with a federation or mint holding the bitcoin. <a href="https://github.com/21isenough/LightningATM" target="_blank" rel="noopener">LightningATM</a> is the DIY precedent, and <a href="https://www.bleskomat.com/" target="_blank" rel="noopener">Bleskomat</a> sells offline Lightning ATMs with open source firmware. Launch in an underserved geography, shave the fee, or drop the KYC floor.</p>
       <div class="tag-footer"><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="wire,build" data-category="sovereignty" data-audience="bitcoin-user" id="advanced-custody">
       <h2>Make advanced custody usable without being a cryptographer.</h2>
-      <p class="card-summary">Advanced bitcoin custody uses multisig and timelocks to survive key loss. Today that means descriptor-fluent DIY tools, recurring white-glove subscriptions, or bundled hardware where a third party holds one of the keys. Build the version that's as easy as password managers, self-serve on recovery, and works with hardware people already own.</p>
-      <p class="card-full">Advanced custody uses multisig and miniscript timelocks to survive key loss while supporting inheritance. A DIY tier ships free (<a href="https://sparrowwallet.com/" target="_blank" rel="noopener">Sparrow</a>, <a href="https://specter.solutions/" target="_blank" rel="noopener">Specter</a>, <a href="https://wizardsardine.com/liana/" target="_blank" rel="noopener">Liana</a>, <a href="https://nunchuk.io/" target="_blank" rel="noopener">Nunchuk</a>, <a href="https://theya.us/" target="_blank" rel="noopener">Theya</a>) for users comfortable with descriptors and PSBTs. A white-glove tier charges recurring fees for expert setup and recovery (<a href="https://casa.io/" target="_blank" rel="noopener">Casa</a>, <a href="https://unchained.com/" target="_blank" rel="noopener">Unchained</a>, <a href="https://anchorwatch.com/" target="_blank" rel="noopener">Anchorwatch</a>, <a href="https://onrampbitcoin.com/" target="_blank" rel="noopener">Onramp</a>). <a href="https://bitkey.build/" target="_blank" rel="noopener">Bitkey</a> bundles 3-key multisig into hardware with no subscription, but only with its own hardware and with Block holding a key. Build the version that's password-manager-easy, self-serve on recovery, and works with hardware wallets people already own.</p>
+      <p class="card-summary">Advanced bitcoin custody uses multisig and timelocks to survive key loss. The options run from free wallets that leave setup and recovery to the user, to paid plans and bundled hardware where a third party holds a key. Build the version that's as easy as password managers, self-serve on recovery, and works with hardware people already own.</p>
+      <p class="card-full">Advanced custody uses multisig and miniscript timelocks to survive key loss while supporting inheritance. Free wallets leave setup and recovery to the user (<a href="https://sparrowwallet.com/" target="_blank" rel="noopener">Sparrow</a>, <a href="https://specter.solutions/" target="_blank" rel="noopener">Specter</a>, and the free editions of <a href="https://wizardsardine.com/liana/" target="_blank" rel="noopener">Liana</a> and <a href="https://nunchuk.io/" target="_blank" rel="noopener">Nunchuk</a>). Paid collaborative custody services charge recurring fees for assisted setup and recovery and hold part of the key set (<a href="https://casa.io/" target="_blank" rel="noopener">Casa</a>, <a href="https://unchained.com/" target="_blank" rel="noopener">Unchained</a>, <a href="https://anchorwatch.com/" target="_blank" rel="noopener">Anchorwatch</a>, Nunchuk's assisted plans). <a href="https://onrampbitcoin.com/" target="_blank" rel="noopener">Onramp</a> is third party custody across three institutions, and the client holds no key. <a href="https://bitkey.world/" target="_blank" rel="noopener">Bitkey</a> sells a 2-of-3 multisig with its own hardware: a phone key, a device key and a key on Bitkey's server. Liana already recovers by timelock, with no provider, on hardware people own. Build the version that is as easy as a password manager.</p>
       <div class="tag-footer"><span class="tag-oval wire">wire it up</span><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="wire,build" data-category="sovereignty" data-audience="bitcoin-user" id="usable-bitcoin-privacy">
       <h2>Ship bitcoin privacy tooling that a non-technical user can actually use.</h2>
-      <p class="card-summary">Privacy-conscious bitcoin holders want CoinJoin mixes, coin control, and transaction-graph breaks without opening a terminal. Today's tools are desktop-first or need a local node, and the coordinator layer narrowed after recent enforcement actions. Explore your own contribution to bitcoin privacy.</p>
-      <p class="card-full">Privacy-conscious bitcoin holders want CoinJoin mixes, coin control, and transaction-graph breaks without opening a terminal. <a href="https://wasabiwallet.io/" target="_blank" rel="noopener">Wasabi</a> runs WabiSabi CoinJoin rounds via GUI. <a href="https://sparrowwallet.com/" target="_blank" rel="noopener">Sparrow</a> ships coin control and PayJoin via desktop GUI. <a href="https://github.com/JoinMarket-Org/joinmarket-clientserver" target="_blank" rel="noopener">JoinMarket-Qt</a> needs a local Bitcoin Core node and manual configuration. Samourai Whirlpool shut down after a DOJ indictment; Wasabi's coordinator dissolved around the same time, leaving fewer coordinators in the layer. Explore your own contribution to bitcoin privacy.</p>
+      <p class="card-summary">Privacy-conscious bitcoin holders want CoinJoin mixes, coin control, and transaction-graph breaks without opening a terminal. CoinJoin tools mostly run on a desktop computer or a home node, and the coordinator layer changed after US enforcement actions. Explore your own contribution to bitcoin privacy.</p>
+      <p class="card-full">Privacy-conscious bitcoin holders want CoinJoin mixes, coin control, and transaction-graph breaks without opening a terminal. <a href="https://wasabiwallet.io/" target="_blank" rel="noopener">Wasabi</a> joins WabiSabi CoinJoin rounds from a graphical interface (GUI) once the user has found a coordinator and entered its address. <a href="https://sparrowwallet.com/" target="_blank" rel="noopener">Sparrow</a> ships coin control and can send PayJoin payments under Bitcoin Improvement Proposal 78 from a desktop GUI. <a href="https://github.com/joinmarket-ng/joinmarket-ng" target="_blank" rel="noopener">JoinMarket NG</a> is command line first, and its separate <a href="https://github.com/joinmarket-webui/jam" target="_blank" rel="noopener">Jam</a> web interface is packaged for home node systems such as Umbrel and Start9. Samourai's Whirlpool service shut down after a US Department of Justice indictment, and Wasabi's original coordinator stopped around the same time. Since then <a href="https://ashigaru.rs/" target="_blank" rel="noopener">Ashigaru</a> has released a Whirlpool fork with a terminal client, and independent WabiSabi coordinators run rounds. Explore your own contribution to bitcoin privacy.</p>
       <div class="tag-footer"><span class="tag-oval wire">wire it up</span><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="build,understand" data-category="sovereignty" data-audience="bitcoin-user" id="cost-of-spending">
       <h2>Tell people what it actually costs them to spend their bitcoin today.</h2>
-      <p class="card-summary">Most bitcoin holders have coins in multiple wallets with different cost bases. The tax simulation exists but is buried inside year-end tax software built for traders. Build the forward-looking spending tool: connect your wallets, see your basis, know before you tap.</p>
-      <p class="card-full">Most holders have coins in multiple wallets with different cost bases and no idea what the tax hit looks like if they spend right now. <a href="https://cointracking.info/" target="_blank" rel="noopener">CoinTracking</a> and <a href="https://koinly.io/" target="_blank" rel="noopener">Koinly</a> let you simulate a sale, but both are buried features in year-end tax software built for traders. Surface this before you tap, not during tax season. Connect your wallets, see your basis, know before you tap.</p>
+      <p class="card-summary">Many bitcoin holders bought at different prices over time and cannot say what gain a spend would trigger under their country's tax rules. The tax simulation exists but is buried inside year-end tax software built for traders. Build the forward-looking spending tool: connect your wallets, see your basis, know before you tap.</p>
+      <p class="card-full">Many holders bought at different prices over time, often across several wallets, and have no idea what tax hit a spend would trigger under their country's rules. <a href="https://cointracking.info/" target="_blank" rel="noopener">CoinTracking</a> and <a href="https://koinly.io/" target="_blank" rel="noopener">Koinly</a> let you simulate a sale, but both are buried features in year-end tax software built for traders. Surface this before you tap, not during tax season. Connect your wallets, see your basis, know before you tap.</p>
       <div class="tag-footer"><span class="tag-oval build">build a new thing</span><span class="tag-oval understand">help them understand</span></div>
     </div>
 
     <div class="dare" data-tags="build" data-category="sovereignty" data-audience="bitcoin-user,creator-merchant" id="local-bookkeeping">
       <h2>Build a bookkeeping program for bitcoin that keeps your data local.</h2>
-      <p class="card-summary">A bitcoin business needs double-entry accounting, satoshi precision, and invoicing in one tool. Today's options are partly open-source, closed hosted SaaS, or can't handle satoshi precision at all. Ship the fully open-source local-first accounting stack with invoicing built in.</p>
-      <p class="card-full"><a href="https://clams.tech/" target="_blank" rel="noopener">Clams</a> is the closest thing: double-entry accounting with on-chain and Lightning support, fiat multi-currency, and cost basis tracking as of V1 Beta. But it's not fully open source and has no invoicing. <a href="https://btcpayserver.org/" target="_blank" rel="noopener">BTCPay</a> stops at the accounting boundary. <a href="https://zaprite.com/" target="_blank" rel="noopener">Zaprite</a> has the best invoicing UX but it's closed-source SaaS. GnuCash can't handle satoshi precision.</p>
+      <p class="card-summary">A bitcoin business needs double-entry accounting, precision down to the millisatoshi, and invoicing in one tool. The nearest open source tools split the job: one keeps the books on your machine and issues no invoices, another issues invoices and leaves the books to other software. Ship the one that does both and keeps your data local.</p>
+      <p class="card-full"><a href="https://clams.tech/" target="_blank" rel="noopener">Clams</a> is the closest thing: double-entry accounting with on-chain and Lightning support, fiat multi-currency, and cost basis tracking. It is open source but has no invoicing. <a href="https://btcpayserver.org/" target="_blank" rel="noopener">BTCPay</a> is open source, runs on your own server and issues invoices, and it exports payment reports for books kept in other software. <a href="https://zaprite.com/" target="_blank" rel="noopener">Zaprite</a> offers invoicing and recurring invoices, but it's a closed source hosted service. GnuCash has no bitcoin currency built in, so tracking satoshis means setting bitcoin up by hand as a custom security or keeping the books in whole satoshis. Put the ledger and the invoice in one program that runs on your own machine.</p>
       <div class="tag-footer"><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="wire,build" data-category="sovereignty" data-audience="node-operator" id="node-operator-mempool-policy">
       <h2>Give bitcoin node operators policy control over their own mempool.</h2>
-      <p class="card-summary">Every bitcoin node operator has the right to choose which transactions their node relays. Exercising that right today means running a fork. Ship a plugin system, design policy profiles, and explain the consequences of these decisions.</p>
-      <p class="card-full">Every bitcoin node operator has the right to decide which valid transactions their node accepts and relays. That's policy, not consensus: the transactions stay valid on the network either way; the node just chooses what to propagate. bitcoin.conf exposes some policy: relay fees, a handful of standardness knobs like permitbaremultisig. But the policies operators actually argue over today, like filtering inscription-shaped witnesses or rejecting specific script patterns, aren't on that config surface. <a href="https://bitcoinknots.org/" target="_blank" rel="noopener">Bitcoin Knots</a> and Peter Todd's <a href="https://github.com/petertodd/bitcoin" target="_blank" rel="noopener">Libre Relay</a> exist as forks because new policy logic has to be patched into the codebase, not toggled in a config file. A <a href="https://delvingbitcoin.org/t/proposal-pluggable-filter-framework/2064" target="_blank" rel="noopener">Pluggable Filter Framework proposal</a> surfaced on Delving Bitcoin in October 2025 but is still discussion-stage. Pick up the proposal, ship a plugin system, design policy profiles that don't require running a fork, and explain the consequences of each policy choice.</p>
+      <p class="card-summary">Every bitcoin node operator has the right to choose which transactions their node relays. Going beyond a few built-in settings means running a fork. Ship a plugin system, design policy profiles, and explain the consequences of these decisions.</p>
+      <p class="card-full">Every bitcoin node operator has the right to decide which valid transactions their node accepts and relays. That's policy, not consensus: the transactions stay valid on the network either way; the node just chooses what to propagate. bitcoin.conf exposes some policy: relay fees, a handful of standardness knobs like <code>permitbaremultisig</code>. But the policies operators actually argue over, like filtering inscription-shaped witnesses or rejecting specific script patterns, aren't among Bitcoin Core's options. <a href="https://bitcoinknots.org/" target="_blank" rel="noopener">Bitcoin Knots</a> and Peter Todd's <a href="https://github.com/petertodd/bitcoin" target="_blank" rel="noopener">Libre Relay</a> (the libre-relay branches of that repository) exist as forks because new policy logic has to be patched into the code. Knots then offers its filters as options such as <code>rejectparasites</code>, but only inside the fork. A <a href="https://delvingbitcoin.org/t/proposal-pluggable-filter-framework/2064" target="_blank" rel="noopener">Pluggable Filter Framework proposal</a> on Delving Bitcoin sets out a design without code, and a draft <a href="https://github.com/bitcoinknots/bitcoin/pull/119" target="_blank" rel="noopener">Lua filter pull request</a> takes a similar route inside Knots. Pick up the proposal, ship a plugin system, design policy profiles that don't require running a fork, and explain the consequences of each policy choice.</p>
       <div class="tag-footer"><span class="tag-oval wire">wire it up</span><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="wire,build" data-category="sovereignty" data-audience="node-operator" id="lightning-channel-autopilot">
       <h2>Automate opening, closing, rebalancing, and fee-setting for Lightning channels.</h2>
-      <p class="card-summary">Lightning node operators make four decisions at once: which peers to open channels with, when to rebalance, what fees to charge, and when to close. Core Lightning has a daemon that stitches them together. LND (Lightning Network Daemon) doesn't. Port the pattern, or ship the LND-native autopilot.</p>
-      <p class="card-full">Lightning node operators make four liquidity decisions at once: which peers to open channels with, when to rebalance, what fees to charge, and when to close. <a href="https://github.com/alexbosworth/balanceofsatoshis" target="_blank" rel="noopener">Balance of Satoshis</a> and <a href="https://github.com/apotdevin/thunderhub" target="_blank" rel="noopener">Thunderhub</a> provide the levers manually on LND. <a href="https://github.com/accumulator/charge-lnd" target="_blank" rel="noopener">charge-lnd</a> sets fees by policy; <a href="https://github.com/lightninglabs/loop" target="_blank" rel="noopener">Loop</a> does on-chain swaps, <a href="https://github.com/ElementsProject/peerswap" target="_blank" rel="noopener">Peerswap</a> does peer-to-peer swaps. <a href="https://github.com/cryptosharks131/lndg" target="_blank" rel="noopener">LNDg</a> automates fees and rebalancing with a web UI but doesn't open or close channels. On CLN, <a href="https://github.com/ksedgwic/clboss" target="_blank" rel="noopener">clboss</a> already stitches open, rebalance, and fees together. Port the pattern to LND, build an LND-native autopilot, or orchestrate the existing LND tools into one integrated daemon.</p>
+      <p class="card-summary">Lightning node operators make four decisions at once: which peers to open channels with, when to rebalance, what fees to charge, and when to close. Core Lightning has a plugin that stitches opens, rebalancing, and fees together. LND (Lightning Network Daemon) ships an autopilot that only opens channels, and Lightning Terminal automates opens and fees beside it. Port the plugin's pattern, or build the LND autopilot that handles all four.</p>
+      <p class="card-full">Lightning node operators make four liquidity decisions at once: which peers to open channels with, when to rebalance, what fees to charge, and when to close. <a href="https://github.com/alexbosworth/balanceofsatoshis" target="_blank" rel="noopener">Balance of Satoshis</a> and <a href="https://github.com/apotdevin/thunderhub" target="_blank" rel="noopener">Thunderhub</a> provide the levers manually on Lightning Network Daemon (LND). LND's own autopilot only opens channels; <a href="https://docs.lightning.engineering/lightning-network-tools/lightning-terminal/autoopen" target="_blank" rel="noopener">Lightning Terminal</a> automates opens and fees. <a href="https://github.com/accumulator/charge-lnd" target="_blank" rel="noopener">charge-lnd</a> sets fees by policy; <a href="https://github.com/lightninglabs/loop" target="_blank" rel="noopener">Loop</a> swaps between channel balance and on-chain funds, by hand or on rules with Autoloop, <a href="https://github.com/ElementsProject/peerswap" target="_blank" rel="noopener">Peerswap</a> does peer-to-peer swaps but is being retired. <a href="https://github.com/cryptosharks131/lndg" target="_blank" rel="noopener">LNDg</a> automates fees and rebalancing with a web UI but doesn't open or close channels on its own. On Core Lightning, <a href="https://github.com/ksedgwic/clboss" target="_blank" rel="noopener">clboss</a> already stitches open, rebalance, and fees together. Port the pattern to LND, take LND's autopilot past opens, or orchestrate these tools into one daemon.</p>
       <div class="tag-footer"><span class="tag-oval wire">wire it up</span><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="wire,build" data-category="sovereignty" data-audience="custodian" id="proof-of-reserves">
       <h2>Prove bitcoin reserves without revealing UTXOs, ledgers, or per-customer balances.</h2>
-      <p class="card-summary">Bitcoin custodians must prove adequate reserves without revealing UTXOs, ledgers, or per-customer balances. Today's Merkle and zero-knowledge proofs rely on custodian infrastructure or auditor trust. Ship continuous proofs, customer-verifiable inclusion without audit trust, or make the proof on chain-verifiable.</p>
-      <p class="card-full">Bitcoin custodians must prove they hold adequate bitcoin reserves without revealing UTXOs, ledgers, or per-customer balances. <a href="https://www.kraken.com/proof-of-reserves" target="_blank" rel="noopener">Kraken</a> publishes Merkle-tree inclusion proofs with liability verification via an independent accountancy; <a href="https://www.binance.com/en/proof-of-reserves" target="_blank" rel="noopener">Binance</a> ships Merkle-tree proofs but omits liabilities. <a href="https://www.okx.com/proof-of-reserves" target="_blank" rel="noopener">OKX</a> uses zero-knowledge proofs to hide UTXOs and amounts while showing assets exceed liabilities; <a href="https://learn.backpack.exchange/articles/proof-of-reserves-at-backpack" target="_blank" rel="noopener">Backpack</a> publishes daily zero-knowledge proofs anyone can verify. All rely on custodian-controlled infrastructure or auditor trust. Ship continuous proofs, customer-verifiable inclusion without audit trust, or make the proof on-chain-verifiable.</p>
+      <p class="card-summary">Bitcoin custodians must prove adequate reserves without revealing unspent transaction outputs, ledgers, or per-customer balances. The Merkle and zero-knowledge proofs that exchanges publish cover what they owe customers. The reserve side tends to rest on addresses shown to the public or to an accountant. Build a reserve proof anyone can check against their own node without seeing which outputs the custodian holds.</p>
+      <p class="card-full">Bitcoin custodians must prove they hold adequate bitcoin reserves without revealing unspent transaction outputs, ledgers, or per-customer balances. <a href="https://www.kraken.com/proof-of-reserves" target="_blank" rel="noopener">Kraken</a> publishes Merkle-tree inclusion proofs with liability verification via an independent accountancy; <a href="https://www.binance.com/en/proof-of-reserves" target="_blank" rel="noopener">Binance</a> ships Merkle-tree and zero-knowledge proofs of customers' net balances. <a href="https://www.okx.com/proof-of-reserves" target="_blank" rel="noopener">OKX</a> uses zero-knowledge proofs to hide individual customer balances while showing reserves exceed liabilities, and publishes its wallet addresses; <a href="https://learn.backpack.exchange/articles/proof-of-reserves-at-backpack" target="_blank" rel="noopener">Backpack</a> publishes daily zero-knowledge proofs anyone can verify. These proofs cover what a custodian owes its customers. On the reserve side, Kraken gives an accountant signatures for its addresses and OKX publishes its addresses. Ship a reserve proof that anyone can check against their own node, without the custodian revealing which outputs it holds.</p>
       <div class="tag-footer"><span class="tag-oval wire">wire it up</span><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="wire,build" data-category="visibility" data-audience="bitcoin-user,node-operator" id="network-observability">
       <h2>See what's actually happening on the bitcoin network.</h2>
-      <p class="card-summary">Analysts and node operators want real-time visibility into mempool, forks, fee dynamics, propagation, and double-spend conflicts. Each surface has a specialist tool. No unified observatory covers them together. Build it, cover an uncovered layer, or ship an open cross-tool feed.</p>
-      <p class="card-full">Analysts, researchers, and node operators want real-time visibility into bitcoin network activity across mempool, forks, fee dynamics, propagation, and double-spend conflicts. Each surface has a specialist tool: <a href="https://mempool.space/" target="_blank" rel="noopener">mempool.space</a> for mempool and fees, <a href="https://forkmonitor.info/" target="_blank" rel="noopener">forkmonitor.info</a> for consensus anomalies, <a href="https://bitnodes.io/" target="_blank" rel="noopener">Bitnodes</a> for node census. No unified observatory covers them together, and new layers keep appearing. Ship the unified bitcoin network observatory, cover an uncovered layer, or build the open cross-tool feed anyone can subscribe to.</p>
+      <p class="card-summary">Analysts and node operators want real-time visibility into mempool, forks, fee dynamics, propagation, and double-spend conflicts. Separate services each cover part of that on their own data. Join them in one observatory, or ship an open feed anyone can subscribe to.</p>
+      <p class="card-full">Analysts, researchers, and node operators want real-time visibility into bitcoin network activity across mempool, forks, fee dynamics, propagation, and double-spend conflicts. <a href="https://mempool.space/" target="_blank" rel="noopener">mempool.space</a> covers several at once: mempool, fees, replacements, block audits, mining pools and Lightning. <a href="https://forkmonitor.info/" target="_blank" rel="noopener">forkmonitor.info</a> tracks forks and how quickly each of its nodes sees a new chain tip, <a href="https://bitnodes.io/" target="_blank" rel="noopener">Bitnodes</a> counts reachable nodes, and <a href="https://github.com/0xB10C/peer-observer" target="_blank" rel="noopener">peer-observer</a> watches for peer to peer anomalies from honeypot nodes. Each runs separately on its own data, so a view of the whole network means reading all four. Join them in one observatory, or build the open feed anyone can subscribe to.</p>
       <div class="tag-footer"><span class="tag-oval wire">wire it up</span><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="wire,build" data-category="visibility" data-audience="node-operator" id="node-activity-viewer">
       <h2>Show people what their bitcoin node is actually doing.</h2>
-      <p class="card-summary">Bitcoin Core proposed a showcase design for visualizing node activity. The design exists, so give it a go.</p>
-      <p class="card-full">Bitcoin Core proposed a <a href="https://bitcoincore.app/showcase/" target="_blank" rel="noopener">showcase design</a> for visualizing node activity. The design exists, so give it a go.</p>
+      <p class="card-summary">Bitcoin Core contributors and the Bitcoin Design Community published a showcase design for visualizing node activity. An experimental app builds it in the open, with preview builds for a test network only. Help finish it, or bring the same view to another node interface.</p>
+      <p class="card-full">Bitcoin Core contributors and the Bitcoin Design Community published a <a href="https://web.archive.org/web/20250328021831/https://bitcoincore.app/showcase/" target="_blank" rel="noopener">showcase design</a> for visualizing node activity. The <a href="https://bitcoincore.app/" target="_blank" rel="noopener">Bitcoin Core App</a> builds it as an experimental interface in the <a href="https://github.com/bitcoin-core/gui-qml" target="_blank" rel="noopener">bitcoin-core/gui-qml</a> repository, with preview builds for signet, a test network, that show block status and activity screens. The previews are not official Bitcoin Core releases. Help finish it there, or bring the same view to another node interface.</p>
       <div class="tag-footer"><span class="tag-oval wire">wire it up</span><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="understand" data-category="visibility" data-audience="newcomer" id="learn-by-doing">
       <h2>Give newcomers an end-to-end bitcoin learning flow from first click to confident self-custody.</h2>
-      <p class="card-summary">Bitcoin newcomers learn by piecing tools together. Each option covers a meaningful slice. None is designed to hand off to the next. Build the cohesive, hands-on learning arc from beginner to mastery.</p>
-      <p class="card-full">Bitcoin newcomers learn by piecing tools together: <a href="https://andersbrownworth.com/blockchain" target="_blank" rel="noopener">Anders Brownworth</a> for concepts, <a href="https://learnmeabitcoin.com/" target="_blank" rel="noopener">Learn Me A Bitcoin</a> for mechanics, <a href="https://myfirstbitcoin.io/" target="_blank" rel="noopener">Mi Primer Bitcoin</a> in 25+ languages, <a href="https://planb.network/" target="_blank" rel="noopener">Plan B Network</a>, <a href="https://learn.saylor.org/" target="_blank" rel="noopener">Saylor Academy</a>, and <a href="https://www.youtube.com/@BTCSessions" target="_blank" rel="noopener">BTC Sessions</a> for video walkthroughs. Each covers a meaningful slice. None is designed to hand off to the next. Mobile-native interactive is thin, and non-English-first options outside Spanish and Portuguese are limited. Build the cohesive, hands-on learning arc from beginner to mastery.</p>
+      <p class="card-summary">Bitcoin newcomers learn by piecing tools together. Each option covers a meaningful slice. Some order their own courses by level, but the route from one maker's material to the next is left to the learner. Give a newcomer one hands-on arc from first click to confident self custody.</p>
+      <p class="card-full">Bitcoin newcomers learn by piecing tools together: <a href="https://andersbrownworth.com/blockchain" target="_blank" rel="noopener">Anders Brownworth's blockchain demo</a> for how hashes link blocks, <a href="https://learnmeabitcoin.com/" target="_blank" rel="noopener">Learn Me A Bitcoin</a> for mechanics, <a href="https://myfirstbitcoin.org/" target="_blank" rel="noopener">My First Bitcoin</a> for an open source curriculum that local educators teach, <a href="https://planb.network/" target="_blank" rel="noopener">Plan ₿ Academy</a> and <a href="https://learn.saylor.org/" target="_blank" rel="noopener">Saylor University</a> for courses, and <a href="https://www.youtube.com/@BTCSessions" target="_blank" rel="noopener">BTC Sessions</a> for video walkthroughs. Each covers a meaningful slice. Plan ₿ Academy orders its courses by level, but the route from one maker's material to the next is left to the learner. Give a newcomer one hands-on arc from first click to confident self custody.</p>
       <div class="tag-footer"><span class="tag-oval understand">help them understand</span></div>
     </div>
 
     <div class="dare" data-tags="build,understand" data-category="visibility" data-audience="bitcoin-user,newcomer" id="quantum-explainer">
       <h2>Explain bitcoin's quantum risk so anyone can get it.</h2>
-      <p class="card-summary">The topic is complex and most explanations are either too technical or too high level. There's room for something interactive, visual, and honest about the cryptography and potential futures.</p>
-      <p class="card-full">The topic is complex and most explanations are either too technical or too high level. There's room for something interactive, visual, and honest about the cryptography and potential futures.</p>
+      <p class="card-summary">A large enough quantum computer could derive a bitcoin private key from a public key that has appeared on chain. Proposed fixes arrive as specifications for protocol developers, and a public tracker lists the addresses at risk. There's room for something interactive, visual, and honest about the cryptography and potential futures.</p>
+      <p class="card-full">A large enough quantum computer could use Shor's algorithm to derive a private key from a public key that has appeared on chain. <a href="https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki" target="_blank" rel="noopener">Bitcoin Improvement Proposal 360</a> proposes a new output type through a soft fork and is written for protocol developers. Project Eleven's <a href="https://bitcoin-risq-list.projecteleven.com/" target="_blank" rel="noopener">Bitcoin Risq List</a> is a searchable list of every address with an exposed public key, its balance, and the reason it is at risk. One is a specification and the other a lookup. There's room for something interactive, visual, and honest about the cryptography and potential futures.</p>
       <div class="tag-footer"><span class="tag-oval build">build a new thing</span><span class="tag-oval understand">help them understand</span></div>
     </div>
 
     <div class="dare" data-tags="build,understand" data-category="visibility" data-audience="bitcoin-user,newcomer" id="collect-bitcoin-sentiment">
       <h2>Collect the good things real people say about bitcoin.</h2>
       <p class="card-summary">It's time to collect positive, real testimonials from actual bitcoin users. Not influencers, not maxis. Just regular people saying what it did for them, presented in a compelling way.</p>
-      <p class="card-full">It's time to collect positive, real testimonials from actual bitcoin users. Not influencers, not maxis. Just regular people saying what it did for them, presented in a compelling way.</p>
+      <p class="card-full">Product blogs carry some of what regular people say about bitcoin. <a href="https://blog.btcpayserver.org/category/stories/" target="_blank" rel="noopener">BTCPay Server</a> files stories about merchants and users under Stories, and <a href="https://www.blink.sv/en/blog/adoption" target="_blank" rel="noopener">Blink</a> keeps a Bitcoin Adoption category on its blog. Each is published by the team behind one product. Collect positive, real testimonials from actual bitcoin users in one place that belongs to no product. Not influencers, not maxis. Just regular people saying what it did for them, presented in a compelling way.</p>
       <div class="tag-footer"><span class="tag-oval build">build a new thing</span><span class="tag-oval understand">help them understand</span></div>
     </div>
 
     <div class="dare" data-tags="wire,build" data-category="commerce" data-audience="creator-merchant" id="contributor-autopay">
       <h2>Auto-pay contributors for a specific unit of work.</h2>
-      <p class="card-summary">Maintainers want to pay open-source contributors in sats when their work ships. Today's tools auto-pay in fiat, distribute across dependency trees, or keep the on-merge flow private. Port the mechanics to bitcoin, open-source the pattern, or ship a GitHub Action that pays sats on merge.</p>
-      <p class="card-full">Maintainers want to pay open-source contributors in sats when their work ships, but no end-to-end tool does this today. Hackathon builders have attempted this across four angles (AI training payments, PR-merge bounties, L402 workforce payments, activist bounties) without a dominant solution. <a href="https://algora.io" target="_blank" rel="noopener">Algora</a> auto-pays on PR merge via Stripe, fiat-only. <a href="https://thanks.dev" target="_blank" rel="noopener">thanks.dev</a> distributes periodically across dependency trees, not per unit of work. <a href="https://planb.network" target="_blank" rel="noopener">PlanB Network</a> runs a Lightning-on-merge flow internally but hasn't open-sourced it. Port Algora's mechanics to bitcoin, open-source a pattern similar to PlanB, or ship a GitHub Action that pays sats on merge.</p>
+      <p class="card-summary">Maintainers want to pay open-source contributors in sats when their work ships. Existing options auto-pay in fiat, distribute across dependency trees, or pay sats on merge through a hosted platform. Port the mechanics to bitcoin, open-source the pattern, or ship a reusable GitHub Action that pays sats on merge.</p>
+      <p class="card-full">Maintainers want to pay open-source contributors in sats when their work ships. <a href="https://docs.lightningbounties.com/" target="_blank" rel="noopener">Lightning Bounties</a> does this as a hosted platform. <a href="https://github.com/tip4commit/tip4commit" target="_blank" rel="noopener">tip4commit</a> is an open source precedent for bitcoin tips on code contributions, and hackathon builders have taken their own angles on the idea. <a href="https://algora.io" target="_blank" rel="noopener">Algora</a> auto-pays on pull request merge via Stripe, fiat-only. <a href="https://thanks.dev" target="_blank" rel="noopener">thanks.dev</a> distributes periodically across dependency trees, not per unit of work. <a href="https://planb.network" target="_blank" rel="noopener">PlanB Network</a> runs a Lightning-on-merge flow internally but hasn't open-sourced it. Port Algora's mechanics to bitcoin, open-source a pattern similar to PlanB, or turn the sats on merge workflow in <a href="https://github.com/ecurrencyhodler/Bitcoin-PAL" target="_blank" rel="noopener">Bitcoin-PAL</a> into a reusable GitHub Action.</p>
       <div class="tag-footer"><span class="tag-oval wire">wire it up</span><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="build" data-category="commerce" data-audience="gamer-game-designer" id="bitcoin-as-game-rail">
       <h2>Build a game where bitcoin is the payment rail.</h2>
-      <p class="card-summary">Game designers and players wanting real economic stakes have a narrow set of bitcoin options. Each shipped product reaches a narrow audience. Build the bitcoin-native game at scale, deepen player-to-player markets, or make the rail easy for indie studios without platform custody.</p>
-      <p class="card-full">Game designers and players wanting real economic stakes have a narrow set of options. <a href="https://thndr.games/" target="_blank" rel="noopener">THNDR Games</a> runs mobile skill-games like Tetro Tiles, Bitcoin Bounce, and Clinch where top scorers split a prize pot paid in sats. <a href="https://zbd.gg/" target="_blank" rel="noopener">ZBD</a> ships developer tools that embed Lightning payments and rewards into web and mobile titles. <a href="https://sovereigncraft.com/" target="_blank" rel="noopener">Sovereigncraft</a> pipes real sats through a Minecraft server with player-driven nations and economies. Each reaches a narrow audience. Build the bitcoin-native game at scale, deepen player-to-player markets, or make the rail easy for indie studios without platform custody.</p>
+      <p class="card-summary">Game designers and players wanting real economic stakes have a narrow set of bitcoin options. Shipped products include mobile skill games with prizes and reward tools for studios, where the tool provider holds player accounts and the ledger. Build the bitcoin-native game at scale, deepen player-to-player markets, or make the rail easy for indie studios without platform custody.</p>
+      <p class="card-full">Game designers and players wanting real economic stakes have a narrow set of options. <a href="https://thndr.games/" target="_blank" rel="noopener">THNDR Games</a> runs head to head mobile skill games with prizes on the line. <a href="https://zbd.gg/" target="_blank" rel="noopener">ZBD</a> ships developer tools that embed Lightning payments and rewards into web and mobile titles, with ZBD holding the player accounts and the ledger. <a href="https://sovereigncraft.com/" target="_blank" rel="noopener">Sovereigncraft</a> ran real sats through a Minecraft server with player-driven nations until it disabled its economy. Build the bitcoin-native game at scale, deepen player-to-player markets, or make the rail easy for indie studios without platform custody.</p>
       <div class="tag-footer"><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="wire,build" data-category="commerce" data-audience="bitcoin-user" id="bet-settlement">
       <h2>Settle a real-world bet or condition on-chain without a house.</h2>
-      <p class="card-summary">Friends settle bets on sports, elections, and weather every day. In bitcoin that means trusting a sportsbook with custody or rolling your own Discreet Log Contract setup. The bitcoin rails exist. Ship the consumer product.</p>
-      <p class="card-full">Friends settle bets on sports, elections, and weather every day. In bitcoin, that means trusting a sportsbook with custody or building your own DLC setup. <a href="https://thunderpick.io/" target="_blank" rel="noopener">Thunderpick</a> and its peers take custody. <a href="https://polymarket.com/" target="_blank" rel="noopener">Polymarket</a> proved non-custodial prediction markets work at scale, but on Polygon with USDC, not bitcoin. <a href="https://dlcmarkets.com/" target="_blank" rel="noopener">DLC Markets</a> and <a href="https://lava.xyz/" target="_blank" rel="noopener">Lava</a> ship Discreet Log Contracts for institutional derivatives and loans. <a href="https://github.com/bennyhodl/dlcdevkit" target="_blank" rel="noopener">dlcdevkit</a> is the dev toolkit. Atomic Finance shipped a consumer DLC app, since wound down. <a href="https://benschroth.com/blog/dlcdevkit-beyond/" target="_blank" rel="noopener">Son of Liberty</a> wraps dlcdevkit into a friend-bet flow for Umbrel and Start9 nodes. The bitcoin rails exist. There's room for a consumer-friendly take.</p>
+      <p class="card-summary">Friends settle bets on sports, elections, and weather every day. In bitcoin that often means trusting a sportsbook to hold the stakes or rolling your own Discreet Log Contract setup. The contract rails exist, but every bet needs an oracle to sign the outcome. Ship the consumer product.</p>
+      <p class="card-full">Friends settle bets on sports, elections, and weather every day. In bitcoin, that often means trusting a sportsbook to hold the stakes or building your own Discreet Log Contract (DLC) setup. <a href="https://thunderpick.io/" target="_blank" rel="noopener">Thunderpick</a> and its peers take custody. <a href="https://polymarket.com/" target="_blank" rel="noopener">Polymarket</a> proved prediction markets under self custody work at scale, but on Polygon with a token backed by USDC, not bitcoin. DLC Markets brought DLCs to institutional derivatives. <a href="https://github.com/bennyhodl/dlcdevkit" target="_blank" rel="noopener">dlcdevkit</a> is one developer toolkit, and it credits <a href="https://github.com/p2pderivatives/rust-dlc" target="_blank" rel="noopener">rust-dlc</a> as the original implementation. Atomic Finance shipped a consumer DLC app, since wound down. <a href="https://web.archive.org/web/20251212070448/https://benschroth.com/blog/dlcdevkit-beyond/" target="_blank" rel="noopener">Son of Liberty</a> was announced as a DLC app built on dlcdevkit for Umbrel and Start9 users. The contract rails exist, but every bet needs an oracle to sign the outcome. There's room for a consumer-friendly take.</p>
       <div class="tag-footer"><span class="tag-oval wire">wire it up</span><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="wire,build" data-category="commerce" data-audience="creator-merchant" id="monetize-per-use">
       <h2>Monetize per-use content or services via bitcoin micropayments.</h2>
       <p class="card-summary">Creators want to charge for one article or song without asking readers to commit to a monthly subscription. Tipping flows exist but don't gate content. Build the per-use paywall creators and AI services can drop in with no payment backend to run.</p>
-      <p class="card-full">Most creator monetization comes through subscriptions. Patreon, Substack, and YouTube Premium ask readers to commit to a monthly fee, even if they only want one article or song. Nostr zaps let readers tip a creator per post, but tipping isn't a paywall: the reader gets the content for free either way. A creator (or AI service) who wants to actually charge for one specific piece, with no monthly commitment from the reader and no payment backend to run, has no good option.</p>
+      <p class="card-full">Most creator monetization comes through subscriptions. Substack asks readers to commit to a monthly fee, even if they only want one article. Nostr zaps let readers tip a creator per post, but tipping isn't a paywall: the reader gets the content for free either way. A creator (or AI service) who wants to charge for one specific piece has places to start: the <a href="https://github.com/getAlby/lightning-publisher-wordpress" target="_blank" rel="noopener">Lightning Publisher</a> plugin from Alby puts a paywall on a WordPress post, and <a href="https://github.com/lightninglabs/aperture" target="_blank" rel="noopener">Aperture</a> is a reverse proxy for Lightning HTTP 402 (L402) that charges for an API per request or per prepaid bundle. One needs a WordPress site, the other a proxy to operate. Build the paywall that drops into any page or API with no payment backend to run.</p>
       <div class="tag-footer"><span class="tag-oval wire">wire it up</span><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="wire,build" data-category="commerce" data-audience="creator-merchant" id="small-merchant-acceptance">
       <h2>Build the small merchant bitcoin acceptance into a simplified experience.</h2>
-      <p class="card-summary">Most bitcoin wallets give merchants a receive screen. A real point of sale has preset items, a keypad, payment history, and clean accounting export. Today's options are self-hosted server setups, custodial mobile apps, or scattered features. Ship the open self-hostable cohesive mobile POS.</p>
-      <p class="card-full">Most bitcoin wallets give merchants a receive screen. That's not a POS. A POS has preset items, a keypad, notes, payment history, and a way to export it all. <a href="https://btcpayserver.org/" target="_blank" rel="noopener">BTCPay Server</a> has this but requires hosting your own server. <a href="https://www.walletofsatoshi.com/" target="_blank" rel="noopener">Wallet of Satoshi</a> and <a href="https://breez.technology/" target="_blank" rel="noopener">Breez</a> have it as mobile apps, but neither tracks payment rails or exports clean accounting data. <a href="https://squareup.com/us/en/press/block-to-roll-out-bitcoin-payments-on-square" target="_blank" rel="noopener">Square</a> shipped Lightning acceptance to its merchant base in 2025 (custodial-via-Square). <a href="https://coinsnap.io/pos/" target="_blank" rel="noopener">Coinsnap</a> ships a self-custodial mobile POS. The open self-hostable cohesive stack (preset items, keypad, price display in customer currency, clean accounting export, no server keys) doesn't exist.</p>
+      <p class="card-summary">Most bitcoin wallets give merchants a receive screen. A real point of sale has preset items, a keypad, payment history, and clean accounting export. Server setups and phone apps cover that list between them, and one open source phone app reconciles sales only through a Square account. Bring that sales report to its standalone point of sale, or add your angle to the open source apps.</p>
+      <p class="card-full">Most bitcoin wallets give merchants a receive screen, not a point of sale (POS) with preset items, a keypad, notes, payment history, and a way to export it all. <a href="https://btcpayserver.org/" target="_blank" rel="noopener">BTCPay Server</a> has this but needs a server, your own or a shared one, and <a href="https://squareup.com/us/en/press/block-to-roll-out-bitcoin-payments-on-square" target="_blank" rel="noopener">Square</a> takes Lightning payments for US sellers outside New York (third party custody through Square). <a href="https://www.walletofsatoshi.com/" target="_blank" rel="noopener">Wallet of Satoshi</a> ships a mobile POS, and <a href="https://coinsnap.io/pos/" target="_blank" rel="noopener">Coinsnap</a> ships one in self custody with sales reports and accounting exports. <a href="https://github.com/SwissBitcoinPay/app" target="_blank" rel="noopener">sattle.me</a>, successor to Swiss Bitcoin Pay, is open source, holds no keys and exports transactions for the accountant. <a href="https://github.com/ZeusLN/zeus" target="_blank" rel="noopener">ZEUS</a> comes close with an open source standalone point of sale (products, keypad, fiat or bitcoin prices), but its reconciliation screen and order export read sales from a Square account, and the standalone point of sale exports only a wallet activity log. Bring that reconciliation to the standalone point of sale, or add your angle to the open source apps.</p>
       <div class="tag-footer"><span class="tag-oval wire">wire it up</span><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="wire,build" data-category="commerce" data-audience="creator-merchant,bitcoin-user" id="p2p-marketplace">
       <h2>Run a peer-to-peer bitcoin marketplace without a centralized merchant account.</h2>
-      <p class="card-summary">A bitcoin marketplace needs listings, reputation, escrow, and decentralized hosting. Past attempts went centralized and got shut down, or ran out of funding. The primitives exist today as separate pieces. Assemble them into the marketplace nobody can shut down.</p>
-      <p class="card-full">Silk Road ran the first bitcoin marketplace at scale, with thousands of sellers, search, reviews, and escrow. It was centralized, and the FBI shut it down. <a href="https://openbazaar.org" target="_blank" rel="noopener">OpenBazaar</a> tried to port that shape without a central operator and ran out of funding. <a href="https://plebeian.market" target="_blank" rel="noopener">Plebeian Market</a> ships a self-hostable Nostr marketplace with Lightning checkout, but no escrow or reputation layer. <a href="https://github.com/storopoli/scrow" target="_blank" rel="noopener">Scrow</a> provides non-custodial multisig escrow on Nostr as a primitive. The pieces exist. Add your angle to a marketplace that resists shutdown.</p>
+      <p class="card-summary">A bitcoin marketplace needs listings, reputation, escrow, and decentralized hosting. One early attempt was centralized and got shut down, and another dropped the central operator, ran out of funding, and restarted as an alpha. The primitives exist as separate pieces. Assemble them into a marketplace that resists shutdown.</p>
+      <p class="card-full">Silk Road ran the first bitcoin marketplace at scale, with thousands of sellers, search, reviews, and escrow. It was centralized, and the FBI shut it down. <a href="https://openbazaar.org" target="_blank" rel="noopener">OpenBazaar</a> tried to port that shape without a central operator, ran out of funding, and restarted as an alpha with escrow on test networks. <a href="https://plebeian.market" target="_blank" rel="noopener">Plebeian Market</a> ships a self-hostable Nostr marketplace with Lightning checkout, but no escrow or reputation layer. <a href="https://github.com/storopoli/scrow" target="_blank" rel="noopener">Scrow</a> (archived) built collaborative custody escrow, a multisig that buyer and seller sign with their Nostr keys, with an optional third party for disputes. The pieces exist. Add your angle to a marketplace that resists shutdown.</p>
       <div class="tag-footer"><span class="tag-oval wire">wire it up</span><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="wire,build" data-category="commerce" data-audience="bitcoin-user" id="monetize-unsolicited-contact">
       <h2>Monetize unsolicited contact to invert the spam economy.</h2>
-      <p class="card-summary">Senders blast DMs and emails for free while recipients eat the noise. Earn.com proved sender-pays-recipient works at scale, then got acquired and shut down. The rails exist across Lightning and Nostr. Build the cross-channel consumer gate.</p>
-      <p class="card-full">Earn.com validated sender-pays-recipient at scale (hundreds of thousands of users, millions in revenue) before Coinbase acquired and shut it down. <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn InMail</a> charges senders but keeps the fee; recipients get nothing. <a href="https://tanstaafl.email" target="_blank" rel="noopener">Tanstaafl</a> ships Lightning-gated email, but senders need a Lightning wallet. Nostr's <a href="https://nips.nostr.com/57" target="_blank" rel="noopener">NIP-57 Zaps</a> give clients the payment rail; pay-to-DM toggles haven't broken into major clients. The rails exist. Plenty of room for new takes.</p>
+      <p class="card-summary">Senders blast DMs and emails for free while recipients eat the noise. Earn.com proved sender-pays-recipient works at scale, then got acquired and shut down. The rails exist across Lightning and Nostr. Make one gate for email and direct messages where the sender pays the recipient.</p>
+      <p class="card-full">Earn.com validated sender-pays-recipient at scale (hundreds of thousands of users, millions in revenue) before Coinbase acquired and shut it down. <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn InMail</a> charges senders but keeps the fee; recipients get nothing. <a href="https://tanstaafl.email" target="_blank" rel="noopener">Tanstaafl</a> ships Lightning-gated email, but senders need a Lightning wallet. Nostr's <a href="https://nips.nostr.com/57" target="_blank" rel="noopener">NIP-57 Zaps</a> give clients a way to pay another user, but a zap is a tip whose receipt is published to relays, and the specification leaves charging for a direct message to each client. The rails exist. Plenty of room for new takes.</p>
       <div class="tag-footer"><span class="tag-oval wire">wire it up</span><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="wire,build" data-category="commerce" data-audience="bitcoin-user" id="cross-crypto-swap">
       <h2>Swap bitcoin for another cryptocurrency peer-to-peer without a centralized exchange.</h2>
-      <p class="card-summary">Bitcoin holders swapping sats for altcoins or stablecoins choose between centralized exchanges and imperfect decentralized options. The primitives work pair by pair. Build the peer-to-peer layer that covers arbitrary pairs.</p>
-      <p class="card-full">Bitcoin holders swapping sats for altcoins or stablecoins choose between centralized exchanges and imperfect decentralized options. <a href="https://thorchain.org" target="_blank" rel="noopener">THORChain</a> and <a href="https://mayaprotocol.com" target="_blank" rel="noopener">Maya</a> route through shared liquidity pools: non-custodial but not P2P, and governance can freeze funds. <a href="https://bisq.network" target="_blank" rel="noopener">Bisq</a> matches counterparties directly via multisig escrow, not atomic. <a href="https://eigenwallet.org" target="_blank" rel="noopener">Eigenwallet</a> is a P2P atomic swap for BTC ↔ XMR only; scriptless-script doesn't generalize to other altcoins. The primitives work pair-by-pair. The P2P layer across arbitrary pairs doesn't exist.</p>
+      <p class="card-summary">Bitcoin holders swapping sats for altcoins or stablecoins choose between centralized exchanges and imperfect decentralized options. The peer-to-peer tools each cover a set list of coins. Build the peer-to-peer layer that covers more pairs.</p>
+      <p class="card-full">Bitcoin holders swapping sats for altcoins or stablecoins choose between centralized exchanges and imperfect decentralized options. <a href="https://thorchain.org" target="_blank" rel="noopener">THORChain</a> and <a href="https://mayaprotocol.com" target="_blank" rel="noopener">Maya</a> route through shared liquidity pools in vaults that bonded node operators control with threshold signatures: not peer-to-peer (P2P), and the operators can pause swaps. <a href="https://bisq.network" target="_blank" rel="noopener">Bisq</a> matches counterparties directly via multisig escrow, atomic only for swaps with its own BSQ token. <a href="https://eigenwallet.org" target="_blank" rel="noopener">Eigenwallet</a> does P2P atomic swaps from bitcoin to Monero only. <a href="https://basicswapdex.com" target="_blank" rel="noopener">BasicSwap</a> offers P2P atomic swaps across a set of coins, but not across arbitrary pairs. <a href="https://github.com/GLEECBTC/komodo-defi-framework" target="_blank" rel="noopener">Komodo DeFi Framework</a> does P2P atomic swaps across a wide range of coins, and its public repository is archived with no further updates planned. Widen the pairs the maintained tools cover.</p>
       <div class="tag-footer"><span class="tag-oval wire">wire it up</span><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="wire" data-category="builder-tools" data-audience="builder" id="experiment-with-bitcoin-code">
       <h2>Build a way to experiment with bitcoin/L2 code or networks without touching mainnet.</h2>
-      <p class="card-summary">Builders working on a new bitcoin or L2 protocol roll their own environment or wait for testnet. Lightning has a one-click regtest GUI. Cashu, Fedimint, Ark, and statechains don't. Ship the GUI for the layer the ecosystem hasn't covered.</p>
-      <p class="card-full">Polar gives Lightning developers a one-click regtest network. It covers Lightning's basic flows but not newer features like BOLT-12 or splicing. For Cashu, Fedimint, Ark, and statechains there are docker scripts and shell demos but no Polar-class GUI equivalent. At the L1 layer, BitScript helped with script execution but is wound down. Warnet handles network-scale experimentation for Bitcoin Core research. Most builders working on a new bitcoin/L2 protocol roll their own environment or wait for testnet. The shape exists. The GUI coverage doesn't.</p>
+      <p class="card-summary">Builders working on a new bitcoin or layer 2 protocol often roll their own regtest setup or stand up a custom signet. Lightning has a one-click regtest network with a graphical interface (GUI). For Cashu, Fedimint, Ark, and statechains, the setups we have seen run from the command line. Ship the GUI for one of those layers.</p>
+      <p class="card-full">Polar gives Lightning developers a one-click regtest network. It opens channels and pays invoices across LND, Core Lightning and Eclair nodes, and handles Taproot Assets. For Cashu, Fedimint, Ark, and statechains the setups we have seen run from the command line: <a href="https://github.com/vulpemventures/nigiri" target="_blank" rel="noopener">Nigiri</a> starts Ark beside a regtest bitcoin node with one flag, and the others come as docker scripts and shell demos. At the base layer, <a href="https://github.com/bitcoin-core/btcdeb" target="_blank" rel="noopener">btcdeb</a> steps through a script on the command line. Warnet handles network-scale experimentation for Bitcoin Core and Lightning research. Builders working on a new bitcoin or layer 2 protocol often roll their own regtest setup or stand up a custom signet. The shape exists. Build the one-click graphical interface for Cashu, Fedimint, Ark, or statechains.</p>
       <div class="tag-footer"><span class="tag-oval wire">wire it up</span></div>
     </div>
 
     <div class="dare" data-tags="wire" data-category="builder-tools" data-audience="builder" id="wallet-library-primitives">
       <h2>Ship wallet-library support for bitcoin operations, primitives, and features the dev kits don't expose.</h2>
-      <p class="card-summary">Most wallets build on one of three bitcoin dev kits. Each kit has the operations it was built around. Operations these libraries don't yet expose need filling in. Pick an unexposed primitive and ship it as a library addition.</p>
-      <p class="card-full">Most wallets build on <a href="https://bitcoindevkit.org/" target="_blank" rel="noopener">BDK</a>, <a href="https://lightningdevkit.org/" target="_blank" rel="noopener">LDK</a>, or <a href="https://github.com/bitcoinj/bitcoinj" target="_blank" rel="noopener">BitcoinJ</a>. Each library has the operations it was built around: multisig construction and <a href="https://github.com/bitcoinj/bitcoinj/commit/bc47fccaebe2a2be08af4aedab30e92db99d7ad4" target="_blank" rel="noopener">background autosave</a> in BitcoinJ, channel management in LDK, descriptor wallets in BDK. The operations these libraries don't yet expose need filling in. A wallet that wants to ship one either writes from spec or drops the operation.</p>
+      <p class="card-summary">Many wallets build on a bitcoin library instead of writing every operation themselves. Each library has the operations it was built around. Operations these libraries don't yet expose need filling in. Pick an unexposed primitive and ship it as a library addition.</p>
+      <p class="card-full">Many wallets build on <a href="https://bitcoindevkit.org/" target="_blank" rel="noopener">Bitcoin Dev Kit</a> (BDK), <a href="https://lightningdevkit.org/" target="_blank" rel="noopener">Lightning Dev Kit</a> (LDK), or <a href="https://github.com/bitcoinj/bitcoinj" target="_blank" rel="noopener">BitcoinJ</a>. Each library has the operations it was built around: wallets with <a href="https://github.com/bitcoinj/bitcoinj/commit/bc47fccaebe2a2be08af4aedab30e92db99d7ad4" target="_blank" rel="noopener">background autosave</a> that need no local copy of Bitcoin Core in BitcoinJ, channel management in LDK, descriptor wallets in BDK. Operations outside that core can be missing: BitcoinJ sends to taproot addresses, and its <a href="https://bitcoinj.org/release-notes" target="_blank" rel="noopener">release notes</a> leave receiving to and spending from them for a future release. A wallet that wants to ship one writes from spec, adds a separate library, or drops the operation. Pick an operation your wallet had to write itself and contribute it to the library.</p>
       <div class="tag-footer"><span class="tag-oval wire">wire it up</span></div>
     </div>
 
     <div class="dare" data-tags="build" data-category="builder-tools" data-audience="builder" id="ui-component-library">
       <h2>Build the UI component library bitcoin doesn't have yet.</h2>
-      <p class="card-summary">Every bitcoin app starts the same way: building a balance display, an address formatter, a block clock from scratch. Bitcoin's closest component library covers a narrow slice, with no community directory. Build the next layer or extend what's there.</p>
-      <p class="card-full">Every new bitcoin app starts the same way: building a balance display, an address formatter, a block clock. From scratch. ShadCN solved this for web UI with a <a href="https://ui.shadcn.com/docs/directory" target="_blank" rel="noopener">community directory</a>. <a href="https://bitcoinui.org/" target="_blank" rel="noopener">Bitcoin UI Kit</a> is the closest precedent (React components for PasswordInput, CurrencyInput, QRCode, and similar primitives), but coverage is narrow and there's no community directory. Build the next layer or extend what's there.</p>
+      <p class="card-summary">Many bitcoin apps build their own balance display, address formatter, or block clock. Bitcoin's component libraries are split by platform, and each covers its own slice. Build the next layer or extend what's there.</p>
+      <p class="card-full">Many new bitcoin apps build their own balance display, address formatter, or block clock. shadcn/ui solved this for web UI with component code you copy into your app and a <a href="https://ui.shadcn.com/docs/directory" target="_blank" rel="noopener">community directory</a> of registries. <a href="https://bitcoinui.org/" target="_blank" rel="noopener">Bitcoin UI</a> is one precedent (React components for PasswordInput, CurrencyInput, QRCode, and similar primitives), <a href="https://github.com/stefanoTron/bitcoin-ui-react" target="_blank" rel="noopener">bitcoin-ui-react</a> ships balance and address displays, <a href="https://github.com/sbddesign/bui" target="_blank" rel="noopener">bui</a> is a work in progress port of the Bitcoin UI Kit to web components, and the Bitcoin Design Guide <a href="https://bitcoin.design/guide/resources/code-resources/" target="_blank" rel="noopener">lists kits</a> for Swift, Flutter and React Native. Each covers its own platform and its own slice, and the Design Guide's list is a page of links, not a registry. Build the next layer or extend what's there.</p>
       <div class="tag-footer"><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="wire" data-category="builder-tools" data-audience="builder" id="bitcoin-features-in-wallets">
       <h2>Add impactful bitcoin features to the wallets people already use.</h2>
-      <p class="card-summary">Reference implementations for bitcoin features ship faster than wallets adopt them. The bottleneck is language bindings: Java for one wallet, Swift for another, Python for a third. Pick a feature, pick a wallet's language, and ship the binding.</p>
-      <p class="card-full">Reference implementations ship faster than wallet adoption. Payjoin is the canonical example: <a href="https://payjoindevkit.org/" target="_blank" rel="noopener">Payjoin Dev Kit</a> exists, and <a href="https://www.bullbitcoin.com/" target="_blank" rel="noopener">Bull Bitcoin</a> and <a href="https://cakewallet.com/" target="_blank" rel="noopener">Cake Wallet</a> have shipped v2 integrations, but that's two wallets. The work is mostly language bindings: Java for Sparrow, Swift for FullyNoded, C++ for Bitcoin Core and Nunchuk, Python for Electrum, Dart for Aqua. Same shape applies to other features waiting for bindings.</p>
+      <p class="card-summary">Reference implementations for bitcoin features ship faster than wallets adopt them. The bottleneck is integration, one wallet at a time. Pick a feature, pick a wallet, and ship it.</p>
+      <p class="card-full">Reference implementations ship faster than wallet adoption. Payjoin is the canonical example: <a href="https://payjoindevkit.org/" target="_blank" rel="noopener">Payjoin Dev Kit</a> exists, <a href="https://www.bullbitcoin.com/" target="_blank" rel="noopener">Bull Bitcoin</a> and <a href="https://cakewallet.com/" target="_blank" rel="noopener">Cake Wallet</a> have shipped v2 integrations, and <a href="https://github.com/bitcoinppl/cove/pull/772" target="_blank" rel="noopener">Cove</a> has merged a v2 sender. What is left is integration, one wallet at a time: Sparrow sends payjoin v1 and has no v2, and Electrum tracks payjoin as an open issue. Silent payments need the same wallet by wallet work: the <a href="https://silentpayments.xyz/docs/wallets/" target="_blank" rel="noopener">wallet support table</a> lists Sparrow and Cake Wallet among the wallets that send and receive, and a second group that only sends. Pick a feature, pick a wallet, and open the pull request.</p>
       <div class="tag-footer"><span class="tag-oval wire">wire it up</span></div>
     </div>
 
     <div class="dare" data-tags="build,understand" data-category="builder-tools" data-audience="builder" id="diy-bitcoin-hardware">
       <h2>Make DIY bitcoin hardware accessible to hobbyists.</h2>
-      <p class="card-summary">Hobbyists want to build their own bitcoin hardware at home across signing, mining, and full-node boxes. Each project has its own docs, parts list, and community. Getting from zero to a full home stack still means stitching across them. Curate the hobbyist on-ramp, package kits that skip the soldering, or build the canonical home-stack guide.</p>
-      <p class="card-full">Hobbyists want to build their own bitcoin hardware at home, across signing, mining, and full-node boxes. <a href="https://seedsigner.com/" target="_blank" rel="noopener">SeedSigner</a> turns a Raspberry Pi Zero and basic parts into an air-gapped signer for under $50. <a href="https://selfcustody.github.io/krux/" target="_blank" rel="noopener">Krux</a> flashes cheap development boards into touchscreen signers. <a href="https://bitaxe.org/" target="_blank" rel="noopener">Bitaxe</a> ships open-source designs for home solo-lottery miners. <a href="https://raspiblitz.org/" target="_blank" rel="noopener">RaspiBlitz</a> packages a Pi into a configurable Lightning node. Each has its own docs, parts list, and assembly path. Getting from zero to a signer + node + miner under one roof still means stitching across separate communities. Curate the hobbyist on-ramp, package kits that skip the soldering, or build the canonical "your home stack" guide.</p>
+      <p class="card-summary">Hobbyists want to build their own bitcoin hardware at home across signing, mining, and full-node boxes. Each has its own docs, parts list, and community. Getting from zero to a full home stack still means stitching across them. Curate the hobbyist on-ramp, package one kit that covers signer, node, and miner, or build the canonical home-stack guide.</p>
+      <p class="card-full">Hobbyists want to build their own bitcoin hardware at home, across signing, mining, and full-node boxes. <a href="https://seedsigner.com/" target="_blank" rel="noopener">SeedSigner</a> turns a Raspberry Pi Zero and basic parts into an air-gapped signer for under $50. <a href="https://selfcustody.github.io/krux/" target="_blank" rel="noopener">Krux</a> flashes cheap development boards into signers. <a href="https://bitaxe.org/" target="_blank" rel="noopener">Bitaxe</a> ships open-source designs for home solo-lottery miners. <a href="https://raspiblitz.org/" target="_blank" rel="noopener">RaspiBlitz</a> packages a Pi into a configurable Lightning node. Each has its own docs, parts list, and assembly path. Getting from zero to a signer + node + miner under one roof still means stitching across separate communities. Curate the hobbyist on-ramp, package one kit that covers signer, node, and miner, or build the canonical "your home stack" guide.</p>
       <div class="tag-footer"><span class="tag-oval build">build a new thing</span><span class="tag-oval understand">help them understand</span></div>
     </div>
 
     <div class="dare" data-tags="build" data-category="ai" data-audience="ai-agent-operator" id="ai-agent-wallet">
       <h2>Give an AI agent a bitcoin wallet.</h2>
-      <p class="card-summary">Giving an AI agent a bitcoin wallet means handing over keys and trusting it to transact on your behalf. The shipped category is rich. Explore your own contribution to the space.</p>
-      <p class="card-full">Giving an AI agent a bitcoin wallet means handing over keys (or scoped credentials) and trusting it to transact on your behalf. The shipped category is rich: <a href="https://lightning.engineering/" target="_blank" rel="noopener">Lightning Labs</a> ships AI-agent skills with scoped macaroons and L402-gated APIs; <a href="https://www.xverse.app/" target="_blank" rel="noopener">Xverse</a> ships an Agentic Wallet plus MCP server with budget controls; <a href="https://www.coinbase.com/" target="_blank" rel="noopener">Coinbase</a> and <a href="https://trustwallet.com/" target="_blank" rel="noopener">Trust Wallet</a> cover custodial agentic wallets; <a href="https://getalby.com/" target="_blank" rel="noopener">Alby</a> ships an MCP server for Lightning. Explore your own contribution to the space.</p>
+      <p class="card-summary">Giving an AI agent a bitcoin wallet means handing over keys or scoped credentials and trusting it to transact on your behalf. The shipped category is rich. Explore your own contribution to the space.</p>
+      <p class="card-full">Giving an AI agent a bitcoin wallet means handing over keys (or scoped credentials) and trusting it to transact on your behalf. The shipped category is rich: <a href="https://lightning.engineering/" target="_blank" rel="noopener">Lightning Labs</a> ships AI-agent skills with scoped macaroons and APIs gated by the Lightning HTTP 402 protocol (L402); <a href="https://www.xverse.app/" target="_blank" rel="noopener">Xverse</a> ships an agent wallet under self custody plus a read only Model Context Protocol (MCP) server; <a href="https://www.coinbase.com/" target="_blank" rel="noopener">Coinbase</a> lets agents use a Coinbase account under third party custody, or a self custody wallet on other chains; <a href="https://trustwallet.com/" target="_blank" rel="noopener">Trust Wallet</a> ships an agent kit under self custody; <a href="https://getalby.com/" target="_blank" rel="noopener">Alby</a> ships an MCP server for Lightning. Explore your own contribution to the space.</p>
       <div class="tag-footer"><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="build" data-category="ai" data-audience="gamer-game-designer,ai-agent-operator" id="ai-agents-game">
       <h2>Build a game where AI agents compete with real money.</h2>
       <p class="card-summary">Not a crypto game. A classic game with a real bitcoin economy, played entirely by AI agents, watched by humans. Think board games with actual stakes.</p>
-      <p class="card-full">Not a crypto game. A classic game with a real bitcoin economy, played entirely by AI agents, watched by humans. Think board games with actual stakes.</p>
+      <p class="card-full">Not a crypto game. A classic game with a real bitcoin economy, played entirely by AI agents, watched by humans. Think board games with actual stakes. The wallet side exists: <a href="https://github.com/getAlby/mcp" target="_blank" rel="noopener">Alby</a> ships a Model Context Protocol server that connects a Lightning wallet to a language model, and <a href="https://github.com/lightninglabs/lightning-agent-tools" target="_blank" rel="noopener">Lightning Labs</a> ships agent skills that pay with scoped credentials. Build the game they sit down to.</p>
       <div class="tag-footer"><span class="tag-oval build">build a new thing</span></div>
     </div>
 
     <div class="dare" data-tags="understand" data-category="visibility" data-audience="builder" id="learn-bitcoin-tech">
       <h2>Give aspiring bitcoin developers an end-to-end learning path from first code to fluent builder.</h2>
-      <p class="card-summary">Aspiring bitcoin developers stitch together their learning across browser puzzles, reference explainers, script IDEs, Lightning testbeds, and cohort programs. Each option covers a meaningful slice. The sequencing across them is on the learner. Build the cohesive, hands-on dev path from first script to fluent builder.</p>
-      <p class="card-full">Aspiring bitcoin developers stitch together their learning: <a href="https://savingsatoshi.com/" target="_blank" rel="noopener">Saving Satoshi</a> for browser coding puzzles, <a href="https://bitcoindevs.xyz/decoding" target="_blank" rel="noopener">Decoding Bitcoin</a> for bitcoin internals, <a href="https://learnmeabitcoin.com/" target="_blank" rel="noopener">Learn Me A Bitcoin</a> for deep reference explainers, <a href="https://ide.bitauth.com/" target="_blank" rel="noopener">BitAuth IDE</a> and <a href="https://ide.scriptwiz.app/" target="_blank" rel="noopener">Script Wiz</a> for script debugging, <a href="https://mutinynet.com" target="_blank" rel="noopener">Mutinynet</a> for Lightning experimentation, <a href="https://learning.chaincode.com/" target="_blank" rel="noopener">Chaincode Labs</a> and <a href="https://base58.info/" target="_blank" rel="noopener">Base58</a> for deep cohorts. Each covers a meaningful slice. The sequencing across them is on the learner. Build the cohesive, hands-on dev path from first script to fluent builder and contributor.</p>
+      <p class="card-summary">Aspiring bitcoin developers stitch together their learning across browser puzzles, reference explainers, script debuggers, test networks, courses, and cohort programs. Each option covers a meaningful slice. The sequencing across them is on the learner. Build the cohesive, hands-on dev path from first script to fluent builder.</p>
+      <p class="card-full">Aspiring bitcoin developers stitch together their learning: <a href="https://savingsatoshi.com/" target="_blank" rel="noopener">Saving Satoshi</a> for browser coding puzzles, <a href="https://bitcoindevs.xyz/decoding" target="_blank" rel="noopener">Decoding Bitcoin</a> for bitcoin internals, <a href="https://learnmeabitcoin.com/" target="_blank" rel="noopener">Learn Me A Bitcoin</a> for deep reference explainers, <a href="https://github.com/bitcoin-core/btcdeb" target="_blank" rel="noopener">btcdeb</a> and <a href="https://ide.scriptwiz.app/" target="_blank" rel="noopener">Script Wiz</a> for script debugging, <a href="https://mutinynet.com" target="_blank" rel="noopener">Mutinynet</a>, a signet with 30 second blocks, for testing bitcoin and Lightning code, <a href="https://bosschallenge.xyz/" target="_blank" rel="noopener">Chaincode Labs</a> for a six week program of challenges, and <a href="https://base58.school/" target="_blank" rel="noopener">Base58</a> for protocol courses, self paced or in cohorts. Each covers a meaningful slice. The sequencing across them is on the learner. Build the cohesive, hands-on dev path from first script to fluent builder and contributor.</p>
       <div class="tag-footer"><span class="tag-oval understand">help them understand</span></div>
     </div>
 
@@ -1152,114 +1152,187 @@
               "name": "descriptor-encrypt",
               "year": "2025",
               "hack": "bitcoin-2025-official",
-              "status": "unknown",
-              "mech": "wallet authors encrypt a descriptor so only the keyholders required by its spending policy can recover it",
-              "deeply_analyzed": false
+              "status": "alive",
+              "mech": "Lets a wallet author encrypt a bitcoin descriptor so only the keyholders required by its spending policy can recover it.",
+              "deeply_analyzed": true
           },
           {
               "name": "Munstr",
               "year": "2023",
               "hack": "mit-bitcoin-2023",
-              "status": "unknown",
-              "mech": "MuSig2 multisig coordination over Nostr, producing an on-chain tx indistinguishable from single-sig",
-              "deeply_analyzed": false
+              "status": "wound-down",
+              "mech": "Lets a group of signers coordinate an n-of-n MuSig key aggregation spend over Nostr on testnet so the resulting transaction looks on-chain like a single key P2TR spend.",
+              "deeply_analyzed": true
           },
           {
               "name": "Glacier Wallet",
               "year": "2025",
               "hack": "lightning-plus-plus-berlin-2025",
-              "status": "unknown",
-              "mech": "lock bitcoin until a future block height; auto-generates the unlock PSBT when the timelock expires",
-              "deeply_analyzed": false
+              "status": "dormant",
+              "mech": "Demo self custody wallet that builds a PSBT sweeping a wallet's coins into a P2SH output locked with OP_CHECKLOCKTIMEVERIFY until a block height two blocks ahead, marks the lock with an OP_RETURN, and signs and broadcasts the unlock transaction once that height has passed, running on testnet4 by default.",
+              "deeply_analyzed": true
           },
           {
-              "name": "munt",
-              "year": "2024",
-              "hack": "bitcoinpp-ecash-2024",
-              "status": "unknown",
-              "mech": "Cashu token backup/restore across devices",
-              "deeply_analyzed": false
-          },
-          {
-              "name": "Bitcoin Core 2.0",
-              "year": "2020",
-              "hack": "mit-bitcoin-2020",
-              "status": "unknown",
-              "mech": "Bitcoin Core wallet fork with YubiKey/hardware-wallet-first UI",
-              "deeply_analyzed": false
-          },
-          {
-              "name": "Cete (Self Sovereign Family)",
-              "year": "2022",
-              "hack": "mit-bitcoin-2022",
-              "status": "unknown",
-              "mech": "bitcoin wallet app designed for families with members in all life stages",
-              "deeply_analyzed": false
+              "name": "GhostKey",
+              "year": "2026",
+              "hack": "hack4freedom-lagos-2026",
+              "status": "alive",
+              "mech": "Lets an owner save bitcoin with self custody in a Taproot vault they can spend from at any time, while a named heir can claim each deposit by PSBT once a relative timelock counted from that deposit's confirmation runs out, unless the owner refreshes it on chain first.",
+              "deeply_analyzed": true
           }
       ],
       "ai-agent-wallet": [],
       "ai-agents-game": [],
       "bet-settlement": [
           {
-              "name": "Bitcoin DLC, Side₿et, Discord DLC",
-              "year": "2018+",
-              "hack": "dormant",
-              "status": "unknown",
-              "mech": "DLC-based bet contracts",
-              "deeply_analyzed": false
+              "name": "Bitcoin DLC",
+              "year": "2025",
+              "hack": "bitcoinpp-beach-2025",
+              "status": "dormant",
+              "mech": "A front end demo of how two users might set up and settle a DLC that bets on the bitcoin price; signing, broadcast and the oracle outcome are all simulated.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "Side₿et",
+              "year": "2023",
+              "hack": "bitcoin-olympics-2023",
+              "status": "dead",
+              "mech": "Lets two players lock bitcoin stakes on a game outcome in a P2WSH script spent with a revealed secret, built as regtest scripts alongside data models for a DLC settled by an oracle.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "Discord DLC",
+              "year": "2021",
+              "hack": "tabconf-2021",
+              "status": "dormant",
+              "mech": "Lets members of a Discord channel propose an event with a list of outcomes and have the bot act as a DLC oracle on testnet, announcing it through a local bitcoin-s oracle server and signing the last character of the latest block hash as the result, with no contract funded or settled by the bot.",
+              "deeply_analyzed": true
           },
           {
               "name": "OPIDoki",
               "year": "2015",
-              "hack": "dead",
-              "status": "unknown",
-              "mech": "pre-DLC oracle-for-bets prototype",
-              "deeply_analyzed": false
+              "hack": "miami-bitcoin-2015",
+              "status": "dormant",
+              "mech": "Lets anyone schedule an oracle feed that loads a web page at a set time, runs their JavaScript against it and publishes the result as a Counterparty broadcast in a bitcoin transaction, which Counterparty bets can settle against as long as both sides trust the OPIDoki server and the page it reads.",
+              "deeply_analyzed": true
           }
       ],
       "bitcoin-as-game-rail": [
           {
               "name": "Bitcoin Pong",
               "year": "2012",
-              "hack": "dead",
-              "status": "unknown",
-              "mech": "multiplayer pong with per-match bitcoin stakes",
-              "deeply_analyzed": false
+              "hack": "berlin-bitcoin-2012",
+              "status": "dead",
+              "mech": "Multiplayer Pong where each paddle move adds 0.01 BTC from a player's in-game balance to a pot, and the server prints each winner's share and address; the code sends no payment.",
+              "deeply_analyzed": true
           },
           {
               "name": "Bitcoin Mages",
               "year": "2012",
-              "hack": "dead",
-              "status": "unknown",
-              "mech": "strategy game with bitcoin stakes",
-              "deeply_analyzed": false
+              "hack": "berlin-bitcoin-2012",
+              "status": "dead",
+              "mech": "An unfinished two player strategy game where each player places mage units by spending an in-game balance shown in BTC and nearby enemy units wear each other down; the code makes no real payments.",
+              "deeply_analyzed": true
           },
           {
               "name": "SuperMarioBits",
               "year": "2015",
-              "hack": "dormant",
+              "hack": "pnp-ccn-bithack-2015",
+              "status": "wound-down",
+              "mech": "Lets a player collect coins in a Super Mario browser game and, at the end of a level, claim one US cent of bitcoin per coin through a ChangeTip tip link, with ChangeTip holding the bitcoin in third party custody.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "BitDoom",
+              "year": "2025",
+              "hack": "bitcoinpp-ai-turbo-2025",
+              "status": "dormant",
+              "mech": "Lets a player pay a 1000 sat Lightning invoice to enter a multiplayer FPS arena, pick up the sats that killed players drop, and cash out by Lightning invoice after escaping through a portal, with every balance held in third party custody by the game operator's wallet.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "Lightning Roulette",
+              "year": "2024",
+              "hack": "bitcoin-games-2024",
               "status": "unknown",
-              "mech": "Super Mario with bitcoin per-level payments",
+              "mech": "Spin, Bet, Win: Lightning Fast Roulette on the Bitcoin Lightning Network. (Relocated from bitcoin-games-2019 per 2026-04-19 audit.)",
               "deeply_analyzed": false
           },
           {
-              "name": "Space Shooter, BitDoom, Lightning Roulette, Autonomous-Rekt",
-              "year": "2024-2025",
-              "hack": "",
-              "status": "unknown",
-              "mech": "",
-              "deeply_analyzed": false
+              "name": "CoinPlanter",
+              "year": "2014",
+              "hack": "coinbase-bithack-2014",
+              "status": "dead",
+              "mech": "Lets a user plant a bitcoin amount at a geographic location so someone else can later walk there to claim it.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "Super Mario Sats",
+              "year": "2023",
+              "hack": "satsx-2023",
+              "status": "source-not-published",
+              "mech": "A modified Super Mario NES game in which, as the builder and the event organizer describe it, collecting coins paid the player sats over Lightning and sats sent to the game gave Mario power-ups.",
+              "deeply_analyzed": true
           }
       ],
-      "bitcoin-as-product-enabler": [],
+      "bitcoin-as-product-enabler": [
+          {
+              "name": "Pathos (renamed Agora)",
+              "year": "2026",
+              "hack": "hrf-ai-hack-2026",
+              "status": "alive",
+              "mech": "Lets a dissident in an authoritarian country join a country-specific Nostr feed and earn sats for documenting events on the ground through pledges paid out as zaps, and lets donors fund campaigns by paying a bitcoin address on chain, with a built-in self custody wallet for holding and spending.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "Arakne",
+              "year": "2026",
+              "hack": "hack4freedom-sao-paulo-2026",
+              "status": "dormant",
+              "mech": "Lets a person borrow sats from a shared pool and repay over Pix inside a crochet lesson app that hides the money features behind a drawn gesture, with wallets held in third party custody at Coinos.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "Elas Recebem Hoje",
+              "year": "2026",
+              "hack": "hack4freedom-sao-paulo-2026",
+              "status": "wound-down",
+              "mech": "Lets a freelancer record a payment due from abroad, have the payer confirm it and authorize repayment over Nostr Wallet Connect, and publish a public pool for it over Nostr, with contributions to the pool not yet open.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "Iris",
+              "year": "2026",
+              "hack": "hack4freedom-sao-paulo-2026",
+              "status": "dormant",
+              "mech": "Lets invited members run a savings circle, meant to fund hormone therapy, in which five people pool sats over Lightning and each round's pot is paid to one of them from a platform wallet (third party custody).",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "Resilience",
+              "year": "2026",
+              "hack": "hack4freedom-nairobi-2026",
+              "status": "alive",
+              "mech": "Lets people facing gender-based violence message counselors in encrypted Nostr chats, with a backend API that creates Lightning donation invoices and pays approved emergency disbursements from an organisation's wallet (third party custody), while the web app's donation and wallet screens are test mock-ups that move no money.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "Spill",
+              "year": "2026",
+              "hack": "hack4freedom-nairobi-2026",
+              "status": "alive",
+              "mech": "Lets people post and read community reports over Nostr and, where a server with a Cashu mint is configured, tip authors in ecash from a wallet funded by Lightning invoices (third party custody by the mint).",
+              "deeply_analyzed": true
+          }
+      ],
       "bitcoin-features-in-wallets": [],
       "cash-bitcoin-kiosk": [
           {
               "name": "LightningATM",
               "year": "2020-2021",
-              "hack": "fulmo-2020-may",
-              "status": "alive",
-              "mech": "DIY Lightning-cash kiosk by 21isenough; explicit hobbyist scope per creator; last release v0.3.1 May 2023",
+              "hack": "fulmo-2020-apr",
+              "status": "dormant",
+              "mech": "Lets a bitcoin enthusiast, conference organizer, or meetup host run a coin-acceptor kiosk that converts physical coins into Lightning sats on the spot so newcomers can leave with a funded Lightning wallet without buying from an exchange.",
               "deeply_analyzed": true
           },
           {
@@ -1285,17 +1358,17 @@
               "name": "Bitcoin-PAL",
               "year": "2023",
               "hack": "ai4all-2023",
-              "status": "unknown",
-              "mech": "docs contributors auto-paid sats to Lightning Address on merged contributions via GitHub Actions; dormant since July 2023",
-              "deeply_analyzed": false
+              "status": "dormant",
+              "mech": "Lets a bitcoin learner ask a local LLM that answers from a curated open library, while a GitHub Actions workflow pays 85 sats from the team's LND node to the Lightning Address in the title of a closed pull request that changes the library's documents.",
+              "deeply_analyzed": true
           },
           {
               "name": "Lightning Bounties",
               "year": "2024",
               "hack": "mit-bitcoin-2024",
-              "status": "unknown",
-              "mech": "pays open-source developers in BTC for merged GitHub contributions (PR-merge bounty platform)",
-              "deeply_analyzed": false
+              "status": "alive",
+              "mech": "Lets a maintainer add GitHub Actions that ask each new pull request for a 1 sat Lightning payment against spam, post an LLM summary and security check of the diff when a review is requested, and pay the invoice saved in reward.txt from the maintainer's LNbits wallet when the pull request is merged.",
+              "deeply_analyzed": true
           },
           {
               "name": "OpenAutoPay",
@@ -1306,12 +1379,12 @@
               "deeply_analyzed": false
           },
           {
-              "name": "Pathos / Agora",
+              "name": "Taska",
               "year": "2026",
-              "hack": "hrf-ai-hack-2026",
-              "status": "unknown",
-              "mech": "Nostr + Lightning + Bluetooth-mesh activist platform with bitcoin bounties for dissidents (primary fit: offline-bitcoin; secondary: auto-pay)",
-              "deeply_analyzed": false
+              "hack": "hack4freedom-nairobi-2026",
+              "status": "alive",
+              "mech": "Lets a company have people who know a language check its AI's answers, with evaluators and reviewers paid to their own Lightning address once a review is approved, from company credit that Taska holds (third party custody).",
+              "deeply_analyzed": true
           }
       ],
       "cost-of-spending": [],
@@ -1320,33 +1393,25 @@
               "name": "NostrPIX",
               "year": "2025",
               "hack": "bitcoinpp-beach-2025",
-              "status": "alive",
-              "mech": "Pix-to-Lightning bridge for Brazilian remittance via NWC",
-              "deeply_analyzed": false
-          },
-          {
-              "name": "AgriMint",
-              "year": "2022",
-              "hack": "lol-1-2022",
-              "status": "unknown",
-              "mech": "Self-sovereign micro-banking app for African agricultural cooperatives",
-              "deeply_analyzed": false
+              "status": "wound-down",
+              "mech": "Lets someone top up a balance in sats over Lightning, held in third party custody by the service, and spend it by scanning a Pix QR code or entering a Pix key, with the service paying the recipient in reais.",
+              "deeply_analyzed": true
           },
           {
               "name": "Swapido",
               "year": "2025",
               "hack": "nwc-hackathon-2025",
               "status": "alive",
-              "mech": "Non-custodial Lightning-to-peso off-ramp for Mexico via SPEI",
-              "deeply_analyzed": false
+              "mech": "Lets a bitcoiner in Mexico convert sats to Mexican pesos and send them via SPEI to any bank account, debit card, or mobile number in under a minute without custody.",
+              "deeply_analyzed": true
           },
           {
               "name": "PISTO.NET",
               "year": "2021",
               "hack": "bitcoin-bankathon-2021",
-              "status": "dead",
-              "mech": "Open banking payment system for digital gift cards and bitcoin remittances",
-              "deeply_analyzed": false
+              "status": "dormant",
+              "mech": "Lets a Salvadoran merchant issue a prepaid QR gift card account, denominated in US dollars and held in third party custody on an Open Bank Project ledger, that a relative abroad can reload by paying a bitcoin invoice through BTCPay Server, so the holder can pay at that merchant by showing the QR code with no internet on their own phone.",
+              "deeply_analyzed": true
           },
           {
               "name": "Lightning Remit",
@@ -1393,20 +1458,20 @@
           {
               "name": "Coinswap",
               "year": "2014",
-              "hack": "dead",
-              "status": "unknown",
-              "mech": "peer-to-peer swap using bitcoin multisig escrow, predates atomic-swap HTLC proposals (2017+)",
-              "deeply_analyzed": false
+              "hack": "berlin-bitcoin-2014",
+              "status": "source-not-published",
+              "mech": "Lets two parties swap coins of different cryptocurrencies, such as dogecoin for bitcoin, by paying into multi-signature escrow addresses held in collaborative custody, where Coinswap holds one key and signs a refund when the other side never pays.",
+              "deeply_analyzed": true
           }
       ],
       "diy-bitcoin-hardware": [
           {
-              "name": "Bowser",
+              "name": "Bowser DIY Hardware Wallet",
               "year": "2020",
               "hack": "fulmo-2020-jun",
-              "status": "wound-down",
-              "mech": "M5Stack ESP32 DIY signing device by arcbtc; codebase absorbed into LNbits hardware-wallet repo (archived 2022)",
-              "deeply_analyzed": false
+              "status": "alive",
+              "mech": "Lets a hobbyist or maker build their own offline bitcoin signing device on an M5Stack ESP32 kit that signs Electrum partial transactions passed on an SD card, keeping self custody of their keys without relying on a commercial hardware wallet maker.",
+              "deeply_analyzed": true
           },
           {
               "name": "Bitaxe authentication",
@@ -1429,50 +1494,26 @@
           {
               "name": "Polar",
               "year": "2019",
-              "hack": "alive",
-              "status": "unknown",
-              "mech": "one-click Lightning regtest network",
-              "deeply_analyzed": false
+              "hack": "strike-2019",
+              "status": "alive",
+              "mech": "Lets a Lightning developer spin up a local regtest network of bitcoin and Lightning nodes in a few clicks so they can open channels, test payments, and iterate on wallet/app code without touching mainnet or hand-editing config files.",
+              "deeply_analyzed": true
           },
           {
               "name": "BitScript",
               "year": "2017",
-              "hack": "wound-down",
-              "status": "unknown",
-              "mech": "bitcoin script execution and debugging environment",
-              "deeply_analyzed": false
+              "hack": "distributed-markets-2017",
+              "status": "wound-down",
+              "mech": "Lets a developer view a fixed sample bitcoin Script in an unfinished mobile and web editor prototype, with an interpreter that runs only small number pushes and OP_ADD.",
+              "deeply_analyzed": true
           },
           {
               "name": "Simplicity Playground",
               "year": "2025",
-              "hack": "dormant",
-              "status": "unknown",
-              "mech": "Simplicity language playground",
-              "deeply_analyzed": false
-          },
-          {
-              "name": "TANOS",
-              "year": "2025",
-              "hack": "dormant",
-              "status": "unknown",
-              "mech": "L2 test environment",
-              "deeply_analyzed": false
-          },
-          {
-              "name": "MareNostrum",
-              "year": "2025",
-              "hack": "dormant",
-              "status": "unknown",
-              "mech": "test environment for L2 work",
-              "deeply_analyzed": false
-          },
-          {
-              "name": "Warnet",
-              "year": "",
-              "hack": "alive",
-              "status": "unknown",
-              "mech": "Bitcoin Core network simulation at scale via Kubernetes",
-              "deeply_analyzed": false
+              "hack": "satshack-3-2025",
+              "status": "dormant",
+              "mech": "Lets a SimplicityHL contract author write code in a browser IDE with LSP-backed syntax highlighting, autocomplete, and inline errors so the edit loop matches mainstream smart-contract tooling.",
+              "deeply_analyzed": true
           }
       ],
       "gen-z-bitcoin": [],
@@ -1482,8 +1523,16 @@
               "year": "2022",
               "hack": "lol-1-2022",
               "status": "alive",
-              "mech": "Game-based educational tool for would-be bitcoin developers; browser coding puzzles teaching bitcoin protocol; deep-scrape pending (shape-load-bearing anchor for this job)",
-              "deeply_analyzed": false
+              "mech": "Lets a person learn how bitcoin works by completing coding challenges inside a story game in the browser.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "Bitcoin Institute Technology",
+              "year": "2018",
+              "hack": "miami-bitcoin-2018",
+              "status": "dormant",
+              "mech": "Lets a person browse bitcoin lesson menus and write JavaScript for a private key hashing exercise that the app checks in the browser.",
+              "deeply_analyzed": true
           }
       ],
       "learn-by-doing": [
@@ -1491,25 +1540,17 @@
               "name": "Bitcoin Academy",
               "year": "2018",
               "hack": "mit-bitcoin-2018",
-              "status": "unknown",
-              "mech": "Hands-on Bitcoin lessons; Best Bitcoin Hack; the pass-3 original anchor for the newcomer-literacy cluster",
+              "status": "dead",
+              "mech": "Lets a bitcoin newcomer work through an interactive lesson in a prototype that interacts with the Coinbase API, with a pitch that also covered account security and public addresses.",
               "deeply_analyzed": true
           },
           {
               "name": "Bitcoin-PAL",
               "year": "2023",
               "hack": "ai4all-2023",
-              "status": "unknown",
-              "mech": "Chat with LLM trained on curated bitcoin library (primary fit is `contributor-autopay`; secondary fit here as a guided-learning interface)",
+              "status": "dormant",
+              "mech": "Lets a bitcoin learner ask a local LLM that answers from a curated open library, while a GitHub Actions workflow pays 85 sats from the team's LND node to the Lightning Address in the title of a closed pull request that changes the library's documents.",
               "deeply_analyzed": true
-          },
-          {
-              "name": "ChatBTC",
-              "year": "2024",
-              "hack": "satshack-2-2024",
-              "status": "unknown",
-              "mech": "Chat with OpenAI assistant, pay sats per 5-message bundle",
-              "deeply_analyzed": false
           },
           {
               "name": "BitWise",
@@ -1536,14 +1577,6 @@
               "deeply_analyzed": false
           },
           {
-              "name": "BitLearn",
-              "year": "2025",
-              "hack": "bitcoinpp-sovereignty-2025",
-              "status": "unknown",
-              "mech": "",
-              "deeply_analyzed": false
-          },
-          {
               "name": "Block Chain Quest",
               "year": "2025",
               "hack": "bitcoin-2025-official",
@@ -1558,16 +1591,56 @@
               "status": "unknown",
               "mech": "Responsibility chart LApp for children to learn about crypto while earning",
               "deeply_analyzed": false
+          },
+          {
+              "name": "SatQuest",
+              "year": "2026",
+              "hack": "hack4freedom-lagos-2026",
+              "status": "unknown",
+              "mech": "mobile game teaching bitcoin and Lightning across 26 levels, paying players real sats through non-custodial wallets",
+              "deeply_analyzed": false
+          },
+          {
+              "name": "BitPath",
+              "year": "2026",
+              "hack": "hack4freedom-lagos-2026",
+              "status": "unknown",
+              "mech": "AI conversational tutor for bitcoin and financial literacy with quizzes and gamified sat rewards",
+              "deeply_analyzed": false
+          },
+          {
+              "name": "Bit no Corre",
+              "year": "2026",
+              "hack": "hack4freedom-sao-paulo-2026",
+              "status": "dormant",
+              "mech": "Lets people study bitcoin lessons for XP and send and receive bitcoin in a self custody wallet inside the same app.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "Bitcoin Institute Technology",
+              "year": "2018",
+              "hack": "miami-bitcoin-2018",
+              "status": "dormant",
+              "mech": "Lets a person browse bitcoin lesson menus and write JavaScript for a private key hashing exercise that the app checks in the browser.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "SatVantage",
+              "year": "2026",
+              "hack": "hack4freedom-sao-paulo-2026",
+              "status": "dormant",
+              "mech": "Lets a person earn test network sats by answering a chat mentor's bitcoin questions (unclaimed rewards are held in third party custody), pay test network Lightning invoices from their own wallet over Nostr Wallet Connect with a warning on unusual amounts, timestamp an inheritance plan, and check web pages for scam signs with a browser extension.",
+              "deeply_analyzed": true
           }
       ],
       "lightning-channel-autopilot": [
           {
               "name": "Lightning Network Autopilot",
-              "year": "2019+",
-              "hack": "",
-              "status": "unknown",
-              "mech": "autopilot for channel decisions",
-              "deeply_analyzed": false
+              "year": "2019",
+              "hack": "bitcoin-games-2019",
+              "status": "dormant",
+              "mech": "Lets a Lightning node operator know which peers to open channels with and how much capital to allocate so their node becomes more useful for routing without manual topology analysis.",
+              "deeply_analyzed": true
           }
       ],
       "lightning-on-the-web": [
@@ -1576,40 +1649,32 @@
               "year": "2023",
               "hack": "lol-2-2023",
               "status": "alive",
-              "mech": "One-button Lightning wallet connector for any webapp via NWC; v3.12.2 shipped Feb 2026",
-              "deeply_analyzed": false
+              "mech": "Lets a webapp author drop a single button into their site so any visitor can connect their Lightning wallet (Alby Hub, LNC, LNbits, any NWC wallet) and pay invoices without installing a browser extension.",
+              "deeply_analyzed": true
           },
           {
               "name": "LNbits",
               "year": "2020",
               "hack": "fulmo-2020-may",
-              "status": "alive",
+              "status": "unknown",
               "mech": "Self-hostable Lightning accounts server with LNURL-pay and Lightning Address extensions; v1.0.0 in 2025",
               "deeply_analyzed": false
           },
           {
               "name": "Lightning Browser Extension",
-              "year": "2020-2021",
+              "year": "2020",
               "hack": "fulmo-2020-dec",
-              "status": "alive",
+              "status": "unknown",
               "mech": "Browser extension enabling Lightning payments across multiple node implementations; maintained by Alby",
               "deeply_analyzed": false
           },
           {
-              "name": "Moneysocket / Costanza",
-              "year": "2020-2021",
+              "name": "Moneysocket wallet (costanza)",
+              "year": "2020",
               "hack": "fulmo-2020-dec",
               "status": "dormant",
-              "mech": "Browser Lightning wallet speaking custom Moneysocket protocol so other apps can drive it without custodying funds",
-              "deeply_analyzed": false
-          },
-          {
-              "name": "Lightning Welder",
-              "year": "2024",
-              "hack": "bitcoinpp-ecash-2024",
-              "status": "unknown",
-              "mech": "Browser bridge for BOLT-11 wallets to pay BOLT-12 offers",
-              "deeply_analyzed": false
+              "mech": "Lets a user pay/receive Lightning micropayments in a browser via the Moneysocket protocol so other apps can drive the wallet without custodying funds.",
+              "deeply_analyzed": true
           },
           {
               "name": "Fedimint-Web",
@@ -1625,58 +1690,82 @@
           {
               "name": "BitWall",
               "year": "2013",
-              "hack": "dead",
-              "status": "unknown",
-              "mech": "paywalled article",
-              "deeply_analyzed": false
+              "hack": "san-jose-bitcoin-2013",
+              "status": "wound-down",
+              "mech": "Lets an online publisher monetize individual articles via bitcoin micropayments without the credit-card fee minimum that makes sub-dollar pricing unviable.",
+              "deeply_analyzed": true
           },
           {
               "name": "Bittunes",
               "year": "2013",
-              "hack": "dead",
-              "status": "unknown",
-              "mech": "P2P music royalties",
-              "deeply_analyzed": false
+              "hack": "san-jose-bitcoin-2013",
+              "status": "dead",
+              "mech": "Lets an independent musician get paid in bitcoin directly for every copy of their music propagating through a peer-to-peer distribution network, without surrendering royalties to a streaming-service middle layer.",
+              "deeply_analyzed": true
           },
           {
               "name": "Payable Links",
               "year": "2019",
-              "hack": "dormant",
-              "status": "unknown",
-              "mech": "per-link content",
-              "deeply_analyzed": false
+              "hack": "lightning-hack-day-hk-2019",
+              "status": "source-not-published",
+              "mech": "Lets people sell digital goods for Lightning payments, using their own node, a bitcoin address or the OpenNode API.",
+              "deeply_analyzed": true
           },
           {
               "name": "Super-Sat",
               "year": "2024",
-              "hack": "dormant",
-              "status": "unknown",
-              "mech": "creator monetization",
-              "deeply_analyzed": false
+              "hack": "bitcoin-games-2024",
+              "status": "dormant",
+              "mech": "Lets a YouTube live viewer try a Lightning superchat in a Lightspark regtest prototype, where the app's own node issues the BOLT11 invoice and pays it when Pay Now is pressed, then posts the message to the live chat, with the creator's Lightning address only written into the invoice metadata.",
+              "deeply_analyzed": true
           },
           {
               "name": "Knowledge Vault",
               "year": "2026",
-              "hack": "dormant",
-              "status": "unknown",
-              "mech": "per-piece content",
-              "deeply_analyzed": false
-          },
-          {
-              "name": "PhotoBolt",
-              "year": "",
-              "hack": "dormant",
-              "status": "unknown",
-              "mech": "paid AI photo editing",
-              "deeply_analyzed": false
+              "hack": "mit-bitcoin-2026",
+              "status": "dormant",
+              "mech": "Lets a knowledge holder encrypt documents on their own machine and answer queries from them through an API that returns HTTP 402 with an invoice per query, where payment is simulated in the default demo mode and is a real Lightning invoice from the holder's LNbits wallet when configured.",
+              "deeply_analyzed": true
           },
           {
               "name": "Satosh-E",
-              "year": "",
-              "hack": "dormant",
-              "status": "unknown",
-              "mech": "pay-per-image AI generation",
-              "deeply_analyzed": false
+              "year": "2023",
+              "hack": "mit-bitcoin-2023",
+              "status": "dormant",
+              "mech": "Lets a visitor turn a text prompt into a DALL-E image in a demo web app funded by Lightning deposits to one shared wallet held by the operator (third party custody), where the 10 sat price per image is counted against that shared balance and enforced only by the submit button in the browser.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "ChatBTC",
+              "year": "2024",
+              "hack": "satshack-2-2024",
+              "status": "dormant",
+              "mech": "Lets a user chat with a Gemini assistant that prices each reply at one sat per token and creates a Lightning invoice for it on a Lightspark node in third party custody, with the demo paying that invoice from a second Lightspark test node instead of the user's own wallet.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "ANZA",
+              "year": "2026",
+              "hack": "hack4freedom-nairobi-2026",
+              "status": "dormant",
+              "mech": "Lets a creator running it locally sign license terms for uploaded content as a Nostr event and have a brand pay by Lightning invoice into the server operator's single local LND test node (third party custody for any creator who does not run that node), after which a signed license record can be issued.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "SatsMeter",
+              "year": "2026",
+              "hack": "hack4freedom-sao-paulo-2026",
+              "status": "dormant",
+              "mech": "Lets an energy supplier meter a load with an ESP32, charge it in sats as it consumes through payments between LNbits wallets held in third party custody, and cut or restore power by relay.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "Sauti",
+              "year": "2026",
+              "hack": "hack4freedom-nairobi-2026",
+              "status": "dormant",
+              "mech": "A prototype publishing app where a person can browse a library, read free chapters and connect a Nostr key as a pen name, while paid chapter checkout, written to request Lightning invoices from one fixed team address, fails in this build because its screens use values the code does not define.",
+              "deeply_analyzed": true
           }
       ],
       "monetize-unsolicited-contact": [
@@ -1684,9 +1773,9 @@
               "name": "Mailman",
               "year": "2015",
               "hack": "coinbase-bithack-v2-2015",
-              "status": "dead",
-              "mech": "Bitcoin email paywall, 1st place + $10K + Boost VC accelerator",
-              "deeply_analyzed": false
+              "status": "wound-down",
+              "mech": "Lets a sender copy Mailman on an email and pay a bitcoin reward to a deposit address so the recipient is credited the reward for replying, with the funds held in Mailman's Coinbase account under third party custody.",
+              "deeply_analyzed": true
           },
           {
               "name": "Satmail",
@@ -1702,40 +1791,16 @@
               "name": "Forkscanner",
               "year": "2023",
               "hack": "mit-bitcoin-2023",
-              "status": "alive",
-              "mech": "Real-time Bitcoin network monitoring and fork/stale-block notifications",
-              "deeply_analyzed": true
-          },
-          {
-              "name": "OP_RETURN.space",
-              "year": "2025",
-              "hack": "bitcoinpp-pool-2025",
-              "status": "alive",
-              "mech": "Explorer simulating an unlimited OP_RETURN chain",
+              "status": "dormant",
+              "mech": "Lets a node operator view chaintips and recent blocks across the bitcoin nodes their Forkscanner backend watches, add nodes, submit a block, and see alerts in the page when one of those nodes reports a fork.",
               "deeply_analyzed": true
           },
           {
               "name": "memepool.cool",
               "year": "2025",
               "hack": "bitcoinpp-pool-2025",
-              "status": "unknown",
-              "mech": "Live browser-based Bitcoin mempool explorer",
-              "deeply_analyzed": true
-          },
-          {
-              "name": "Sats Guardian",
-              "year": "2025",
-              "hack": "bitcoinpp-beach-2025",
-              "status": "alive",
-              "mech": "On-chain watchtower detecting theft in real-time with recovery transactions",
-              "deeply_analyzed": true
-          },
-          {
-              "name": "Ordverse",
-              "year": "2023",
-              "hack": "bitcoin-olympics-2023",
-              "status": "unknown",
-              "mech": "Datahub & Search Engine for Recursive Ordinals",
+              "status": "dormant",
+              "mech": "Lets a visitor scroll a feed of transaction hex from a mempool snapshot with inscription overlays so they can see raw transaction structure alongside embedded data.",
               "deeply_analyzed": true
           },
           {
@@ -1743,71 +1808,88 @@
               "year": "2012",
               "hack": "berlin-bitcoin-2012",
               "status": "dead",
-              "mech": "Real-time mempool conflict detection",
+              "mech": "Lets someone waiting on an unconfirmed payment paste its raw transaction and watch the bitcoin peer to peer network for any relayed transaction that spends the same inputs, stopping with an alert at the first one seen.",
               "deeply_analyzed": true
           }
       ],
-      "node-activity-viewer": [],
+      "node-activity-viewer": [
+          {
+              "name": "Wiinode",
+              "year": "2019",
+              "hack": "miami-bitcoin-2019",
+              "status": "dormant",
+              "mech": "Lets a person view their own LND node's block height, peer count, open channel count and on chain balance from a desktop dashboard and send an on chain payment from it (self custody), beside a bitcoin price chart and an r/bitcoin feed.",
+              "deeply_analyzed": true
+          }
+      ],
       "node-operator-mempool-policy": [
           {
               "name": "garbageman",
-              "year": "2024+",
-              "hack": "",
-              "status": "unknown",
-              "mech": "configurable mempool filtering",
-              "deeply_analyzed": false
+              "year": "2025",
+              "hack": "bitcoinpp-pool-2025",
+              "status": "alive",
+              "mech": "Lets a Bitcoin Knots operator masquerade as a Libre Relay node so garbage-relaying peers connect and then have their spam transactions silently dropped instead of forwarded.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "Runtime BTC Knots policy changes",
+              "year": "2025",
+              "hack": "bitcoinpp-pool-2025",
+              "status": "dormant",
+              "mech": "Patches a Bitcoin Knots node to run Lua scripts from a folder whenever it checks a transaction for the mempool and reject it if a script returns false, as a proof of concept in which the scripts receive no transaction details and the folder path is hardcoded.",
+              "deeply_analyzed": true
           }
       ],
       "offline-bitcoin": [
           {
-              "name": "Offline transactions for BitcoinJ/Android",
+              "name": "Offline transactions for BitcoinJ/Android wallet",
               "year": "2012",
-              "hack": "",
-              "status": "unknown",
-              "mech": "Bluetooth + MAC-in-QR for offline bitcoin payments",
-              "deeply_analyzed": false
+              "hack": "berlin-bitcoin-2012",
+              "status": "alive",
+              "mech": "Lets a payer hand a signed bitcoin transaction straight to a nearby recipient's phone over Bluetooth, using the Bluetooth address carried in the payment request QR code, so the recipient sees the pending payment before either phone has reached the network to broadcast it.",
+              "deeply_analyzed": true
           },
           {
               "name": "TxtCoin",
               "year": "2014",
-              "hack": "dead",
-              "status": "unknown",
-              "mech": "SMS-based wallet for feature phones",
-              "deeply_analyzed": false
+              "hack": "bay-bithack-2014",
+              "status": "wound-down",
+              "mech": "Lets a person without internet access or a smartphone send and receive bitcoin by SMS commands, using a Blockchain.info wallet the service creates for their phone number and controls with a password stored on its server, which is third party custody.",
+              "deeply_analyzed": true
           },
           {
               "name": "Mesh Lightning",
               "year": "2025",
-              "hack": "",
-              "status": "unknown",
-              "mech": "Lightning over Bluetooth mesh",
-              "deeply_analyzed": false
+              "hack": "satshack-3-2025",
+              "status": "dormant",
+              "mech": "Prototype for paying Lightning invoices while offline: the app is written to pass the invoice over Bluetooth LE toward a phone with internet, where the published code only simulates the payment.",
+              "deeply_analyzed": true
           },
           {
-              "name": "Pathos / Agora",
-              "year": "2026",
-              "hack": "dormant",
-              "status": "unknown",
-              "mech": "bitcoin messaging over Bluetooth mesh during internet cuts",
-              "deeply_analyzed": false
+              "name": "AgriMint",
+              "year": "2022",
+              "hack": "lol-1-2022",
+              "status": "dormant",
+              "mech": "Lets a member of a rural agricultural cooperative hold sats as Fedimint ecash and send them to other members from a feature phone over USSD, with the bitcoin in third party custody with the cooperative's guardians.",
+              "deeply_analyzed": true
           }
       ],
       "p2p-marketplace": [
           {
               "name": "Seller.Trade",
               "year": "2015",
-              "hack": "dead",
-              "status": "unknown",
-              "mech": "BitTorrent DHT + BitPay marketplace",
-              "deeply_analyzed": false
+              "hack": "miami-bitcoin-2015",
+              "status": "dormant",
+              "mech": "Lets a seller with a BitPay account run a p2p store node on the BitTorrent DHT so buyers can browse and pay in bitcoin without a third-party marketplace.",
+              "deeply_analyzed": true
           },
           {
               "name": "Shopstr",
-              "year": "2024",
-              "hack": "bitcoin-games-2024",
-              "status": "unknown",
-              "mech": "Nostr-based marketplace with Lightning + Cashu, multi-seller",
-              "deeply_analyzed": false
+              "year": "2023-2024",
+              "hack": "nostrasia-2023",
+              "status": "alive",
+              "mech": "Lets a person list goods over Nostr and buy them with bitcoin through Lightning or Cashu ecash, with a built in Cashu wallet whose funds are in third party custody by the mint.",
+              "deeply_analyzed": true
           },
           {
               "name": "Kartapio",
@@ -1824,6 +1906,22 @@
               "status": "unknown",
               "mech": "Nostr-powered marketplace",
               "deeply_analyzed": false
+          },
+          {
+              "name": "SafeSale",
+              "year": "2026",
+              "hack": "hack4freedom-lagos-2026",
+              "status": "dormant",
+              "mech": "Third party custody escrow for social-commerce sellers on Instagram, WhatsApp and Telegram: buyers pay naira by bank transfer, funds are held as bitcoin via MavaPay, and seller identity is on Nostr.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "Bitscy",
+              "year": "2026",
+              "hack": "hack4freedom-lagos-2026",
+              "status": "unknown",
+              "mech": "bitcoin-native marketplace for African women artisans with Lightning checkout and NGN bank withdrawal",
+              "deeply_analyzed": false
           }
       ],
       "proof-of-reserves": [
@@ -1831,8 +1929,8 @@
               "name": "zkpoor",
               "year": "2025",
               "hack": "bitcoinpp-scaling-2025",
-              "status": "unknown",
-              "mech": "Prove bitcoin holdings via STARK proofs without revealing UTXOs; 3rd Overall + Best Privacy Hack at bitcoin++ Scaling 2025",
+              "status": "dormant",
+              "mech": "A hackathon prototype for proving bitcoin holdings without revealing addresses or UTXOs; the web app mocks proof generation and verification, and a separate Cairo program that checks a UTXO is unspent is not wired into it.",
               "deeply_analyzed": true
           }
       ],
@@ -1841,30 +1939,62 @@
           {
               "name": "Live-calculator",
               "year": "2012",
-              "hack": "dead",
-              "status": "unknown",
-              "mech": "live bitcoin price display for restaurants",
-              "deeply_analyzed": false
+              "hack": "berlin-bitcoin-2012",
+              "status": "dead",
+              "mech": "Lets a restaurant or merchant accepting bitcoin get live price calculations so that they can quote correct amounts to customers without manual conversion.",
+              "deeply_analyzed": true
           },
           {
               "name": "acceptbit.com",
               "year": "2012",
-              "hack": "dead",
+              "hack": "berlin-bitcoin-2012",
+              "status": "dormant",
+              "mech": "Lets a merchant accept bitcoin payments from a web server without placing private keys on that server, so a compromised server cannot spend funds.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "ZapCart",
+              "year": "2026",
+              "hack": "hack4freedom-lagos-2026",
               "status": "unknown",
-              "mech": "Electrum master-public-key trick for merchant servers without spend capability",
+              "mech": "mobile point-of-sale for small traders with Lightning QR checkout, inventory, and offline mode",
               "deeply_analyzed": false
+          },
+          {
+              "name": "KoboSats",
+              "year": "2026",
+              "hack": "hack4freedom-lagos-2026",
+              "status": "unknown",
+              "mech": "self-custody Lightning payments for informal market traders over app and USSD, with tamper-proof records on Nostr",
+              "deeply_analyzed": false
+          },
+          {
+              "name": "OwnStack",
+              "year": "2026",
+              "hack": "hack4freedom-lagos-2026",
+              "status": "unknown",
+              "mech": "bitcoin-native business tools for WhatsApp and Instagram sellers: invoices, Lightning payments, and records",
+              "deeply_analyzed": false
+          },
+          {
+              "name": "Talk2Pay",
+              "year": "2026",
+              "hack": "hack4freedom-lagos-2026",
+              "status": "unknown",
+              "mech": "lightweight bitcoin merchant payments via QR, payment links, WhatsApp, and USSD",
+              "deeply_analyzed": false
+          },
+          {
+              "name": "Safaripap",
+              "year": "2026",
+              "hack": "hack4freedom-nairobi-2026",
+              "status": "dormant",
+              "mech": "Lets matatu passengers pay a fare by M-Pesa from the web or a USSD menu (Safaricom's sandbox unless configured otherwise), after which the operator's treasury wallet pays the equivalent sats over Lightning into a wallet for that vehicle on the operator's LNbits account (third party custody).",
+              "deeply_analyzed": true
           }
       ],
       "ui-component-library": [],
       "usable-bitcoin-privacy": [
-          {
-              "name": "Sweepstack",
-              "year": "2025",
-              "hack": "bitcoinpp-privacy-2025",
-              "status": "unknown",
-              "mech": "Get paid to consolidate your UTXOs; Honorable Mentions",
-              "deeply_analyzed": true
-          },
           {
               "name": "Coinfy",
               "year": "2025",
@@ -1893,8 +2023,24 @@
               "name": "Nolooking",
               "year": "2022",
               "hack": "lol-1-2022",
-              "status": "dormant",
-              "mech": "Lightning-channel-opening BIP78 Payjoin: receiver opens one or more channels in the same on-chain tx as an incoming Payjoin payment, breaking input-ownership heuristics",
+              "status": "wound-down",
+              "mech": "Lets an LND node operator send and receive BIP78 payjoin, and in releases before the final alpha open one or more Lightning channels in the same on-chain transaction as an incoming payjoin payment so they save fees, save a confirmation, and break input ownership heuristics.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "eNuts",
+              "year": "2023",
+              "hack": "nostrasia-2023",
+              "status": "alive",
+              "mech": "Lets a person hold, send and receive Cashu ecash on a phone across several mints, pay and receive over Lightning, and recover from a seed phrase, with the mint holding the backing bitcoin (third party custody).",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "Joinstr",
+              "year": "2023",
+              "hack": "nostrasia-2023",
+              "status": "alive",
+              "mech": "Lets a person create or join a coinjoin pool coordinated over Nostr relays with no central coordinator, signing from their own wallet (self custody) through an Electrum plugin, a web app or a command line daemon.",
               "deeply_analyzed": true
           }
       ],
@@ -1903,51 +2049,51 @@
               "name": "BitcoinsWithFriends",
               "year": "2013",
               "hack": "san-jose-bitcoin-2013",
-              "status": "unknown",
-              "mech": "Facebook social-graph onboarding via lending small amounts of bitcoin to friends",
-              "deeply_analyzed": false
-          },
-          {
-              "name": "Aircoin",
-              "year": "2014",
-              "hack": "coinbase-bithack-2014",
-              "status": "unknown",
-              "mech": "mobile proximity transfer to a nearby person; 2nd Place, $5,000",
-              "deeply_analyzed": false
+              "status": "dead",
+              "mech": "Lets a bitcoin-curious newcomer borrow their first small amount of bitcoin from a Facebook friend they already trust, with the loan tracked, skipping the exchange-account step that blocks most first-use attempts.",
+              "deeply_analyzed": true
           },
           {
               "name": "El Dorado",
               "year": "2016",
               "hack": "bay-bithack-2016",
-              "status": "unknown",
-              "mech": "merchant-pushed QR bitcoin loyalty rewards; customer doesn't need to know their wallet address",
-              "deeply_analyzed": false
+              "status": "dormant",
+              "mech": "Mocks up a coffee shop reward flow in which merchant web pages show a QR code and an Android app takes a photo and then displays a fixed message that 120 satoshis were received.",
+              "deeply_analyzed": true
           },
           {
               "name": "Lightsats",
               "year": "2022",
               "hack": "lol-1-2022",
-              "status": "unknown",
-              "mech": "pre-coiner self-onramp via LNURL-withdraw tips and gifts",
-              "deeply_analyzed": false
+              "status": "wound-down",
+              "mech": "Lets a bitcoiner send a Lightning tip to a friend new to bitcoin, who withdraws it to a wallet of their own, with Lightsats holding the sats in third party custody until then (or leaving them in the tipper's wallet over NWC) and returning unclaimed tips it holds to the tipper.",
+              "deeply_analyzed": true
           }
       ],
       "wallet-library-primitives": [
           {
               "name": "BitcoinJ Multisig",
               "year": "2012",
-              "hack": "gitorious-defunct",
-              "status": "unknown",
-              "mech": "multisig support for the Java bitcoin library",
-              "deeply_analyzed": false
+              "hack": "berlin-bitcoin-2012",
+              "status": "source-not-published",
+              "mech": "Lets a BitcoinJ or Android application make multisig transactions, according to the organiser's one line summary of the entry, with no code found to show how it built or sent them.",
+              "deeply_analyzed": true
           },
           {
               "name": "Bitcoin-autosave",
               "year": "2012",
-              "hack": "",
-              "status": "unknown",
-              "mech": "background wallet-state autosave for BitcoinJ",
-              "deeply_analyzed": false
+              "hack": "berlin-bitcoin-2012",
+              "status": "alive",
+              "mech": "Lets a BitcoinJ wallet application persist state automatically in the background so that a crash or abrupt shutdown does not lose recent transaction history.",
+              "deeply_analyzed": true
+          },
+          {
+              "name": "descriptor-encrypt",
+              "year": "2025",
+              "hack": "bitcoin-2025-official",
+              "status": "alive",
+              "mech": "Lets a wallet author encrypt a bitcoin descriptor so only the keyholders required by its spending policy can recover it.",
+              "deeply_analyzed": true
           }
       ]
   };
@@ -2042,9 +2188,9 @@
     }
     const chipsHtml = Object.entries(filterState).flatMap(([dim, set]) =>
       [...set].map(v => {
-        const opt = document.querySelector(`#${popByDim[dim]} .fb-opt[data-value="${v}"]`);
-        const label = opt?.firstElementChild?.textContent.trim() || v;
-        return `<span class="fb-chip"><span>${label}</span><button class="fb-chip-x" type="button" data-dim="${dim}" data-value="${v}" aria-label="Remove ${label} filter">×</button></span>`;
+        const opt = document.querySelector(`#${popByDim[dim]} .fb-opt[data-value="${CSS.escape(v)}"]`);
+        const label = escapeHTML(opt?.firstElementChild?.textContent.trim() || v);
+        return `<span class="fb-chip"><span>${label}</span><button class="fb-chip-x" type="button" data-dim="${dim}" data-value="${escapeHTML(v)}" aria-label="Remove ${label} filter">×</button></span>`;
       })
     ).join('');
     const countHtml = visible === 0
@@ -2056,7 +2202,7 @@
       btn.addEventListener('click', () => {
         const { dim, value } = btn.dataset;
         filterState[dim].delete(value);
-        const opt = document.querySelector(`#${popByDim[dim]} .fb-opt[data-value="${value}"]`);
+        const opt = document.querySelector(`#${popByDim[dim]} .fb-opt[data-value="${CSS.escape(value)}"]`);
         if (opt) {
           opt.classList.remove('active');
           opt.setAttribute('aria-checked', 'false');
