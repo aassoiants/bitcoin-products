@@ -11,7 +11,7 @@ The bitcoin ecosystem's open problems are visible only to people already deep in
 We built bitcoinproducts.xyz to fix that. Two surfaces over one data layer:
 
 - **IDEAS.TXT** is 35 forward-looking ideas, each anchored in a decade of past attempts so you can see what's been tried and where the openings are.
-- **PRODUCTS.TXT** is 102 bitcoin products read end to end plus 515 indexed across 121 hackathons since 2012. Filterable by year, hackathon, status, category, spec, and more.
+- **PRODUCTS.TXT** is 101 bitcoin products read end to end plus 515 indexed across 121 hackathons since 2012. Filterable by year, hackathon, status, category, spec, and more.
 
 For motivated bitcoin builders picking their next project. For strategists mapping the arc. For researchers tracking who built what when. The archive collapses your search-cost from "scroll twelve dead galleries" to "open one page, filter, decide."
 
@@ -71,7 +71,7 @@ See [`data/ideas/wallet-less-recipient.md`](data/ideas/wallet-less-recipient.md)
 
 ### `data/products/`
 
-102 per-product canonical files. One `.md` per deeply analyzed product. The slug is the filename (no in-file field). Each file has these fields:
+101 per-product canonical files. One `.md` per deeply analyzed product. The slug is the filename (no in-file field). Each file has these fields:
 
 - **name**: the product's displayed name.
 - **year**: year of the hackathon submission. Comma-separated if multi-event.

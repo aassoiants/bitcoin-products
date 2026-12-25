@@ -30,7 +30,7 @@ repo root/
 │       ├── products/                           the product archive
 │       │   ├── README.md                       schema + vocabulary docs
 │       │   ├── 0-masterlist.md                 977-row catalog (all scopes, all events)
-│       │   ├── nolooking.md                    102 deep entries
+│       │   ├── nolooking.md                    101 deep entries
 │       │   └── ...
 │       │
 │       └── sources/                            121 per-hackathon files
@@ -69,7 +69,7 @@ Two layers in one folder.
 
 **Bulk index** (`0-masterlist.md`): 977 rows, one per submission across every event we've cataloged. Each row carries Name, Team, Tagline, Scope, Hackathons, Link, and a Deep flag. This is the raw inventory.
 
-**Deep entries** (`{slug}.md`): 102 files, one per deeply analyzed product. Rich schema (~20 fields including `description`, `status`, `awards`, `source_code`, `last_activity`, `hackathon_slug`).
+**Deep entries** (`{slug}.md`): 101 files, one per deeply analyzed product. Rich schema (~20 fields including `description`, `status`, `awards`, `source_code`, `last_activity`, `hackathon_slug`).
 
 Schema + scope vocabulary in [`data/products/README.md`](data/products/README.md).
 
@@ -120,15 +120,15 @@ The numbers you'll see across the site and the data:
         the subset that passes the scope gate (rendered publicly)
         the rest: shitcoin, unclear, excluded, withdrawn (private record only)
 
-102   deeply analyzed
+101   deeply analyzed
         have a per-product .md with full schema; rich modal card on the live site
 
 515   indexed but not deep
         bitcoin-scope row in the masterlist, no per-product .md yet
         renders as a stub card with the dashed "indexed only" treatment
 
-617   total cards on /products.html
-        102 deep + 515 breadth (516 rows, less one duplicate name merged at build time)
+616   total cards on /products.html
+        101 deep + 515 breadth (516 rows, less one duplicate name merged at build time)
 ```
 
 The hackathon side is simpler:
@@ -137,7 +137,7 @@ The hackathon side is simpler:
 121   per-hackathon files in data/sources/
         the events we've cataloged at all, regardless of how many products surfaced
 
-  56  events with at least one deeply analyzed product
+  55  events with at least one deeply analyzed product
         the rest are registry-only or breadth-only
 ```
 
@@ -149,7 +149,7 @@ The hackathon side is simpler:
 |---|---|---|
 | `site/index.html` | landing page (manifesto, scoreboard, three teasers) | hardcoded numbers + 3-row teaser table linking to `/product/{slug}` |
 | `site/ideas.html` | 35 cards + filter + modal | cards hand-authored HTML; `window.ideaProducts` JS object built from `data/ideas/` past-products sections |
-| `site/products.html` | 617 cards + filter + modal | `const products = [...]` JSON inlined, built from `data/products/` (deep + masterlist), `data/ideas/` (for the ideas_matches field), `data/sources/` (for hackathon labels) |
+| `site/products.html` | 616 cards + filter + modal | `const products = [...]` JSON inlined, built from `data/products/` (deep + masterlist), `data/ideas/` (for the ideas_matches field), `data/sources/` (for hackathon labels) |
 | `site/404.html` | URL routing | regex rewrites `/idea/{slug}` → `/ideas.html#idea/{slug}`, `/product/{slug}` → `/products.html#product/{slug}` |
 | `site/og.png` | social preview image | shared across all three pages via og:image |
 | `site/CNAME` | custom domain | tells GitHub Pages to serve at `bitcoinproducts.xyz` |
@@ -161,8 +161,8 @@ The hackathon side is simpler:
 
 When someone opens `/products.html`:
 
-1. GitHub Pages serves the static `site/products.html` (all 617 products inlined as JSON).
-2. JS renders the 102 deep cards (default analysis filter is "deeply analyzed").
+1. GitHub Pages serves the static `site/products.html` (all 616 products inlined as JSON).
+2. JS renders the 101 deep cards (default analysis filter is "deeply analyzed").
 3. User unticks the filter or adds "lightly analyzed" → 515 breadth cards render too.
 4. User clicks a card → modal opens with all schema fields from the inlined JSON.
 5. The modal's "ideas match" field shows links to `/idea/{slug}` for each idea this product addresses.

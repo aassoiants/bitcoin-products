@@ -1,6 +1,6 @@
 # Bitcoin Products, Breadth Catalog
 
-~920 breadth-only product records across 121 hackathons since 2011. Each row is a hackathon submission we've cataloged but not yet deep-analyzed. The 102 deeply analyzed bitcoin products have their own files at [`{slug}.md`](.) (this file is intentionally narrower so deep entries aren't duplicated).
+~920 breadth-only product records across 121 hackathons since 2011. Each row is a hackathon submission we've cataloged but not yet deep-analyzed. The 101 deeply analyzed bitcoin products have their own files at [`{slug}.md`](.) (this file is intentionally narrower so deep entries aren't duplicated).
 
 **Pick one and deep-analyze it.** If you know a product from a row below well enough to fill in the full schema (status, source code, mechanism, awards, last activity, etc.), open a PR adding a sibling [`{slug}.md`](.) deep entry. See the schema at [`README.md`](README.md#per-product-deep-schema).
 
@@ -68,6 +68,7 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | battlegerms |  |  | unclear | bitcoin-2025-official | https://devpost.com/software/battlegerms |
 | BitPath | Azeezat Ogunwande, Miracle Adakole, Jemimah Ekong | AI conversational tutor for bitcoin and financial literacy with gamified sat rewards via Breez | bitcoin | hack4freedom-lagos-2026 | https://github.com/JemimahEkong/BitPath |
 | Bitscy | Anuoluwapo Ali, Chioma Chukelu, Oghenerukevwe Sandra Idjighere | Bitcoin-native marketplace for African women artisans: Lightning checkout, NGN bank withdrawal, Nostr identity | bitcoin (adj:nostr) | hack4freedom-lagos-2026 | https://github.com/Bitscy/bitscy_app |
+| El Dorado | Crazycoderal An, Christopher Franco Monterrosa (francotorium), Rohit Bahirwani | Mocks up a coffee shop reward flow in which merchant web pages show a QR code and an Android app takes a photo and then displays a fixed message that 120 satoshis were received. | excluded | bay-bithack-2016 | https://github.com/albertahn/baybithackathon_2016 |
 | KoboSats | Olowookere Busayomi, Timilehin Olajolo, Rita Okam | Self-custody Lightning payment platform for informal market traders, app plus USSD, tamper-proof debt records via Nostr | bitcoin (adj:nostr) | hack4freedom-lagos-2026 | https://github.com/Team-Lumina/KoboSat-frontend |
 | Lightning Meetups (Battleship) | Leo | Interactive Lightning-based battleship game for meetup events (10,000 sat per shot) | bitcoin | lightning-hack-day-hk-2019 | https://lightning.bitcoin.org.hk/results |
 | Bazaar Loans | Chris Magistrado, Josh Vorick, Matt Jones | P2P loans for OpenBazaar users; crowd-funded merchant financing (2nd Place) | bitcoin | distributed-markets-2017 | https://devpost.com/software/brazaar-loan |
