@@ -13,14 +13,16 @@
 | specs |  |
 | specs_no_match | Wraps the bark client from second.tech; no specific spec exposed. |
 | language | Rust, TypeScript (Tauri desktop app) |
-| source_code | none, no GitHub repo linked on Devpost |
-| description | Lets a user send, receive, and refresh Ark vtxos from a desktop wallet so they can try Ark without hidden fees or abstracted internals. |
+| source_code | https://github.com/Randy808/simple-ark-wallet |
+| description | Lets a user create Ark wallets against a chosen server, check the offchain balance, and send or receive vtxos from a self custody desktop wallet that drives the bark command line client, while its refresh button and on screen fees are placeholders. |
 | ideas_matches | none |
-| link | https://devpost.com/software/simple-ark-wallet |
+| link | https://github.com/Randy808/simple-ark-wallet |
 | origin_listing | https://devpost.com/software/simple-ark-wallet |
-| last_activity | No GitHub repo linked on Devpost. Built by wiring bolt.new-generated UI into Tauri around a custom `bark` binary. Status: weekend-sprint prototype, source not published. |
-| status | source-not-published |
-| status_confidence | moderate |
+| last_activity | Public repo Randy808/simple-ark-wallet, not linked from Devpost. Built by wiring bolt.new-generated UI into Tauri around a custom `bark` binary. Last commit 2025-05-14 added creating and switching between wallets. |
+| status | dormant |
+| status_confidence | high |
+| status_evidence | Randy808/simple-ark-wallet is public and not archived; its last commit is dated 2025-05-14 (checked 2026-12-25). |
+| status_checked | 2026-12-25 |
 | awards | none |
-| first_added | pre-2026-04-20 |
-| last_analyzed | pre-2026-04-20 |
+| first_added | before 2026-04-20 |
+| last_analyzed | 2026-12-25 |

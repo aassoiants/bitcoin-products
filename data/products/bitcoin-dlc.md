@@ -10,16 +10,18 @@
 | builders | Gabriel Gustavo Nicolodi, c c, Gabriel Campos |
 | product_type | app, demo |
 | categories | contract-protocols |
-| specs | dlc, adaptor-sigs, discreet-log |
-| language | JavaScript (React frontend, Node.js backend) |
-| source_code | none, no GitHub repo linked on Devpost |
-| description | Lets two users set up a multisig DLC for a bet, insurance payout, or futures contract that settles automatically against an oracle without an intermediary. |
-| ideas_matches | none |
-| link | https://devpost.com/software/bitcoin-dlc |
+| specs |  |
+| language | TypeScript (React) |
+| source_code | https://github.com/gabrielgusn/bitcoin-dlc |
+| description | A front end demo of how two users might set up and settle a DLC that bets on the bitcoin price; signing, broadcast and the oracle outcome are all simulated. |
+| ideas_matches | bet-settlement |
+| link | https://github.com/gabrielgusn/bitcoin-dlc |
 | origin_listing | https://devpost.com/software/bitcoin-dlc |
-| last_activity | Demo URL listed on Devpost; no GitHub repo linked. Built and tested via Bitcoin Core CLI on regtest. Status: weekend-sprint conceptual prototype, no surfaced source code or follow-up. |
-| status | source-not-published |
-| status_confidence | moderate |
+| last_activity | Source at gabrielgusn/bitcoin-dlc, last commit 2025-02-22. Demo domain does not resolve (checked 2026-12-25). Team reported testing with Bitcoin Core's CLI. |
+| status | dormant |
+| status_confidence | high |
+| status_evidence | Public repo gabrielgusn/bitcoin-dlc is not archived, last commit 2025-02-22; the demo domain returns NXDOMAIN on 2026-12-25. |
+| status_checked | 2026-12-25 |
 | awards | none |
-| first_added | pre-2026-04-20 |
-| last_analyzed | pre-2026-04-20 |
+| first_added | before 2026-04-20 |
+| last_analyzed | 2026-12-25 |

@@ -12,15 +12,17 @@
 | product_type | bot, tool, demo |
 | categories | contract-protocols |
 | specs | dlc |
-| language | Go, Shell |
+| language | Go |
 | source_code | https://github.com/BitcoinCoderBob/Discord-DLC-Bot |
-| description | Lets a Discord community run a DLC by turning the bot into the oracle, announcing events, signing outcomes, so DLCs can be experimented with entirely inside a chat channel on testnet. |
-| ideas_matches | none |
-| link | https://devpost.com/software/discord-dlc |
+| description | Lets members of a Discord channel propose an event with a list of outcomes and have the bot act as a DLC oracle on testnet, announcing it through a local bitcoin-s oracle server and signing the last character of the latest block hash as the result, with no contract funded or settled by the bot. |
+| ideas_matches | bet-settlement |
+| link | https://github.com/BitcoinCoderBob/Discord-DLC-Bot |
 | origin_listing | https://devpost.com/software/discord-dlc |
 | last_activity | Won 2nd place Overall Best Hack at TABConf 2021 Hackathon. Wrapper around Bitcoin-S DLC commands via Discord API. Tested on Bitcoin testnet. Small solo repo; inspiration for future "Discord members as oracles" pattern. Dormant post-hackathon. |
 | status | dormant |
-| status_confidence | moderate |
+| status_confidence | high |
+| status_evidence | Repo open and not archived; its only two commits are dated 2021-11-05 (checked 2026-12-25). |
+| status_checked | 2026-12-25 |
 | awards | 2nd Overall Best Hack (TABConf 2021) |
-| first_added | pre-2026-04-20 |
-| last_analyzed | pre-2026-04-20 |
+| first_added | before 2026-04-20 |
+| last_analyzed | 2026-12-25 |

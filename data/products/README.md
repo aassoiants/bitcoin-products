@@ -2,8 +2,8 @@
 
 The bitcoin product archive in two layers, no overlap:
 
-- **`{slug}.md`**: 76 deep entries with the full schema. The slug is the filename (no in-file field for it). These render as the rich modal cards on [bitcoinproducts.xyz/products.html](https://bitcoinproducts.xyz/products.html).
-- **`0-masterlist.md`**: ~912-row breadth catalog of every other product across every hackathon we've cataloged (deep entries not duplicated here). Each row has `Name`, `Team`, `Tagline`, `Scope`, `Hackathons`, `Link`. The bitcoin-scope subset (~492 rows) renders as "indexed only" stub cards on the live site. The rest (shitcoin, unclear, excluded, withdrawn) is the public audit trail of what we've evaluated.
+- **`{slug}.md`**: 102 deep entries with the full schema. The slug is the filename (no in-file field for it). These render as the rich modal cards on [bitcoinproducts.xyz/products.html](https://bitcoinproducts.xyz/products.html).
+- **`0-masterlist.md`**: ~920-row breadth catalog of every other product across every hackathon we've cataloged (deep entries not duplicated here). Each row has `Name`, `Team`, `Tagline`, `Scope`, `Hackathons`, `Link`. The bitcoin-scope subset (~515 rows) renders as "indexed only" stub cards on the live site. The rest (shitcoin, unclear, excluded, withdrawn) is the public audit trail of what we've evaluated.
 
 **If you know one of the breadth-row products well**, pick a row from `0-masterlist.md` and PR a deep entry as a sibling `{slug}.md` file. See the deep-entry schema below.
 
@@ -25,12 +25,31 @@ The bitcoin product archive in two layers, no overlap:
 | `link` | Canonical product URL (live site, demo, or repo). |
 | `origin_listing` | Gallery URL where the submission first appeared (Devpost, DoraHacks, BOLT.FUN, and the like). |
 | `description` | One-sentence "what it does" line. |
-| `status` | One of `alive`, `dormant`, `dead`, `wound-down`, `source-not-published`. |
-| `status_confidence` | `low`, `medium`, or `high`. How sure we are about the status. |
+| `ideas_matches` | The ideas in [`../ideas/`](../ideas/) that list this product, or `none`. Set by script from the idea files. |
+| `status` | One of `alive`, `dormant`, `dead`, `wound-down`, `source-not-published`. See "Status" below. |
+| `status_confidence` | `low`, `medium`, or `high`. High means the status rests on a dated fact opened on the check date. |
+| `status_evidence` | One line: the fact that decides the status, with its date. |
+| `status_checked` | ISO date that fact was fetched. A status with an old check date should be read as unverified. |
+| `continued_as` | Optional. Where the product went if its builders carried it on under another name or merged it into another codebase. |
+| `archive_copy` | Optional. A copy of the code or page at the Internet Archive or Software Heritage, when the original is gone. |
 | `awards` | Placement, prize, or special mentions earned at the hackathon. `none` if none. |
 | `last_activity` | Free-form notes on the most recent observed activity (commit, release, post-hackathon update). |
-| `first_added` | ISO date the product entered the archive. |
+| `first_added` | ISO date the product entered the archive, or `before 2026-04-20` for records added before dates were tracked. |
 | `last_analyzed` | ISO date of the most recent deep review. |
+
+## Status
+
+A status is a claim about someone's work, so each one carries the fact behind it (`status_evidence`) and the date that fact was checked (`status_checked`). If a label here is wrong about your product, the evidence line shows what we looked at. Open a PR or an issue with the fact we missed.
+
+| Value | What it means |
+|---|---|
+| `alive` | The builders made real changes after the event and within the last six months, or published a release within the last twelve, or run a hosted service that shows signs of operation. A licence file, a dependency bump or a docs touch does not count. |
+| `dormant` | The code or the product still opens, with no real work in that window and no declared end. |
+| `wound-down` | The builders declared an end: they archived the repository, switched the product off, or announced a shutdown. Also used when they moved the product to another chain. |
+| `dead` | The code and the product are both gone from where they lived. A repository that still opens is never `dead`. An `archive_copy` may still exist. |
+| `source-not-published` | No public source was found and no running product can be reached, so nobody outside can say whether work continues. |
+
+A product that carried on under another name keeps the record of what was built at the event, takes the status of its successor, and names it in `continued_as`.
 
 ## Masterlist columns
 
@@ -39,7 +58,7 @@ The bitcoin product archive in two layers, no overlap:
 | `Name` | Product name as submitted to the hackathon. |
 | `Team` | Builders or org. |
 | `Tagline` | One-line pitch. |
-| `Scope` | One of `bitcoin`, `shitcoin`, `unclear`, `excluded`, `withdrawn`. See vocabulary below. |
+| `Scope` | One of `bitcoin`, `shitcoin`, `unclear`, `excluded`, `withdrawn`, optionally followed by a note in parentheses such as `bitcoin (adj:nostr)` or `shitcoin (ethereum)`. See vocabulary below. |
 | `Hackathons` | Comma-separated event slug(s). Resolves to [`../sources/{slug}.md`](../sources/). |
 | `Link` | Canonical product URL. |
 
@@ -57,7 +76,7 @@ Full criteria + edge cases at [`../../docs/product-definition.md`](../../docs/pr
 
 ## Vocabulary
 
-These are the values currently in use across the 76 deep entries. New submissions can introduce new values when a needed term isn't in the list, but please flag the addition in the PR description so the vocabulary stays curated.
+These are the values currently in use across the 102 deep entries. New submissions can introduce new values when a needed term isn't in the list, but please flag the addition in the PR description so the vocabulary stays curated.
 
 ### `product_type`
 

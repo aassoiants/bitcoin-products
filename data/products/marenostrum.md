@@ -11,19 +11,21 @@
 | location | São Paulo (hybrid, Satsconf tie-in) |
 | team | Isaque Franklin |
 | builders | Isaque Franklin |
-| product_type | library, demo |
+| product_type | app, demo |
 | categories | contract-protocols, liquid |
 | specs | simplicity, adj:nostr |
-| language | (inferred TypeScript/JS per typical Nostr stack) |
+| language | Svelte/TypeScript, Go |
 | source_code | https://github.com/IsaqueFranklin/mare-nostrum |
-| description | Lets a Simplicity contract author publish a standardized metadata description as a Nostr event so wallets and counterparties can discover, inspect, and interact with the contract without a central index. |
+| description | Lets a user generate an oracle price vault contract in Simplicity for Liquid testnet from a built-in template and publish its address, program hex and witness format as a Nostr note that the app lists for anyone to discover. |
 | ideas_matches | none |
 | link | https://github.com/IsaqueFranklin/mare-nostrum |
 | origin_listing | https://satshack3.devpost.com/project-gallery |
-| last_activity | Won the Simplicity track at SatsHack III (Satsconf 2025). Proof-of-concept builds a discovery layer on Nostr (kind:1 events carrying contract metadata) for Simplicity on Liquid. Repo public; dormancy status likely (hackathon one-off) but the pattern it proposes, Nostr as a bulletin board for on-chain contracts, is reusable. |
+| last_activity | Won the Simplicity track at SatsHack III (Satsconf 2025). Proof-of-concept builds a discovery layer on Nostr (kind:1 events carrying contract metadata) for Simplicity on Liquid. Repo public; dormant (hackathon one-off) but the pattern it proposes, Nostr as a bulletin board for on-chain contracts, is reusable. |
 | license | (not surfaced) |
 | status | dormant |
-| status_confidence | moderate |
+| status_confidence | high |
+| status_evidence | Last commit on main is 2025-11-13 ("removing not used css files and others"); repo public and not archived on 2026-12-25; no releases. |
+| status_checked | 2026-12-25 |
 | awards | SatsHack III Simplicity track winner |
-| first_added | pre-2026-04-20 |
-| last_analyzed | pre-2026-04-20 |
+| first_added | before 2026-04-20 |
+| last_analyzed | 2026-12-25 |

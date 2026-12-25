@@ -8,20 +8,22 @@
 | hackathon_slug | lightning-hack-day-hk-2019 |
 | organizer | Bitwork (Hong Kong bitcoin community) |
 | location | Hong Kong (IRL) |
-| team | Alex (last name not surfaced, solo) |
+| team | Alex (solo) |
 | builders | Alex |
 | product_type | app, service |
 | categories | lightning, invoicing |
 | specs | bolt11 |
 | language | (not surfaced, no public repo found) |
 | source_code | none |
-| description | Lets a creator sell digital goods via a shareable URL so buyers can pay with Lightning through OpenNode and receive the file immediately without the creator managing a storefront. |
-| ideas_matches | none |
-| link | https://www.payablelinks.com/ |
+| description | Lets people sell digital goods for Lightning payments, using their own node, a bitcoin address or the OpenNode API. |
+| ideas_matches | monetize-per-use |
+| link | https://lightning.bitcoin.org.hk/results |
 | origin_listing | https://lightning.bitcoin.org.hk/results |
-| last_activity | Site payablelinks.com unreachable (ECONNREFUSED). No GitHub repo surfaced. The event results page (lightning.bitcoin.org.hk/results) notes the project "allows people with their own Lightning node to share connection details" or use the OpenNode API, with a planned summer 2019 launch. Six years of silence; no follow-up commits or releases located. |
-| status | dead |
-| status_confidence | low |
-| awards | none surfaced (Lightning Hack Day HK was a non-competitive community event) |
-| first_added | pre-2026-04-20 |
-| last_analyzed | pre-2026-04-20 |
+| last_activity | Site payablelinks.com does not resolve in DNS. No GitHub repo surfaced. The event results page (lightning.bitcoin.org.hk/results) notes that "People who have their own node can provide their connection details" or use the OpenNode API, with a planned summer 2019 launch. Seven years of silence; no follow-up commits or releases located. |
+| status | source-not-published |
+| status_confidence | medium |
+| status_evidence | No public repo found by GitHub search and payablelinks.com does not resolve in DNS (2026-12-25); the April 2019 event page said the site would go live that summer. |
+| status_checked | 2026-12-25 |
+| awards | none |
+| first_added | before 2026-04-20 |
+| last_analyzed | 2026-12-25 |

@@ -1,6 +1,6 @@
 # Bitcoin Products, Breadth Catalog
 
-~912 breadth-only product records across 118 hackathons since 2011. Each row is a hackathon submission we've cataloged but not yet deep-analyzed. The 76 deeply analyzed bitcoin products have their own files at [`{slug}.md`](.) (this file is intentionally narrower so deep entries aren't duplicated).
+~920 breadth-only product records across 121 hackathons since 2011. Each row is a hackathon submission we've cataloged but not yet deep-analyzed. The 102 deeply analyzed bitcoin products have their own files at [`{slug}.md`](.) (this file is intentionally narrower so deep entries aren't duplicated).
 
 **Pick one and deep-analyze it.** If you know a product from a row below well enough to fill in the full schema (status, source code, mechanism, awards, last activity, etc.), open a PR adding a sibling [`{slug}.md`](.) deep entry. See the schema at [`README.md`](README.md#per-product-deep-schema).
 
@@ -31,26 +31,27 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | AdGPT | Amey Bansod | LLM that rewards users whose data trains chatbots | unclear | mit-bitcoin-2023 | https://devpost.com/software/adgpt |
 | Advanced DriveChain Launcher | Kaustubh Pardeshi | Enhanced Drivechain Launcher bringing visibility, usability, and trust to sidechains | bitcoin | bitcoin-2025-official | https://devpost.com/software/advanced-drivechain-launcher |
 | Aegis Wallet | Pratyaksh Chandra, Luis Méndez Reyes, Praneeth G | Passkey-secured Lightning L2 wallet with macaroon-enforced budgets for agents | bitcoin | mit-bitcoin-2026 | https://devpost.com/software/aegis-wallet |
-| Agent Economy | Terobyte Jumabayev, Hyacinthe TOUPE | New economy built on freedom and agent competition | unclear | mit-bitcoin-2026 | https://devpost.com/software/agent-economy |
+| Agent Economy | Terobyte Jumabayev, Hyacinthe TOUPE | New economy built on freedom and agent competition | bitcoin | mit-bitcoin-2026 | https://devpost.com/software/agent-economy |
 | AI Bitcoin Price Prediction Dashboard | Tomas S | Simple real-time dashboard using AI to predict Bitcoin price movements; module atop Stable Channels LDK-Node Lightning codebase | bitcoin | bitcoinpp-ai-turbo-2025 | https://devpost.com/software/ai-btc-price-prediction |
 | AI NFT Avatars on Bitcoin | Andrew Kobal, INFINITY Valentin, Katy Sky, შონია | Turn your selfie into an interactive AI-powered avatar and mint as NFT | bitcoin | bitcoin-olympics-2023 | https://devpost.com/software/ai-nft-avatars-on-bitcoin |
-| AI NFTify Marketplace | Nguyễn Hữu Thuận, Nhi Tran, Kiet Tran | Fusion of AI and Blockchain for creator empowerment | unclear | bitcoin-olympics-2023 | https://devpost.com/software/nft-origin |
+| AI NFTify Marketplace | Nguyễn Hữu Thuận, Nhi Tran, Kiet Tran | Fusion of AI and Blockchain for creator empowerment | shitcoin | bitcoin-olympics-2023 | https://devpost.com/software/nft-origin |
 | AI Quantum Cypher QPQE | AI Quantum Cypher | Protecting Bitcoin from quantum threats using IBM Qiskit | bitcoin | bitcoin-2025-official | https://devpost.com/software/ai-quantum-cypher-qpqe-securing-bitcoin-with-quantum-tech |
 | AID (Artificial Identification) | David González, IXS IXS, Fernando Dilland | RFID + blockchain identity (Stacks-backed) | shitcoin | bitcoin-olympics-2023 | https://devpost.com/software/aid-mgd5r8 |
 | Aira Virtual Economy for Online Games | Sergei Lonshakov | Virtual game economy with smart contracts | shitcoin (smart contracts) | consensus-building-blocks-2016 | https://devpost.com/software/aira-virtual-economy-for-online-games |
 | AirSpace | Mosin Shaikh | Blockchain marketplace for buying, selling, and renting air rights | shitcoin | bitcoin-2025-official | https://devpost.com/software/airspace-vghi46 |
 | Aisra | Trillionaire TEC | AI tool to help athletes achieve optimal performance and prevent injuries | unclear | bitcoin-games-2024 | https://devpost.com/software/aisra-xdy2t3 |
 | Aisra Inc | Trillionaire TEC, Crypto Scholar, Alex Yu, Aaryan Bhardwaj | AI-gamified sports injury app for athletes | shitcoin | bitcoin-2025-official, mit-bitcoin-2025 | https://devpost.com/software/aisra-inc-5v0nka |
-| Almohqq | Mohammed alawad | Detective Layton-themed Web3 game | unclear | bitcoin-olympics-2023 | https://devpost.com/software/almohqq |
-| ALZIL | Mohammed alawad | Stealth Addresses for Transaction Privacy | unclear | bitcoin-olympics-2023 | https://devpost.com/software/alzali |
+| AjoTribe | Ogbodo Gloria, Alabi Ramat Eniola, Oluchi | Digitizes informal African savings circles (ajo/adashe/esusu) with phone-only signup and USSD, Lightning in the background | bitcoin | hack4freedom-lagos-2026 | https://github.com/Glorious21/Ajotribe |
+| Almohqq | Mohammed alawad | Detective Layton-themed Web3 game | shitcoin | bitcoin-olympics-2023 | https://devpost.com/software/almohqq |
+| ALZIL | Mohammed alawad | Stealth Addresses for Transaction Privacy | shitcoin | bitcoin-olympics-2023 | https://devpost.com/software/alzali |
 | AmazeFoodChain | Mike P, David Lee | QR code + blockchain food supply | unclear | consensus-building-blocks-2018 | https://devpost.com/software/amazefoodchain |
 | AnimeWars | (team unlisted) | Turn based strategy game built on Rootstack and powered by Fully Homomorphic Encryption | shitcoin | bitcoin-games-2024 | https://devpost.com/software/animewars |
-| AppMine | Tri Labs | Financial Management Platform | unclear | bitcoin-games-2019 | https://devpost.com/software/appmine |
+| AppMine | Tri Labs | Financial Management Platform | excluded | bitcoin-games-2019 | https://devpost.com/software/appmine |
 | APT-Casino |  | Fully on-chain, safe, secure decentralized casino | shitcoin | bitcoin-2025-official | https://devpost.com/software/apt-casino-0cwktr |
 | Arcana Seed Lodge | uncleJim21 Carucci, Boots, Christopher Scott | Brain wallet and optional signer using maps + masonic symbols | bitcoin | bitcoin-2025-official | https://devpost.com/software/arcana-seed-lodge |
 | Arcus Labs | Justin Gaffney, David Jesse | BRC20 Lending / Borrowing | bitcoin | bitcoin-olympics-2023 | https://devpost.com/software/arcus-labs |
 | Artmak | Stephen DeLorme | An Ark wallet implemented as performance art (1st Overall + Best Design); scope-gate failed: no Ark/bitcoin code in repo, pure web game; see `data/excluded.md` | excluded | bitcoinpp-scaling-2025 | https://devpost.com/software/artmak |
-| ASSUREFI | Pradeep Misal, Ashitosh Katale, Sandesh Khilari, Hrutvik Khatkar, +2 | AI-powered DeFi auditing and scam prevention | unclear | mit-bitcoin-2025 | https://devpost.com/software/assurefi |
+| ASSUREFI | Pradeep Misal, Ashitosh Katale, Sandesh Khilari, Hrutvik Khatkar, +2 | AI-powered DeFi auditing and scam prevention | shitcoin | mit-bitcoin-2025 | https://devpost.com/software/assurefi |
 | AtomicAF | John Tad | Atomic swaps of Bitcoin for digital credentials with guaranteed execution | bitcoin | bitcoin-2025-official | https://devpost.com/software/atomicaf |
 | Auntie LN (Auntie LND) | - | Alternative secure transport layer for Lightning, combining Lightning and Nostr for signature-backed messages. Best Overall, 12M sats | bitcoin | satsx-2023 | https://github.com/alexlwn123/thunderhub |
 | AUTHENTICITY SENTINEL AI (ASA) | Diya Gupta | Deepfake detection images | unclear | bitcoin-games-2024 | https://devpost.com/software/authenticity-sentinel-ai-asa-a47dxq |
@@ -65,20 +66,23 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | BareBtc | Benjamin Ofem | Undercollateralized credit. Powered by sBTC. | shitcoin | bitcoin-2025-official | https://devpost.com/software/barebtc |
 | Barter: Bitcoin Lightning Reputation Protocol | Karthik Barma, GOLLA SATWIK, Raja Yadidiah | Proof of Trade builds financial identity for traders | bitcoin | mit-bitcoin-2026 | https://devpost.com/software/barter-btc-ln-reputation |
 | battlegerms |  |  | unclear | bitcoin-2025-official | https://devpost.com/software/battlegerms |
+| BitPath | Azeezat Ogunwande, Miracle Adakole, Jemimah Ekong | AI conversational tutor for bitcoin and financial literacy with gamified sat rewards via Breez | bitcoin | hack4freedom-lagos-2026 | https://github.com/JemimahEkong/BitPath |
+| Bitscy | Anuoluwapo Ali, Chioma Chukelu, Oghenerukevwe Sandra Idjighere | Bitcoin-native marketplace for African women artisans: Lightning checkout, NGN bank withdrawal, Nostr identity | bitcoin (adj:nostr) | hack4freedom-lagos-2026 | https://github.com/Bitscy/bitscy_app |
+| KoboSats | Olowookere Busayomi, Timilehin Olajolo, Rita Okam | Self-custody Lightning payment platform for informal market traders, app plus USSD, tamper-proof debt records via Nostr | bitcoin (adj:nostr) | hack4freedom-lagos-2026 | https://github.com/Team-Lumina/KoboSat-frontend |
 | Lightning Meetups (Battleship) | Leo | Interactive Lightning-based battleship game for meetup events (10,000 sat per shot) | bitcoin | lightning-hack-day-hk-2019 | https://lightning.bitcoin.org.hk/results |
 | Bazaar Loans | Chris Magistrado, Josh Vorick, Matt Jones | P2P loans for OpenBazaar users; crowd-funded merchant financing (2nd Place) | bitcoin | distributed-markets-2017 | https://devpost.com/software/brazaar-loan |
 | BDK Wallet for iOS | Paul Miller, Wesley Scholl | Functional UI for BDK's example iOS wallet | bitcoin | tabconf-2021 | https://devpost.com/software/bdk-wallet-ios |
-| Beam: Cross-border Remittance Services | Lucy Low | Instant, low-cost remittances with efficient node management | unclear | bitcoin-games-2024 | https://devpost.com/software/beam-680j2k |
+| Beam: Cross-border Remittance Services | Lucy Low | Instant, low-cost remittances with efficient node management | bitcoin | bitcoin-games-2024 | https://devpost.com/software/beam-680j2k |
 | Bella & Bitcoin: The Bitcoin Show | Jacqueline Cooper, matty33 | Children's book about Bitcoin | bitcoin | bitcoin-games-2024 | https://devpost.com/software/bella-bitcoin-the-bitcoin-show |
 | Betcoin | Shigeru Myamoto | Placeholder submission; no tagline, no implementation evidence, satoshi-joke team name | excluded | bitcoinpp-beach-2025 | https://devpost.com/software/betcoin-jbym9v |
 | Betr | Gustavo Rodarte, João Thallis, Hector Menezes, Victor Stabile | Time-locked escrow using Nostr and Simplicity | bitcoin | satshack-3-2025 | https://devpost.com/software/betr |
 | Betrify | (creator unlisted) | Lightning channel inventory and transaction/order management system | bitcoin | strike-2019 | https://devpost.com/software/betrify |
-| Bid-BaB | Alicia Bochnak, Saarthak Sachdeva, Liam Britt, +1 | Ebay+Airbnb=Bid-BaB | unclear | mit-bitcoin-2018 | https://devpost.com/software/project-qerbk8 |
+| Bid-BaB | Alicia Bochnak, Saarthak Sachdeva, Liam Britt, +1 | Ebay+Airbnb=Bid-BaB | shitcoin | mit-bitcoin-2018 | https://devpost.com/software/project-qerbk8 |
 | Bignoodle | Alpay Kasal, Jinglan Zheng | AI platform with DePIN compute and ordinals-based agentic skills | bitcoin | bitcoin-2025-official | https://devpost.com/software/bignoodle |
 | BILLAU | FloripaCoin Comunidade, gusttav lang, George Alexandre Silva, Gabriel Baldessar | L-BTC collateral loans and fixed-term L-USDt returns on Liquid | bitcoin | satshack-3-2025 | https://devpost.com/software/billau-bitcoin-integrated-liquid-loan-asset-utility |
 | BIP300 Typescript Launcher | The Illusive Dev 42 | Rewriting LayerTwo Labs launch into Typescript | bitcoin | bitcoin-2025-official | https://devpost.com/software/bip300-typescript-launcher |
 | Bird's View | mpls mpls | Network visualization game | bitcoin | bitcoin-2025-official | https://devpost.com/software/bird-s-view |
-| Bit Bounty | Rishi Desai, Yashas Uttangi, Sanath U, Pratham Jangra | Bug bounty with AI judge | unclear | mit-bitcoin-2026 | https://devpost.com/software/bit-bounty |
+| Bit Bounty | Rishi Desai, Yashas Uttangi, Sanath U, Pratham Jangra | Bug bounty with AI judge | shitcoin | mit-bitcoin-2026 | https://devpost.com/software/bit-bounty |
 | Bitaxe authentication | Calvin Lamb | Prevent unauthorized pool pointing on shared home networks | bitcoin | bitcoinpp-pool-2025 | https://devpost.com/software/bitaxe-authentication |
 | BitBeam | Kingsley Nwoye | Private Bitcoin transmission with reduced fees | bitcoin | bitcoin-2025-official | https://devpost.com/software/bitbeam |
 | BitBet | Sparsh B, Ritish Reddy, Alexandra Tran, Argenis De La Rosa | Bitcoin-exclusive online sportsbook | bitcoin | mit-bitcoin-2025 | https://devpost.com/software/bitbet |
@@ -87,13 +91,13 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Bitcharge | Nikhil Ranjan, Yogesh Kumar, Raghav Garg | Simplest way to receive bitcoin lightning network payments | bitcoin | bitcoin-games-2019 | https://devpost.com/software/bitcharge |
 | Bitchat Wallet | Anipy A | On-chain Bitcoin wallet with chat, requests, txs | bitcoin | mit-bitcoin-2023 | https://devpost.com/software/bitchat-wallet |
 | BitCoffee | Shashank Bhargava, +3 | Internet-enabled coffee machine combining Bitcoin and IoT | bitcoin | bay-bithack-2014 | https://devpost.com/software/bitcoffee |
-| BitClouds | bitcoin-software BitBSD | Open-source VPS cloud platform | unclear | strike-2019 | https://devpost.com/software/bitclouds |
+| BitClouds | bitcoin-software BitBSD | Open-source VPS cloud platform | bitcoin | strike-2019 | https://devpost.com/software/bitclouds |
 | Bitcoin Accountability Pacts | Samiksha Gupta | Pledge node uptime and development work with satoshi burns | bitcoin | mit-bitcoin-2025 | https://devpost.com/software/bitcoin-accountability-pacts |
 | Bitcoin Agent | Harsh Tyagi, Yashasvi Chaudhary | AI agent using NEAR chain signatures to interact with Bitcoin L1 | shitcoin | bitcoin-2025-official | https://devpost.com/software/bitcoin-agent |
 | Bitcoin and the rise of the Cypherpunks | Cliff Choi | Timeline of cypherpunks and key concepts that helped create Bitcoin | bitcoin | bitcoin-games-2024 | https://devpost.com/software/bitcoin-and-the-rise-of-the-cypherpunks |
 | Bitcoin Bets | Brian Haney | Easy sports betting for Bitcoin | bitcoin | mit-bitcoin-2023 | https://devpost.com/software/bitcoin-bets |
-| Bitcoin Bio-chip Implant & BCI | Michael Inso, Ramzi Osta | Imagine a world where you can pay for anything with just a thought. (Cross-submission; same team archived at bitcoin-olympics-2023.) | unclear | bitcoin-olympics-2023, bitcoin-games-2024 | https://devpost.com/software/the-future-of-money-is-here-bitcoin-bio-chip-implant-bci |
-| Bitcoin Black Flowers | Grace Hye, Miguel Tena Aniés | Your gateway to the innerverse | unclear | bitcoin-olympics-2023 | https://devpost.com/software/bitcoin-black-flowers |
+| Bitcoin Bio-chip Implant & BCI | Michael Inso, Ramzi Osta | Imagine a world where you can pay for anything with just a thought. (Cross-submission; same team archived at bitcoin-olympics-2023.) | excluded | bitcoin-olympics-2023, bitcoin-games-2024 | https://devpost.com/software/the-future-of-money-is-here-bitcoin-bio-chip-implant-bci |
+| Bitcoin Black Flowers | Grace Hye, Miguel Tena Aniés | Your gateway to the innerverse | bitcoin | bitcoin-olympics-2023 | https://devpost.com/software/bitcoin-black-flowers |
 | Bitcoin Bounty Hunt (Online FPS) | (team not surfaced) | Online FPS with bitcoin bounty mechanic | unclear | fulmo-2020-may | - |
 | Bitcoin Charity Token Raffle |  | Donation app where contributions earn raffle entries for prize tokens | unclear | bitcoin-2025-official | https://devpost.com/software/charity-token |
 | Bitcoin core private broadcast end-to-end test | Keith Mukai | Testing private broadcast option for transaction propagation | bitcoin | bitcoinpp-privacy-2025 | https://devpost.com/software/btc-private-broadcast |
@@ -121,7 +125,7 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Bitcoin's Own Son | Unicorn Launching, krypt | Documentary-style content on Bitcoin history | bitcoin | bitcoin-games-2024 | https://devpost.com/software/bitcoin-s-own-son |
 | Bitcoin++ Guestbook: The Forever Wall | (Team unlisted) | BDK generates unique tipping address per comment with OpenTimestamps | bitcoin | bitcoinpp-sovereignty-2025 | https://devpost.com/software/bitcoinpp-guestbook |
 | bitcoin-bitforward | Abhay Porwal | Decentralized Bitcoin-backed forward contracts on Stacks | shitcoin | bitcoin-2025-official | https://devpost.com/software/bitcoin-bitforward |
-| Bitcoin-Catcher | SharKevin Chang, Mao Liao | Visual presentation-based project | unclear | bitcoinpp-sovereignty-2025 | https://devpost.com/software/bitcoin-catcher |
+| Bitcoin-Catcher | SharKevin Chang, Mao Liao | Visual presentation-based project | excluded | bitcoinpp-sovereignty-2025 | https://devpost.com/software/bitcoin-catcher |
 | BitCoin-Hub | Shivam Tiwari | Reimagining Bitcoin DeFi with cross-chain intelligence and gamification | shitcoin | bitcoin-2025-official | https://devpost.com/software/bitcoin-hub |
 | Bitcoin-SuperApp | Shreyas Suresh, Soumya Pandey, Sonam Giri, Pratyush Anand | All-in-one Bitcoin companion for sending and tracking | bitcoin | bitcoin-2025-official | https://devpost.com/software/bitcoin-superapp |
 | bitcoin-zakat-calculator | Adam Mashrique | Desktop app calculating zakat tithing for Muslims | bitcoin | bitcoinpp-sovereignty-2025 | https://devpost.com/software/bitcoin-zakat-calculator |
@@ -162,7 +166,7 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Bitmeme | Jonathan Gan | Get paid Bitcoin to mint AI memes | bitcoin | bitcoin-2025-official | https://devpost.com/software/bitmeme |
 | BitMerchant | Utkarsh Singh Chauhan | Seamless Bitcoin invoices, anytime, anywhere | bitcoin | bitcoin-2025-official | https://devpost.com/software/bitmerchant |
 | BitMine | - | Offline-commerce bitcoin app. 1st place ($10K) | bitcoin | miami-bitcoin-2016 | - |
-| BitNize | Prisca Chidimma | Equity tokenization for SMBs | unclear | bitcoin-games-2024 | https://devpost.com/software/bitnize |
+| BitNize | Prisca Chidimma | Equity tokenization for SMBs | shitcoin | bitcoin-games-2024 | https://devpost.com/software/bitnize |
 | Bitnote | Shivam Verma, Ankit Yadav, Nik Szabo, Pratyay Banerjee, +2 | Lightning-fast Bitcoin learning powered by AI | bitcoin | mit-bitcoin-2024 | https://devpost.com/software/bitnote |
 | Bitopia | John Tad | Gamified platform driving hyperbitcoinization through play-to-earn mechanics | bitcoin | bitcoin-games-2024 | https://devpost.com/software/bitopia |
 | BitPayroll | Johnatan Kayevo | Bitcoin-only payroll service for companies | bitcoin | mit-bitcoin-2024 | https://devpost.com/software/bitpayroll |
@@ -182,28 +186,28 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | BitTag | - | Pokemon Go-style BTC location game. 1st place (15 BTC) | bitcoin | miami-bitcoin-2017 | https://github.com/silverlogic/BitTag-iOS |
 | Bittasker |  | Bitcoin-powered AI productivity app that timestamps tasks on-chain | bitcoin | bitcoin-2025-official | https://devpost.com/software/bittasker |
 | BitTrack | Sneka Chandrasekaran, Ranjitha Seenivasan | All-in-One Bitcoin Companion | bitcoin | bitcoin-2025-official | https://devpost.com/software/bittrack-c1x3vl |
-| BitTrend | Samrat Sahoo, Yatharth Bhargava, Nitin Paul, Mohit Sahoo | Simple and lightweight visualizer for cryptocurrencies all under 40 lines of code | unclear | tabconf-2021 | https://devpost.com/software/bittrend |
+| BitTrend | Samrat Sahoo, Yatharth Bhargava, Nitin Paul, Mohit Sahoo | Simple and lightweight visualizer for cryptocurrencies all under 40 lines of code | excluded | tabconf-2021 | https://devpost.com/software/bittrend |
 | BitVoice Pay | Pankhuri Gupta, SandaAbhishekSagar Sanda | Call a number, speak a command, send Bitcoin instantly via Lightning | bitcoin | mit-bitcoin-2026 | https://devpost.com/software/bitvoice-pay |
-| BitVoucher | Sanjanapatel Hanumanthareddy | Subsidies with a Mission: No Waste, Just Essentials | unclear | mit-bitcoin-2025 | https://devpost.com/software/bitvoucher |
+| BitVoucher | Sanjanapatel Hanumanthareddy | Subsidies with a Mission: No Waste, Just Essentials | bitcoin | mit-bitcoin-2025 | https://devpost.com/software/bitvoucher |
 | Bitwell | Christian Fortuno Sanchez | First Public Encrypted Wishing Well On-Chain | bitcoin | bitcoin-olympics-2023 | https://devpost.com/software/bitwell |
-| BitWise | Sagarika Dubey, Sahil Khude | Learn blockchain interactively with quizzes and gamified challenges | unclear | bitcoin-2025-official | https://devpost.com/software/bitwise-86ycdl |
+| BitWise | Sagarika Dubey, Sahil Khude | Learn blockchain interactively with quizzes and gamified challenges | bitcoin | bitcoin-2025-official | https://devpost.com/software/bitwise-86ycdl |
 | Bity VPN | michael1011at, ankurfr | Wireguard-based voucher VPN purchasable via Lightning through Telegram bot | bitcoin | fulmo-2021-mar | https://wiki.fulmo.org/wiki/Challenges_March_2021 |
 | Black Mirror | Arunram Kalaiselvan, Keda Che, fattyduck | Privacy-focused ID across decentralized networks | unclear | consensus-building-blocks-2017 | https://devpost.com/software/black-mirror |
 | Black Ops Messaging | Byron Fedele | Distributed ledger to store, exchange, control intelligence | unclear | consensus-building-blocks-2016 | https://devpost.com/software/black-ops-messagin |
 | Blink | Emmanuel Kufre (Nigeria) | Decentralized payment processor for African freelancers via tbDEX (1st, $15K BTC), excluded: tbDEX/DIDs are chain-agnostic, bitcoin touchpoint not verified; see `data/excluded.md` | excluded | tbd-abc-2024 | https://techcabal.com/2024/12/30/block-announces-winner-in-tbd-hackathon-at-africa-bitcoin-conference-highlighting-innovation-in-payments-across-africa/ |
 | Block Chain Quest | Jonathas Neves | Educational pixel art game mining Bitcoin and learning blockchain | bitcoin | bitcoin-2025-official | https://devpost.com/software/block-chain-quest |
-| Blockbox | Tim Bass, Nick Addison, Samuel Brooks, Bill Bodell | Using blockchain to make roads and skies safer. Grand prize | unclear | consensus-building-blocks-2017 | https://devpost.com/software/blockbox |
+| Blockbox | Tim Bass, Nick Addison, Samuel Brooks, Bill Bodell | Using blockchain to make roads and skies safer. Grand prize | shitcoin | consensus-building-blocks-2017 | https://devpost.com/software/blockbox |
 | BlockBudget | Mhar Andal, Patrick Bartman | Physical control over spending via blockchain budgeting | unclear | distributed-markets-2017 | https://devpost.com/software/blockbudget |
 | Blockchain Based Energy Management System In Smart Homes | Akhil Akhil | Transparent and Decentralized Energy Trading | shitcoin | bitcoin-2025-official | https://devpost.com/software/blockchain-based-energy-management-system-in-smart-homes |
 | Blockchain Car Dealership | Patrick Fenton, Jai Sipani | Quick and transparent way to rent, sell, and exchange cars | unclear | bitcoin-games-2024 | https://devpost.com/software/blockchain-car-dealership |
-| Blockchain Carbon Registry | Ludovit Scholtz, BananaKetchup Nicer, Michal Fecko, Xinlin He, +1 | Battling climate change with blockchain power | unclear | bitcoin-bankathon-2021 | https://devpost.com/software/blockchain-carbon-registry |
+| Blockchain Carbon Registry | Ludovit Scholtz, BananaKetchup Nicer, Michal Fecko, Xinlin He, +1 | Battling climate change with blockchain power | shitcoin | bitcoin-bankathon-2021 | https://devpost.com/software/blockchain-carbon-registry |
 | BlockchainME | - | Verifiable IDs on the blockchain. 4th Place, $1.5K | bitcoin | coinbase-bithack-v2-2015 | https://www.coindesk.com/markets/2015/07/03/email-paywall-system-mailman-wins-coinbase-hackathon |
-| Blockcharity Space | Chris Buonocore, Brian Cottrell | (tagline not visible) | unclear | bitcoin-games-2019 | https://devpost.com/software/cryptodonate |
+| Blockcharity Space | Chris Buonocore, Brian Cottrell | (tagline not visible) | bitcoin | bitcoin-games-2019 | https://devpost.com/software/cryptodonate |
 | BlockSigma | Andrei Anisimov, Evgeny Semushin, Gabriel Kelly, Maksym Novakh | Decentralized derivatives with on-chain margin management | shitcoin | consensus-building-blocks-2018 | https://devpost.com/software/blocksigma |
 | Blockstack Whiteboard | Uday Vissa | (tagline not visible) | unclear | bitcoin-games-2019 | https://devpost.com/software/blockstack-whiteboard |
-| BlockTalks | Ruju Shah, Nishi Patel, Aryan Mehta | Your thoughts on chain, your voice unchained | unclear | mit-bitcoin-2025 | https://devpost.com/software/blocktalks |
+| BlockTalks | Ruju Shah, Nishi Patel, Aryan Mehta | Your thoughts on chain, your voice unchained | shitcoin | mit-bitcoin-2025 | https://devpost.com/software/blocktalks |
 | BlockTrack | Ted Kim, Jiaqi Gao | Beginner-friendly account tracking | shitcoin | mit-bitcoin-2018 | https://devpost.com/software/ethtrac |
-| BlockXfer | Chandan Garg, Arjun Malarmannan, Dheeraj N | Transfer your crypto seamlessly | unclear | mit-bitcoin-2023 | https://devpost.com/software/blockxfer |
+| BlockXfer | Chandan Garg, Arjun Malarmannan, Dheeraj N | Transfer your crypto seamlessly | shitcoin | mit-bitcoin-2023 | https://devpost.com/software/blockxfer |
 | Bloqboard POLINET | Vitaly Bahachuk, Alex Bazhanau | P2P open liquidity network for 0x-based protocols | shitcoin | consensus-building-blocks-2018 | https://devpost.com/software/bloqboard-polinet |
 | Boggles | Suleiman Belrhiti | Bitcoin transaction privacy scorer identifying weaknesses | bitcoin | mit-bitcoin-2026 | https://devpost.com/software/boggles |
 | BoomerSig | Tiago S., qlrd | P2PKH multisig solution using multi-party computation | bitcoin | bitcoinpp-beach-2025 | https://devpost.com/software/boomersig |
@@ -234,7 +238,7 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | buzz-me | Jad Mubaslat | Pay a small amount of BTC to send a message to someone's profile | bitcoin | strike-2019 | https://devpost.com/software/buzz-me |
 | c-lightning plugin ecosystem | ElementsProject | Backup plugin, hardware wallet plugin, trampoline routing work | bitcoin | fulmo-2020-may | https://wiki.fulmo.org/wiki/Lightning_HackSprint |
 | CalcBTC | Jeremy Diaz, +1 | A simplified bitcoin calculator | bitcoin | bay-bithack-2014 | https://devpost.com/software/calcbtc |
-| CarbonPay | Ankith S Vaidya | Earn cryptocurrency for saving carbon with blockchain-verified credits | unclear | mit-bitcoin-2026 | https://devpost.com/software/carbonpay |
+| CarbonPay | Ankith S Vaidya | Earn cryptocurrency for saving carbon with blockchain-verified credits | shitcoin | mit-bitcoin-2026 | https://devpost.com/software/carbonpay |
 | Carbonus | Aton Bridges | Public open-sector carbon trading powered by blockchain | unclear | distributed-markets-2017 | https://devpost.com/software/carbonus-the-open-sector-carbon-market |
 | Cardinal | Nelson Chicas, Luis Chicas, Katherine Martinez, Cesar Callejas | Smart virtual debit card linked to Bitcoin wallet for regular payments | bitcoin | bitcoin-bankathon-2021 | https://devpost.com/software/cardinal |
 | Carrot Platform | Vitaly Bahachuk, vdonets, Alex Bazhanau | Peer-to-peer lending on Dharma protocol | shitcoin | mit-bitcoin-2018 | https://devpost.com/software/carrot-platform |
@@ -250,10 +254,10 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | CertiChain Ledger | Hector Ta | Securing Real-World Assets and Verifiable Credentials with Bitcoin | bitcoin | bitcoin-2025-official | https://devpost.com/software/certichain-ledger |
 | ChainChat | Zachary Louis-Seize, JGil Gil, Jonathan Gan | Decentralized social for media uploads and earning Bitcoin | bitcoin | mit-bitcoin-2023 | https://devpost.com/software/chainchat-wpbg3l |
 | ChainPass | Joao Leal (Caserus) | Wallet, blockchain, bitcoin, rust, Python, passwords, security, trustless | bitcoin | satshack-2-2024 | https://eventornado.com/submission/chainpass?s=1 |
-| ChainSphere | ME21B054 PRAKHAR MOSES, Anish Kumar, Adnan Abbas Rizvi | Secure, decentralized marketplace leveraging Web 3 technology and AI verification | unclear | bitcoin-games-2024 | https://devpost.com/software/chainsphere-nbwpxg |
+| ChainSphere | ME21B054 PRAKHAR MOSES, Anish Kumar, Adnan Abbas Rizvi | Secure, decentralized marketplace leveraging Web 3 technology and AI verification | shitcoin | bitcoin-games-2024 | https://devpost.com/software/chainsphere-nbwpxg |
 | ChainWallet | Jeremiah Ope, Victor Ope, Daniel Ope, Beatrice Ope | Simplifies crypto payments with AI-powered wallets and BTC transactions | shitcoin | bitcoin-2025-official | https://devpost.com/software/chainwallet |
 | Charged Mail | (not surfaced) | Lightning paywall for your email inbox | bitcoin | strike-2019 | https://devpost.com/software/charged-mail |
-| Chat with pdf | Priyam Soni | IPFS + ChromaDB + Hugging Face for Smart Query Responses | unclear | bitcoin-olympics-2023 | https://devpost.com/software/chat-with-pdf |
+| Chat with pdf | Priyam Soni | IPFS + ChromaDB + Hugging Face for Smart Query Responses | excluded | bitcoin-olympics-2023 | https://devpost.com/software/chat-with-pdf |
 | Chat2Ord | Edi Lee | Create ordinal collections via AI chatbox image upload | bitcoin | bitcoin-2025-official | https://devpost.com/software/chat2ord |
 | ChatPayFi | Dushyant Kumar Kashyap | Convert plain-English specs into Clarity smart-contracts and sBTC pay-links | shitcoin | bitcoin-2025-official | https://devpost.com/software/chatpayfi-chat-driven-bitcoin-payment-copilot |
 | chess.eth | Matheus Corrêa, Raphael Oliveira, Luiz Pedro Sousa, Manoel Cendon Duran | Play for crypto at chess.eth | shitcoin | mit-bitcoin-2023 | https://devpost.com/software/chess-eth |
@@ -268,7 +272,7 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Cluster Mempool Visualization | Stale Samy | Visual comparison of Bitcoin Core's legacy vs cluster-mempool redesign | bitcoin | mit-bitcoin-2026 | https://devpost.com/software/cluster-mempool-viz |
 | Code Controller | Anthony Ronning, Ben Carman | AI Dev Agents (Claude Code CLI web wrapper, Node/Express + React + node-pty; won Best use of AI); excluded: no bitcoin or Lightning code in stack | excluded | bitcoinpp-ai-turbo-2025 | https://devpost.com/software/code-controller |
 | CogAgent Marketplace | Shravankumar Janawade, Rohit Biradar | AI agent marketplace on Bitcoin | bitcoin | mit-bitcoin-2026 | https://devpost.com/software/cogagent-marketplace |
-| CogMiners | Chul Ahn | Game using Cogcoin mining to complete levels | unclear | mit-bitcoin-2026 | https://devpost.com/software/cogminers |
+| CogMiners | Chul Ahn | Game using Cogcoin mining to complete levels | excluded | mit-bitcoin-2026 | https://devpost.com/software/cogminers |
 | Cogproof | Brent Marinello, Vedant Shah | Unfakeable solver fairness reputation anchored to Bitcoin | bitcoin | mit-bitcoin-2026 | https://devpost.com/software/cogproof |
 | CogSwarm | Haoyu Xie, Kaizhong Mu, Sibo Zhou, Haoran Xu | Lightning Economy for Autonomous Agents | bitcoin | mit-bitcoin-2026 | https://devpost.com/software/cogswarm |
 | Coin Grab | (not named in source) | App innovation recognized as Bitcoin hackathon honorable mention. Runner-up | bitcoin | coinbase-bithack-2014 | https://www.coinbase.com/blog/announcing-the-coinbase-bithack-winners |
@@ -284,14 +288,14 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Coins | Nneka Ene | Make seamless fast transactions with our Wallet. Shop online, subscribe to services, and book Zoom calls, all powered by micropayments. | unclear | bitcoin-games-2024 | https://devpost.com/software/coins-m68fco |
 | coins to bitcoins | Steve Wong | Convert fiat coins to bitcoin | bitcoin | bay-bithack-2016 | https://devpost.com/software/https-github-com-steveandrewwong-coinstobitcoins |
 | Comic One | Henry Dao, Sunny Nguyen, trannd2129 | Web 3.0 project helping content creators obtain funding for media production | unclear | mit-bitcoin-2022 | https://devpost.com/software/comic-one |
-| Concealed Care | Leandra Tejedor, Peter Li, Trevor Keith, Jean Haley | ZK proofs for workplace accommodation eligibility | unclear | mit-bitcoin-2023 | https://devpost.com/software/concealed-care |
+| Concealed Care | Leandra Tejedor, Peter Li, Trevor Keith, Jean Haley | ZK proofs for workplace accommodation eligibility | shitcoin | mit-bitcoin-2023 | https://devpost.com/software/concealed-care |
 | Confidential Script | Josh Doman | Trust-minimized opcode emulation via confidential cloud compute | bitcoin | bitcoinpp-pool-2025 | https://devpost.com/software/confidential-script |
 | ConnectSlice | Shanil Issa, Nhat Trinh | Marketplace for 1-1 sessions with employees at top companies | unclear | bitcoin-games-2019 | https://devpost.com/software/connectslice |
 | ConsentUs | Derek Strauss, Sebastian Coates, Joe Howarth, psmiley2 Smiley, +1 | Simplifying and securing patient consent (Winner) | unclear | mit-bitcoin-2020 | https://devpost.com/software/consentus |
 | Content LighTap | Confidence Bassey | Micro-payment gateway for content creators | bitcoin | mit-bitcoin-2024 | https://devpost.com/software/content-lightap |
-| CookieCoins | herroannekim, Bob Shaeffer, Kelvin Fong | bakesale | unclear | mit-bitcoin-2018 | https://devpost.com/software/cookiecoins |
+| CookieCoins | herroannekim, Bob Shaeffer, Kelvin Fong | bakesale | shitcoin | mit-bitcoin-2018 | https://devpost.com/software/cookiecoins |
 | Cooking Cash | Wan Muhammad Aqil Wan Jaafree, Afiq Zairul | Cook, Stake, and Earn on the Blockchain | unclear | mit-bitcoin-2024 | https://devpost.com/software/undermine |
-| Coracle | Aarush Bhat, Hemanth Krishna, Shubham Palriwala | Secure and decentralized bridge from off-chain to on-chain | unclear | mit-bitcoin-2022 | https://devpost.com/software/coracle |
+| Coracle | Aarush Bhat, Hemanth Krishna, Shubham Palriwala | Secure and decentralized bridge from off-chain to on-chain | shitcoin | mit-bitcoin-2022 | https://devpost.com/software/coracle |
 | Core Explorer | itsrealfake nope, Dimi8146, Juan Galt | Exploring Bitcoin Core repo review rules, who watches the watchers | bitcoin | bitcoinpp-ai-turbo-2025 | https://devpost.com/software/core-explorer |
 | Core Explorer Kit | Juan Galt, itsrealfake, Carter Cole | Automate local deployment of Bitcoin Core data-science tools | bitcoin | bitcoinpp-pool-2025 | https://devpost.com/software/core-explorer-kit |
 | Core LLM | Matthew Vuk, Tuma Tuma | Educational AI trained on Bitcoin Core codebase (2nd Overall) | bitcoin | bitcoinpp-scaling-2025 | https://devpost.com/software/core-llm |
@@ -300,31 +304,31 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | CreBit | Kangwook Lee | Credit reports for Bitcoin wallets (Winner) | bitcoin | bay-bithack-2014 | https://devpost.com/software/crebit |
 | Credbitscore.com | Luke Carriere | A Bitcoin credit scoring system, score addresses, not people | bitcoin | bitcoinpp-ai-turbo-2025 | https://devpost.com/software/credbitscore |
 | CrisisChain | Isaac Kang, trickfu, Vishrut Thoutam, David Kwon, +1 | Transparent on-chain humanitarian aid with instant verification | bitcoin | mit-bitcoin-2026 | https://devpost.com/software/crisischain |
-| Cross-chain payments | Akash kumar, 0xPradyuman Verma, Vaibhav Khanna, RICHA, +1 | Platform enabling payments from anywhere to anywhere | unclear | mit-bitcoin-2022 | https://devpost.com/software/cross-chain-payments |
+| Cross-chain payments | Akash kumar, 0xPradyuman Verma, Vaibhav Khanna, RICHA, +1 | Platform enabling payments from anywhere to anywhere | shitcoin | mit-bitcoin-2022 | https://devpost.com/software/cross-chain-payments |
 | Crowdex | Irvin Cardenas, Matthew Voss, Irene Chang, Caitlyn Hong | Social peer-to-peer cryptocurrency indexing and prediction marketplace | unclear | consensus-building-blocks-2018 | https://devpost.com/software/crowdex |
 | Crowdfunding Dapp | Kumar Daksh | Empowering Dreams: A Decentralized Crowdfunding Platform on Polygon | shitcoin | bitcoin-games-2024 | https://devpost.com/software/crowdfunding-dapp-dkj95p |
 | Crunch Series | Patrick Lorio | Accessible algorithmic trading with Bitcoin (Winner) | bitcoin | bay-bithack-2014 | https://devpost.com/software/crunch-series |
-| Crypnosys | Rahul Talukdar, Ritam Chakraborty, Niladri Chakraborty | Where prediction meets future | unclear | mit-bitcoin-2024 | https://devpost.com/software/crypnosys |
+| Crypnosys | Rahul Talukdar, Ritam Chakraborty, Niladri Chakraborty | Where prediction meets future | excluded | mit-bitcoin-2024 | https://devpost.com/software/crypnosys |
 | Crypto Bank of El Salvador | Premium Block | True banking system | unclear | bitcoin-bankathon-2021 | https://devpost.com/software/crypto-bank-el-salvador |
 | CRYPTO FOR DUMMIES \| INFOGRAPHIC SERIES | Prasad Khare | Short infographic series for beginners explaining crypto, blockchain, smart contracts | unclear | bitcoin-games-2024 | https://devpost.com/software/coinman |
 | Crypto funk forever | CS20B1007 PEDDISETTY JASHWANTH, chiruvarshith peddisetty | Crazy song on Bitcoin & Twitter campaign & a commercial Ad | bitcoin | bitcoin-games-2024 | https://devpost.com/software/30-days-of-bitcoin |
 | Crypto Invoicer | Deebase C | Decentralized Bitcoin invoice management for freelancers | bitcoin | bitcoin-2025-official | https://devpost.com/software/crypto-invoicerdecentralized-invoice-management-with-bitcoin |
 | Crypto Mercantile Exchange | Michael Yu | A memecoin derivatives marketplace to reduce volatility | shitcoin | bitcoin-2025-official | https://devpost.com/software/crypto-mercantile-exchange |
-| Crypto Scam Detector | AHMED HAMDTO | AI-powered crypto safety tool | unclear | mit-bitcoin-2026 | https://devpost.com/software/crypto-scam-detctor |
+| Crypto Scam Detector | AHMED HAMDTO | AI-powered crypto safety tool | excluded | mit-bitcoin-2026 | https://devpost.com/software/crypto-scam-detctor |
 | Crypto Suisse | Martin Hinga | Decentralized bank enabling cryptocurrency buying via USSD | unclear | bitcoin-bankathon-2021 | https://devpost.com/software/crypto-suisse |
 | Crypto Trading Bot | Pritesh Chavan | DeFi applications on Stacks blockchain leveraging sBTC | shitcoin | bitcoin-2025-official | https://devpost.com/software/crypto-trading-bot-792esk |
 | Crypto-POS | James Ruffer | Merchant and consumer checkout with cryptocurrency | bitcoin | distributed-markets-2017 | https://devpost.com/software/making-merchant-and-consumer-checkout-easy |
 | CryptoCare | Gaurav Khater, sejung kim, Jiankun Wei | Donate with Bitcoin for transparent impact tracking | bitcoin | mit-bitcoin-2024 | https://devpost.com/software/cryptocare-ug6jbq |
 | CryptoClash-NFT-Card-Game(Adventure) | VIGNESHWARAN V | Avax Gods: Unleash the Power of NFTs in an Epic Multiplayer Card Battle | shitcoin | bitcoin-games-2024 | https://devpost.com/software/cryptoclash-nft-card-game-adventure |
-| Cryptoflag | Mohammed Alshaalan, Kev Y, Prateek Pradhan | Decentralized crowdsourced fraud transaction reporting | unclear | mit-bitcoin-2022 | https://devpost.com/software/cryptoflag |
+| Cryptoflag | Mohammed Alshaalan, Kev Y, Prateek Pradhan | Decentralized crowdsourced fraud transaction reporting | shitcoin | mit-bitcoin-2022 | https://devpost.com/software/cryptoflag |
 | CRYPTOGRAPHIC FARMING | MANISH R, MOHAMED FARHUN M | DAO to advance farmer development and sustainability goals 2030 | unclear | bitcoin-olympics-2023 | https://devpost.com/software/cryptographic-farming-s284in |
-| cryptoguard | diwashkoirala0223 | Real-Time Blockchain Threat Intelligence & Scam Detection | unclear | mit-bitcoin-2026 | https://devpost.com/software/cryptoguard-qb2s3m |
-| CryptoLandscrape | Calvin Chu | Crypto data scraping for clearer market view | unclear | mit-bitcoin-2018 | https://devpost.com/software/cryptolandscrape |
+| cryptoguard | diwashkoirala0223 | Real-Time Blockchain Threat Intelligence & Scam Detection | excluded | mit-bitcoin-2026 | https://devpost.com/software/cryptoguard-qb2s3m |
+| CryptoLandscrape | Calvin Chu | Crypto data scraping for clearer market view | excluded | mit-bitcoin-2018 | https://devpost.com/software/cryptolandscrape |
 | CryptoPal | Kishan Gajjar | Payment issues solved with blockchain | unclear | consensus-building-blocks-2017 | https://devpost.com/software/cryptopal |
 | CryptoWill | Deepanshu | Dead man's switch for crypto asset transfer | unclear | mit-bitcoin-2026 | https://devpost.com/software/cryptowill-xwqto6 |
 | CryptoX | Simon Cao, +1 | Crypto Currency Exchange (Winner) | bitcoin | bay-bithack-2014 | https://devpost.com/software/cryptox |
 | CTV + CSFS Coinbase Playground | vnprc | Tool for generating CTV coinbase transactions with mempool visualizer | bitcoin | bitcoin-2025-official | https://devpost.com/software/ctv-csfs-coinbase-playground |
-| CVeri | ZIYUT Ziyu, Dylan Zhuo | Decentralized application for verifying resume experiences using blockchain | unclear | mit-bitcoin-2025 | https://devpost.com/software/cveri |
+| CVeri | ZIYUT Ziyu, Dylan Zhuo | Decentralized application for verifying resume experiences using blockchain | shitcoin | mit-bitcoin-2025 | https://devpost.com/software/cveri |
 | Cyber Security Insurance Smart Contract | Sergey Nazarov, Steve Ellis | Smart contract using oracles for security data | shitcoin (smart contracts) | consensus-building-blocks-2016 | https://devpost.com/software/cyber-insurance-smart-contract |
 | cyberTRUNKads | Samuel Brewton | 4D ads, everything is scannable, accepting bitcoin, Lightning, and plastic | bitcoin | bitcoinpp-ai-turbo-2025 | https://devpost.com/software/cybertrunkads |
 | dAIma | Keerthi Annarapu | Turning Steps into Bitcoin | bitcoin | mit-bitcoin-2025 | https://devpost.com/software/daima |
@@ -334,19 +338,19 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | darkwire | cyber 17 | Send Bitcoin and messages without the internet in censored regions | bitcoin | bitcoin-2025-official | https://devpost.com/software/darkwire-e0dxim |
 | Data Vending Machines (various) | various | Nostr-based AI inference paid in sats | bitcoin | lol-2-2023 | - |
 | Data:coin | Jean Winget | Monitor and receive payments wallet tool | unclear | consensus-building-blocks-2017 | https://devpost.com/software/data-coin |
-| DcodeBlock | Rasesh Gautam, Raj Gupta | Empowers web2/web3 devs in blockchain development | unclear | mit-bitcoin-2024 | https://devpost.com/software/dcodeblock |
+| DcodeBlock | Rasesh Gautam, Raj Gupta | Empowers web2/web3 devs in blockchain development | shitcoin | mit-bitcoin-2024 | https://devpost.com/software/dcodeblock |
 | Dead Man's Block | Tom Nguyen | Decentralized fail-safe trigger releasing digital wills (1st Place; Ethereum-based, not bitcoin) (deleted 2026-04-20 pass-1 audit: URL 404, 0 GitHub/web evidence) | shitcoin | distributed-markets-2017 | https://devpost.com/software/dead-mans-block |
-| Decentralized Energy Utility | olegabu, Sergey Balashevich | Decentralized org for independent energy producers and consumers in isolated grid. Grand prize ($5K) | unclear | consensus-building-blocks-2016 | https://devpost.com/software/decentralized-energy-utility |
-| Decentralized FICO Score App | Akash1912-hub | Pay Score Swift, Decentralized Credit Scoring System | unclear | mit-bitcoin-2025 | https://devpost.com/software/decentralized-fico-score |
+| Decentralized Energy Utility | olegabu, Sergey Balashevich | Decentralized org for independent energy producers and consumers in isolated grid. Grand prize ($5K) | shitcoin | consensus-building-blocks-2016 | https://devpost.com/software/decentralized-energy-utility |
+| Decentralized FICO Score App | Akash1912-hub | Pay Score Swift, Decentralized Credit Scoring System | shitcoin | mit-bitcoin-2025 | https://devpost.com/software/decentralized-fico-score |
 | Decentralized Logistic Routing Protocol | bituser oyinbo | Protocol for decentralized free trade aligning commercial incentives; excluded: concept doc only (Substack demo, no repo, no code), Lightning used as inspiration metaphor not as rail | excluded | bitcoinpp-beach-2025 | https://devpost.com/software/decentralized-logistic-routing-protocol |
-| Decentralized Secure Email | Kaan Goksal, Harsh Gupta | E2E-encrypted email over IPFS | unclear | mit-bitcoin-2018 | https://devpost.com/software/decentralized-secure-email |
+| Decentralized Secure Email | Kaan Goksal, Harsh Gupta | E2E-encrypted email over IPFS | excluded | mit-bitcoin-2018 | https://devpost.com/software/decentralized-secure-email |
 | Decentralized, Trust-free, Provably Fair Casino | Chien Chih Ho, Luke Rattay, Jining Qin, Clay Hyun Gon Yoo | Ethereum casino with blockhash randomness | shitcoin | mit-bitcoin-2018 | https://devpost.com/software/decentralized-trust-free-provably-fair-casino |
-| Decentralized-Voting-Sidechain | (team unlisted) | Revolutionizing Elections: Scalable, Secure, and Transparent Voting | unclear | bitcoin-games-2024 | https://devpost.com/software/decentralized-voting-sidechain |
-| deepfakedetector | Varun Singh | Advanced deepfake detection platform | unclear | bitcoin-2025-official | https://devpost.com/software/deepfakedetector-vyngh3 |
+| Decentralized-Voting-Sidechain | (team unlisted) | Revolutionizing Elections: Scalable, Secure, and Transparent Voting | shitcoin | bitcoin-games-2024 | https://devpost.com/software/decentralized-voting-sidechain |
+| deepfakedetector | Varun Singh | Advanced deepfake detection platform | excluded | bitcoin-2025-official | https://devpost.com/software/deepfakedetector-vyngh3 |
 | defi-playgrounds | arhan subaşı | Unlock the Future of Decentralized Finance | unclear | bitcoin-games-2024 | https://devpost.com/software/defi-playgrounds |
 | Devstr | - | Merges GitHub profiles into Nostr, streams events from GitHub to Nostr | bitcoin (adj:nostr) | satsx-2023 | https://github.com/AustinKelsay/devstr |
 | Dewmast | Jeff Wentworth, William Metcalfe, Natasha Samuel | Inventory units with smart contracts | shitcoin (smart contracts) | consensus-building-blocks-2017 | https://devpost.com/software/dewmast |
-| DEX Workflow Verse | Thulasi Priya | Build, Visualize, and Automate your Bitcoin DeFi Strategies without code | unclear | bitcoin-2025-official | https://devpost.com/software/dex-workflow-verse |
+| DEX Workflow Verse | Thulasi Priya | Build, Visualize, and Automate your Bitcoin DeFi Strategies without code | shitcoin | bitcoin-2025-official | https://devpost.com/software/dex-workflow-verse |
 | dExPay | Isaack Rasmussen | Decentralized payment platform for smartphone ordering | unclear | bitcoin-games-2024 | https://devpost.com/software/dexpay |
 | DiffHedge | SHU JUI LIEN, UIE47061 LIN, 建勛 曾, LIU Chen-An | Trust-minimized binary options on Bitcoin Layer 1 | bitcoin | bitcoinpp-sovereignty-2025 | https://devpost.com/software/diffhedge |
 | Digital Products Platform | Viraj Anchan | (tagline not visible) | unclear | bitcoin-games-2019 | https://devpost.com/software/digital-products-platform |
@@ -362,15 +366,15 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | dOTT | Luke Carriere | Over-the-top video dApp with DRM and payments | unclear | consensus-building-blocks-2016 | https://devpost.com/software/ott-video-protect-sell-vod-content-via-blockchain |
 | Draftman | Mike Draftman | Data visualization and simulation tool | unclear | bitcoin-2025-official | https://devpost.com/software/draftman |
 | Drivechain - Revamped Launcher and Thunder | ronnakamoto Ron | Drivechain Launcher and sidechain Thunder reimagined with revamped UI | shitcoin | bitcoin-2025-official | https://devpost.com/software/drivechain-launcher-revamped |
-| Drug Supply Block Chain | Vivek Badrinarayan, Swathi Kommaghatta Chandrashekaraiah | DApp protecting drug supply chain from counterfeits | unclear | mit-bitcoin-2018 | https://devpost.com/software/drug-supply-block-chain |
-| Dutchess | Jonathan Levi, Mikhail Bogdanov | Public payments + consortium chains with confidential transactions | unclear | consensus-building-blocks-2017 | https://devpost.com/software/dutchess-vu6kmq |
+| Drug Supply Block Chain | Vivek Badrinarayan, Swathi Kommaghatta Chandrashekaraiah | DApp protecting drug supply chain from counterfeits | shitcoin | mit-bitcoin-2018 | https://devpost.com/software/drug-supply-block-chain |
+| Dutchess | Jonathan Levi, Mikhail Bogdanov | Public payments + consortium chains with confidential transactions | shitcoin | consensus-building-blocks-2017 | https://devpost.com/software/dutchess-vu6kmq |
 | DVMs with ecash | neudabei | Nostr as payment rails for DVM job processing with ecash | bitcoin | bitcoinpp-ecash-2024 | https://devpost.com/software/dvms-with-ecash |
 | Eastlayer | Riqi RA, Mohamad Irfianto, Irfi Anto | Decentralized data layer for Bitcoin with smart indexes | bitcoin | bitcoin-games-2024 | https://devpost.com/software/eastlayer |
 | Eclipse | Akshayaa Prabakar, Swetha Ganesh Babu | Policy-controlled Bitcoin treasury for AI agents with deterministic spending rules | bitcoin | mit-bitcoin-2026 | https://devpost.com/software/eclipse |
 | eh.id Crowdfunding App | Razvan Mihailescu, Daniel-Cristian Stoica | Crowdfunding campaigns from your eh.id page | shitcoin | mit-bitcoin-2023 | https://devpost.com/software/eh-id-crowdfunding-app |
 | EkalaRTK: A Real Estate Tokenization Platform | Rees Alumasa | Digitizes real estate properties on a Bitcoin sidechain | bitcoin | bitcoin-games-2024 | https://devpost.com/software/ekalartk-a-real-estate-chain |
 | emojkey | stu txo | Sending Bitcoin hidden in emojis | bitcoin | bitcoinpp-beach-2025 | https://devpost.com/software/emojkey |
-| Ensignia | Legosi btc, Lautaro Sarni, Antoine Libouban | Lending and Earn protocol where you can get more than expected | unclear | bitcoin-olympics-2023 | https://devpost.com/software/ensignia |
+| Ensignia | Legosi btc, Lautaro Sarni, Antoine Libouban | Lending and Earn protocol where you can get more than expected | shitcoin | bitcoin-olympics-2023 | https://devpost.com/software/ensignia |
 | Eonpass | Thomas Rossi, Fabian Niederkofler, Valerio Vaccaro | Exchange documents with single use seals | bitcoin | bitcoin-games-2019 | https://devpost.com/software/eonpass |
 | ERbuddy - Emergency Care Simplified! | Ashish Rajadhyaksha, Nicholas Resendez, Ravi Karad, Joseph Poon | Emergency medical information access | unclear | consensus-building-blocks-2018 | https://devpost.com/software/erbuddy-emergency-care-simplified |
 | ERNie | Jonathon Desmond Miller, Hugo OConnor, David Factor, Robbie Mudrazija | Ethereum Remittance Network | shitcoin (ethereum) | consensus-building-blocks-2017 | https://devpost.com/software/ernie |
@@ -396,7 +400,7 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | FIGHT•FIGHT•FIGHT | (team unlisted) | People's BTC Trump rune on Magic Eden TOP 10 Runes list | bitcoin | bitcoin-games-2024 | https://devpost.com/software/fight-fight-fight-wmhqag |
 | Finrex | Abhishek Sharma | Cross Border DeFi | unclear | bitcoin-games-2024 | https://devpost.com/software/definex |
 | FinTS Banking Software Interface | community | Server software implementing FinTS subset for Lightning integration (0.03 BTC bounty) | bitcoin | fulmo-2020-jun | https://wiki.fulmo.org/wiki/Lightning_HackSprint_June_2020 |
-| FleetChain | John-Paul Ensign, Renat Khasanshyn | Turning equipment owners into trusted rental companies | unclear | consensus-building-blocks-2016 | https://devpost.com/software/fleetchain-us6aim |
+| FleetChain | John-Paul Ensign, Renat Khasanshyn | Turning equipment owners into trusted rental companies | shitcoin | consensus-building-blocks-2016 | https://devpost.com/software/fleetchain-us6aim |
 | fLiPCOiN | Anish Kumar Patro, Shivranjan Bharadwaj, Sandip Parida, soumyakanta prusty | Where Blockchain Meets Social | unclear | bitcoin-olympics-2023 | https://devpost.com/software/supercoin-2-o |
 | Floresta as a Backend for NLightning | erickcestari, luisschwab, me241 | Integrate lightweight local chain-source for NLightning | bitcoin | lightning-plus-plus-berlin-2025 | https://devpost.com/software/floresta-as-a-backend-for-nlightning |
 | Floresta mobile app | Davidson Souza (Tree hunters) | Wallet, Node, privacy | bitcoin | satshack-2-2024 | https://eventornado.com/submission/floresta-mobile-app?s=1 |
@@ -406,7 +410,7 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | FoodChainz | Joaquin Beltran, Hector Beltran, Zhenting Zhou, Deon Summers | Food supply chain on blockchain | unclear | consensus-building-blocks-2018 | https://devpost.com/software/foodchainz |
 | Forever-Fee by Jamie | Jamie Terpening | Lock in Bitcoin fees with pre-paid FFCs | bitcoin | bitcoin-2025-official | https://devpost.com/software/forever-fee-by-jamie |
 | Forkscanner-Wallet-Integration | Vedant Tewari | Monitors multiple Bitcoin nodes for lag and stale blocks | bitcoin | mit-bitcoin-2023 | https://devpost.com/software/forkscanner-wallet-integration |
-| Fraudchain | Godfredhub Owusu | Report and verify scam crypto wallet addresses | unclear | bitcoin-2025-official | https://devpost.com/software/fraudchain |
+| Fraudchain | Godfredhub Owusu | Report and verify scam crypto wallet addresses | excluded | bitcoin-2025-official | https://devpost.com/software/fraudchain |
 | Freeschool | - | Online aggregator social network for education. Most Ambitious, 2.6M sats | bitcoin | satsx-2023 | https://github.com/PlebLab/PlebLab_Hackathons/issues/7 |
 | FreightChain | Thomas Backes | Pays when shipments are delayed | unclear | distributed-markets-2017 | https://devpost.com/software/freightchain |
 | Frost DKG explainer vid | Alex Hanley | Educational video in Grant Sanderson's visual style | bitcoin | bitcoinpp-sovereignty-2025 | https://devpost.com/software/frost-dkg-explainer |
@@ -416,7 +420,7 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Funk Kainatın sesi Alper digital Game video music | FUNK6 Atik | (tagline not visible) | unclear | bitcoin-games-2024 | https://devpost.com/software/funk-kainatin-sesi-alper-digital-game-video-music |
 | FutureCoin | TANVI AGARWAL, Aaron Ashby, Gaurav Poddar, Gauri Rajesh, +1 | Transforms Bitcoin into active digital capital | unclear | mit-bitcoin-2026 | https://devpost.com/software/futurecoin |
 | Fyn | ruben-beck | Core Lightning command line wrapper using runes | bitcoin | lightning-plus-plus-berlin-2025 | https://devpost.com/software/fyn-q4t1nz |
-| Game of Loans | tchardin, Brent Marinello, Chafic El Kurdi, chasingkarma | Borrowers / underwriters / lenders on a decentralized platform | unclear | mit-bitcoin-2018 | https://devpost.com/software/gol-72clvt |
+| Game of Loans | tchardin, Brent Marinello, Chafic El Kurdi, chasingkarma | Borrowers / underwriters / lenders on a decentralized platform | shitcoin | mit-bitcoin-2018 | https://devpost.com/software/gol-72clvt |
 | Game_of_Grants | Iskandar Umidov, Konstantin Biriukov, Temur Saidkhodjaev, Brent Marinello | Connect academic researchers with investors via smart contracts (Winner, dApp and DeFi track, Ethereum) | shitcoin | mit-bitcoin-2020 | https://devpost.com/software/gameofgrants |
 | GeneFlow | Ali Serag El-din | Discover the Universe Within You | shitcoin | bitcoin-2025-official | https://devpost.com/software/geneflow |
 | Get Answer | pseudozach Z | Stackoverflow/Quora-style Q&A with Lightning micropayments | bitcoin | strike-2019 | https://devpost.com/software/get-answer |
@@ -429,13 +433,13 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Golightning.club | (not surfaced) | (mentioned as BUILD submission) | bitcoin | strike-2019 | https://devpost.com/software/https-golightning-club |
 | Good Morning Bitcoin Builders | Hazael Dominguez | Bridging Art and Blockchain with Community-Crafted Wisdom | unclear | bitcoin-olympics-2023 | https://devpost.com/software/good-morning-bitcoin-builders |
 | Granola | Breno Brito (Granola) | Cashu, nostr, Exchange, bitcoin, ecash | bitcoin | satshack-2-2024 | https://eventornado.com/submission/granola?s=1 |
-| Greedy World | Vinson KJ | 3rd Generation GameFi, Fighting More Earn, Tokens Battle Royale | unclear | bitcoin-games-2024 | https://devpost.com/software/greedy-world |
+| Greedy World | Vinson KJ | 3rd Generation GameFi, Fighting More Earn, Tokens Battle Royale | shitcoin | bitcoin-games-2024 | https://devpost.com/software/greedy-world |
 | Green Orbit | Abhi Saxena, Ishi Saxena, Shankar Rao Mata | Offset purchase emissions by funding tree planting in developing nations | unclear | bitcoin-games-2024 | https://devpost.com/software/green-orbit |
 | Greenmining | Ivan Yang, Sean Oh | App enabling home miners to calculate rig profitability with live market data | bitcoin | mit-bitcoin-2022 | https://devpost.com/software/greenmining |
-| GrowNYC CPSs sensors data market | Vitaly Bulatov, Alisher Khassanov, Alexander Krupenkin | Sensor network data marketplace | unclear | consensus-building-blocks-2018 | https://devpost.com/software/grownyc-cpss-sensors-data-market |
+| GrowNYC CPSs sensors data market | Vitaly Bulatov, Alisher Khassanov, Alexander Krupenkin | Sensor network data marketplace | shitcoin | consensus-building-blocks-2018 | https://devpost.com/software/grownyc-cpss-sensors-data-market |
 | Growr On-chain | DIGITALL international team | Lending protocol bridging RSK to Lightning via submarine swaps (Best Overall Product), excluded: core lending runs on RSK, Lightning is off-ramp only. See `data/excluded.md` | excluded | bitcoin-bankathon-2021 | https://devpost.com/software/growr-on-chain |
 | Gymstr | Jorge Santana, Jady Pamella, Herberson Miranda | Decentralize your workout | unclear | mit-bitcoin-2025 | https://devpost.com/software/gymstr |
-| hackers_CVE_2023_poc | Ibrahim Ali | Attack and exploitation tools for testing websites | unclear | bitcoin-olympics-2023 | https://devpost.com/software/hackers_cve_2023_poc |
+| hackers_CVE_2023_poc | Ibrahim Ali | Attack and exploitation tools for testing websites | excluded | bitcoin-olympics-2023 | https://devpost.com/software/hackers_cve_2023_poc |
 | HashLeague | Stephen DeLorme, Maru Sabando | Leaderboard ranking bitcoin communities on mining hashrate | bitcoin | bitcoin-2025-official, bitcoinpp-pool-2025 | https://devpost.com/software/hashleague-xwto8q |
 | HashPals | Jacob Parsons, MaKayla Johnson | Retro virtual pet game that simulates crypto mining for rewards | unclear | bitcoin-2025-official | https://devpost.com/software/hashpal |
 | Hashpot | João Victor Sena | Bitcoin lottery miner integrated with TV viewing | bitcoin | bitcoin-2025-official | https://devpost.com/software/luckyhash |
@@ -449,18 +453,18 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Here's that Superbowl Bitcoin Ad you asked for... | Fractal Encrypt | (tagline not visible) | bitcoin | bitcoin-games-2019 | https://devpost.com/software/here-s-that-superbowl-bitcoin-ad-you-asked-for |
 | Hi(gh) Coiny | Muhammad Altabba | Proof your Bitcoin Status and chat with more Trust (Stacks auth) | shitcoin | bitcoin-olympics-2023 | https://devpost.com/software/hi-gh-coiny-iheux4 |
 | HIROS | Alpay Kasal | Super high fidelity genAI images now possible on Ordinals via efficient text inscriptions | bitcoin | bitcoin-games-2024 | https://devpost.com/software/hiros |
-| Historical Metaverse | Mrigesh Thakur, Abhishek Sharma | Past in a futuristic approach | unclear | mit-bitcoin-2023 | https://devpost.com/software/historical-metaverse |
+| Historical Metaverse | Mrigesh Thakur, Abhishek Sharma | Past in a futuristic approach | shitcoin | mit-bitcoin-2023 | https://devpost.com/software/historical-metaverse |
 | A node at home | Tony | Converted laptop into Ubuntu server with full Bitcoin, Tor, and Lightning node setup | bitcoin | lightning-hack-day-hk-2019 | https://lightning.bitcoin.org.hk/results |
 | Hourly Lightning | Zachary Johnson, Margaret Schrayer, Asher Pembroke, Barrett Sean Batten | Dashboard visualizer for a development time-tracking tool with invoice channels | bitcoin | tabconf-2021 | https://devpost.com/software/hourly-lightning |
 | How to Build a btcd/LND Full Node on OSX (w/external SSD) | Matthew Cruz | Setup guide for Mac-based Bitcoin full node with Lightning | bitcoin | strike-2019 | https://devpost.com/software/how-to-build-a-btcd-lnd-full-node-on-osx-w-external-ssd |
-| HrDAO | Abdulhadi Hashim, F O | Platform for building and managing communities easily | unclear | mit-bitcoin-2022 | https://devpost.com/software/hrdao |
+| HrDAO | Abdulhadi Hashim, F O | Platform for building and managing communities easily | shitcoin | mit-bitcoin-2022 | https://devpost.com/software/hrdao |
 | HTLC rebalancer | leo smith | Rebalance Lightning channels using ecash | bitcoin | bitcoinpp-ecash-2024 | https://devpost.com/software/htlc-rebalancer |
 | HyperMonopoly | Kyle Tut, Deon Summers, Zhenting Zhou | Monopoly built on Hyperledger Fabric via IBM Bluemix | shitcoin (hyperledger) | consensus-building-blocks-2017 | https://devpost.com/software/hypermonopoly |
-| ICP Canister Bridge | Marlino Almeida, MartelAxe MartelAxe | Service to bridge satoshis between lightning and rootstock testnets | unclear | bitcoin-olympics-2023 | https://devpost.com/software/icp-canister-bridge |
+| ICP Canister Bridge | Marlino Almeida, MartelAxe MartelAxe | Service to bridge satoshis between lightning and rootstock testnets | shitcoin | bitcoin-olympics-2023 | https://devpost.com/software/icp-canister-bridge |
 | ICP Medical DAO | Saumya Sinha, Manusheel Gupta, Deepti Gupta | Medical portal using Internet Computer Blockchain | shitcoin | bitcoin-olympics-2023 | https://devpost.com/software/medical-counselor |
-| Igbigi | Achego Tamunobelema, Fabari Agbora | App-to-bank and app-to-app payments preserving privacy (3rd, $5K) | unclear | tbd-abc-2024 | - |
+| Igbigi | Achego Tamunobelema, Fabari Agbora | App-to-bank and app-to-app payments preserving privacy (3rd, $5K) | excluded | tbd-abc-2024 | - |
 | Immutable data integrity solutions for space exploration | Khushdeep Sharma, Swastik Verma | Secure decentralized storage anchored on exSat blockchain | shitcoin | bitcoin-2025-official | https://devpost.com/software/immutable-data-integrity-solutions-for-space-exploration |
-| ImpactToken | linhvuu8, Prateek Adhikaree, James Gan, +1 | Marketplace for consumers, entrepreneurs, non-profits | unclear | mit-bitcoin-2018 | https://devpost.com/software/impact-token |
+| ImpactToken | linhvuu8, Prateek Adhikaree, James Gan, +1 | Marketplace for consumers, entrepreneurs, non-profits | shitcoin | mit-bitcoin-2018 | https://devpost.com/software/impact-token |
 | Imperium | William Mabotja | Platform empowering members through voting rights for ecosystem funding | unclear | bitcoin-olympics-2023 | https://devpost.com/software/imperium-ctw5j7 |
 | Improve Lightning App User Experience Using REDSHIFT Swap | Viraj Anchan | Lightning UX improvement using REDSHIFT submarine swap | unclear | strike-2019 | https://devpost.com/software/improve-lightning-app-user-experience-using-redshift-swap |
 | InabohC | Jeff Lee, +1 | Show me the money! Chrome WebGL globe visualizing bitcoin transactions from blockchain.info API with relay-IP geolocation | bitcoin | bay-bithack-2014 | https://baybithack.devpost.com/submissions/29564-inabohc |
@@ -469,14 +473,14 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Inform Empower | Mike Wilson | Platform for educators to share training courses around AI, Web3, and Cybersecurity | unclear | bitcoin-games-2024 | https://devpost.com/software/inform-empower |
 | INSSats | Rodrigo Vilar, Joaquim Honório, Tiago Góes | Bitcoin private pension with human advisory and smart contracts | bitcoin | satshack-3-2025 | https://devpost.com/software/inssats |
 | Instant Issues (BIP-352 Support Tracker) | Michael Abramo, sutt Sutton | Automatic scan of popular Bitcoin/LN repos for BIP-352 (Silent Payments) support | bitcoin | bitcoinpp-ai-turbo-2025 | https://devpost.com/software/instant-issues |
-| Instant Tutors | Ameen Soleimani | Fastest way to get unstuck | unclear | consensus-building-blocks-2016 | https://devpost.com/software/instant-tutors |
+| Instant Tutors | Ameen Soleimani | Fastest way to get unstuck | shitcoin | consensus-building-blocks-2016 | https://devpost.com/software/instant-tutors |
 | IntelliFi | Anshuman Panda | Revolutionizing crypto and DeFi with the aid of AI Assistance | shitcoin | bitcoin-2025-official | https://devpost.com/software/intellifi |
 | InvestHealthy | Destiny Adams | Improve your health habits while investing in your financial future | unclear | tabconf-2021 | https://devpost.com/software/investhealthy |
 | IoT-Enabled Hand Rehabilitation System for Stroke Survivors | Rohit Kumar V, Muthu Tamil Selvan V, Vishnu G, John Wesley Joyston | Low-cost robotic glove for stroke patient recovery | unclear | bitcoin-2025-official | https://devpost.com/software/iot-enabled-hand-rehabilitation-system-for-stroke-survivors-qnszh6 |
 | IP2Tor | frennkie | Service price reductions + domain simplification for LetsEncrypt | bitcoin | fulmo-2021-mar | https://wiki.fulmo.org/wiki/Challenges_March_2021 |
 | Irish Bitcoin | Ana Merlo | irish farmers turn dust to gold | bitcoin | bitcoin-games-2024 | https://devpost.com/software/irish-bitcoin |
 | Jam | jam_systems | Paid WebRTC audio rooms gated by Lightning payments | bitcoin | fulmo-2021-mar | https://wiki.fulmo.org/wiki/Challenges_March_2021 |
-| Jarvis | Nchinda Nchinda | The assistant we thought Alexa would be | unclear | mit-bitcoin-2023 | https://devpost.com/software/jarvis-cw7q0u |
+| Jarvis | Nchinda Nchinda | The assistant we thought Alexa would be | excluded | mit-bitcoin-2023 | https://devpost.com/software/jarvis-cw7q0u |
 | Jeffcoin | - | BTC-based voting system (didn't fully work). 3rd place | bitcoin | berlin-bitcoin-2014 | https://github.com/Jeffcoin |
 | Jelly | Johnny Tan, Will Kelly, JosefJ, Will Harborne | Provide liquidity to exchanges | unclear | consensus-building-blocks-2018 | https://devpost.com/software/jelly |
 | JIT Routing | Rene Pickhardt | Balance-sharing protocol for improved Lightning routing | bitcoin | fulmo-2020-may | https://wiki.fulmo.org/wiki/Lightning_HackSprint |
@@ -484,9 +488,9 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | JV Social Media | Jairo Andrés Vélez Pérez | Social media coverage of the hackathon; excluded: Spanish-language promotional content (videos, reels), not a software product; won Social Media Hero category | excluded | bitcoin-bankathon-2021 | https://devpost.com/software/jv-social-media |
 | Kaboom + Eth.id | Markeljan Sokoli | Kaboom.js platformer on ETH.id profile | shitcoin | mit-bitcoin-2023 | https://devpost.com/software/kaboom-eth-id |
 | Kartapio | Victor Stabile, João Thallis, Claudio Neto | Decentralized marketplace connecting businesses with customers via Nostr | bitcoin | bitcoinpp-beach-2025 | https://devpost.com/software/kartapio |
-| Katy Perry's Hot & Cold Madness | ash inthewild, Rashad Haddad, McKittrick Kaminski | Weather-based hedging marketplace on blockchain | unclear | bitcoin-games-2024 | https://devpost.com/software/katy-perry-s-hot-cold-madness |
+| Katy Perry's Hot & Cold Madness | ash inthewild, Rashad Haddad, McKittrick Kaminski | Weather-based hedging marketplace on blockchain | shitcoin | bitcoin-games-2024 | https://devpost.com/software/katy-perry-s-hot-cold-madness |
 | KeyCanvas | Joseph Kayombo | Give every Bitcoin address a unique visual fingerprint for easier verification | bitcoin | bitcoin-2025-official | https://devpost.com/software/keycanvas |
-| KittyCat | Ashish Kamble | Adaptation project | unclear | bitcoin-bankathon-2021 | https://devpost.com/software/kittycat |
+| KittyCat | Ashish Kamble | Adaptation project | excluded | bitcoin-bankathon-2021 | https://devpost.com/software/kittycat |
 | KLATCH | Peter Li, Hannah Chung, Jiahao Li, Dan Allex, +1 | Real estate investment for social good | unclear | mit-bitcoin-2024 | https://devpost.com/software/klatch |
 | Klever NFC | Hugo Corteletti, Marcel Assis, Jordan Cassiano | NFC-based contactless Lightning payments | bitcoin | satshack-3-2025 | https://devpost.com/software/klever-nfc |
 | KrediLink | Benedict Haffer, Reza R | Decentralized trade credit issuance in Bitcoin using reputation and cryptography | bitcoin | bitcoinpp-scaling-2025 | https://devpost.com/software/kredilink |
@@ -539,8 +543,11 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | LNURL Encoder Decoder | (not surfaced) | (mentioned as BUILD submission) | bitcoin | strike-2019 | https://devpost.com/software/lnurl-encoder-decoder |
 | Lnurl-node | (not surfaced) | (mentioned as BUILD submission) | bitcoin | strike-2019 | https://devpost.com/software/lnurl-node |
 | LNVPN | (not surfaced) | Privacy-focused VPN accepting only Lightning + LN-paid burner phone numbers | bitcoin | lol-1-2022 | - |
-| Localtrail | Kevin Kim, Paco Garcia, Piers Powlesland, Saif Abu Hashish, +1 | Community-first supply chain transparency | unclear | consensus-building-blocks-2018 | https://devpost.com/software/localtrail |
-| ₿lock Talk | Brian Haney, Kazeem David, Samuel Tosin | Freedom through conversation | unclear | mit-bitcoin-2025 | https://devpost.com/software/block-talk |
+| Localtrail | Kevin Kim, Paco Garcia, Piers Powlesland, Saif Abu Hashish, +1 | Community-first supply chain transparency | shitcoin | consensus-building-blocks-2018 | https://devpost.com/software/localtrail |
+| NuruWomen | Nuru Women | Lets a woman ask health questions without an account and publish them to Nostr relays, read seeded example answers and posted ones, and browse research references, in an interface that offers English and Kiswahili. | excluded | hack4freedom-nairobi-2026 | https://github.com/Ann20-dev/NuruWomen |
+| Space Shooter | Bryan Bishop (kanzure, solo) | Lets conference attendees jump into a shared-screen shooter using their phones as controllers so the room has something to do between talks. | excluded | bitcoinpp-pool-2025 | https://devpost.com/software/space-shooter-qlvaje |
+| Stark | Maria Arielly, Ana Célia, Lorena Garcia | Lets a person sign in with Nostr or a demo mode, take short training, and reserve and submit paid tasks for human review, with payment in sats only simulated in a sandbox that moves no bitcoin. | excluded | hack4freedom-sao-paulo-2026 | https://github.com/AnaCelia1827/Hack4freedom |
+| ₿lock Talk | Brian Haney, Kazeem David, Samuel Tosin | Freedom through conversation | bitcoin | mit-bitcoin-2025 | https://devpost.com/software/block-talk |
 | LooPay | Goutham D., Alex N, Eswar Saladi, Hao You | LNAuth subscription platform over Lightning | bitcoin | mit-bitcoin-2023 | https://devpost.com/software/youflix |
 | Lottery BTC | Paulo Moreira (BitDevsBrasilia) | Lottery, decentralized, web crawler, rust, Lightning Network, bet | bitcoin | satshack-2-2024 | https://eventornado.com/submission/caixabitcoin-gov-br?s=1 |
 | Love Button | Igor Barinov, Roman Storm | ChangeTip meets Facebook Messenger; send tips to friends in one tap | bitcoin | pnp-ccn-bithack-2015 | https://devpost.com/software/love-button |
@@ -562,22 +569,23 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | MetaMe 3D | Michael Chapman | 3D metaverse identity plot built on Bitcoin | bitcoin | bitcoin-2025-official | https://devpost.com/software/metame-a5r2zq |
 | Mi | Chad Curtis | Nostr webapp storing all your events in local indexedDB-backed relay | bitcoin | bitcoinpp-sovereignty-2025 | https://devpost.com/software/mi |
 | micropayments-web3-0 | Soumojit Gon | Fast, gas-efficient micro-payments via smart contracts | shitcoin | bitcoin-2025-official | https://devpost.com/software/micropayments-web3-0 |
-| MicroSaas | nilesh shah, Dom Steil | Decentralized MicroSaaS marketplace with verifiable SLA | unclear | consensus-building-blocks-2016 | https://devpost.com/software/microsaas-kufxm8 |
+| MicroSaas | nilesh shah, Dom Steil | Decentralized MicroSaaS marketplace with verifiable SLA | shitcoin | consensus-building-blocks-2016 | https://devpost.com/software/microsaas-kufxm8 |
 | Million Token Home Page | Guy Ravine | Trading pixels for tokens | unclear | consensus-building-blocks-2017 | https://devpost.com/software/million-token-home-page |
-| Mine2Mine | Adi Kusnadi, Mark Rodriguez, Yeti Khim, LiMeitong Li, +2 | On-chain play-to-earn with sustainable tokenomics targeting emerging markets | unclear | mit-bitcoin-2022 | https://devpost.com/software/mine2mine |
+| Mine2Mine | Adi Kusnadi, Mark Rodriguez, Yeti Khim, LiMeitong Li, +2 | On-chain play-to-earn with sustainable tokenomics targeting emerging markets | shitcoin | mit-bitcoin-2022 | https://devpost.com/software/mine2mine |
 | Miniscrip compiler with better errors | Ady Shimony | Online compiler for Miniscript with improved error messaging | bitcoin | bitcoinpp-privacy-2025 | https://devpost.com/software/miniscrip-compiler |
 | Miniscript AI Assistant + Flowchart Generator | Bellu (mobile dev), Breno (AI eng) | AI tool answering Miniscript questions + generating flowcharts. Trained on 200+ Miniscript examples. Winner, Bitcoin Finance category. Qualified for Bolt-fun Bitcoin Global | bitcoin | satshack-0-2022 | - |
 | mint-anywhere | julienu | Deploy a Cashu mint anywhere with nixos-anywhere and CDK | bitcoin | lightning-plus-plus-berlin-2025 | https://devpost.com/software/mint-anywhere |
+| MiraBit | Tankpinu Veronica, Adewole Oluwatunmise | Bitcoin savings app converting NGN/USDT to sats with goal tracking and a learn-to-earn module | bitcoin | hack4freedom-lagos-2026 | https://github.com/Veronicasenami1218/MiraBit |
 | Misfit Core | Luiz Medina, joãozinho.m Moreno | Manual tool creating invalid Bitcoin blocks for testing | bitcoin | bitcoinpp-beach-2025 | https://devpost.com/software/misfit-core |
-| MNext | Axel Ország-Krisz, Richárd Ádám Vécsey | Token community platform with online and offline payment solutions | unclear | bitcoin-bankathon-2021 | https://devpost.com/software/mnext |
+| MNext | Axel Ország-Krisz, Richárd Ádám Vécsey | Token community platform with online and offline payment solutions | shitcoin | bitcoin-bankathon-2021 | https://devpost.com/software/mnext |
 | Modern Bitcoin Commercial | Madeline Tharp | (tagline not visible) | bitcoin | bitcoin-games-2024 | https://devpost.com/software/bitcoin-propaganda |
-| MomentX | Chris Buonocore, Brian Cottrell, Ruby Hsu, Sarah Han | Sporting history moments turned into fan collectibles | unclear | bitcoin-games-2019 | https://devpost.com/software/momentx |
-| Monetizado | Nestor Campos | On-chain pay-per-view platform | unclear | bitcoin-games-2024 | https://devpost.com/software/monetizado |
+| MomentX | Chris Buonocore, Brian Cottrell, Ruby Hsu, Sarah Han | Sporting history moments turned into fan collectibles | bitcoin | bitcoin-games-2019 | https://devpost.com/software/momentx |
+| Monetizado | Nestor Campos | On-chain pay-per-view platform | shitcoin | bitcoin-games-2024 | https://devpost.com/software/monetizado |
 | Money Badger | Mariana Godoy, fabianogutierrez, Diogo C K, Lucas André | Bitcoin financial education for the next generation | bitcoin | bitcoinpp-beach-2025 | https://devpost.com/software/money-badger-w94srg |
-| MoodMatrix | Phiroj Shah | Web app for assessing the mental health of the user | unclear | bitcoin-olympics-2023 | https://devpost.com/software/moodmatrix-04py26 |
+| MoodMatrix | Phiroj Shah | Web app for assessing the mental health of the user | excluded | bitcoin-olympics-2023 | https://devpost.com/software/moodmatrix-04py26 |
 | Mosaic | Tri Labs | (tagline not visible) | unclear | bitcoin-games-2019 | https://devpost.com/software/mosaic-vtguxz |
 | Multiple payment bolt12 | thesimplekid | Cashu mint issues a static bolt12 offer payable multiple times | bitcoin | bitcoinpp-ecash-2024 | https://devpost.com/software/multiple-payment-bolt12 |
-| Munhna | Mohammed alawad | Revolutionary Dapp for Token Management | unclear | bitcoin-olympics-2023 | https://devpost.com/software/munhna |
+| Munhna | Mohammed alawad | Revolutionary Dapp for Token Management | shitcoin | bitcoin-olympics-2023 | https://devpost.com/software/munhna |
 | MuSig2 Support for Satochip | Toporin Satochip, Bastien TAQUET | Open-source hardware wallet with MuSig2 multi-sig support | bitcoin | bitcoin-2025-official | https://devpost.com/software/musig2-support-for-open-source-hardware-wallet-satochip |
 | My EHR Network | Arwin Holmes | Patient-controlled healthcare records | unclear | consensus-building-blocks-2017 | https://devpost.com/software/my-ehr-network |
 | MySVOD (by Vid30) | Jynadal Nadal | Decentralize streaming platform with subscription video on demand feature | unclear | bitcoin-games-2024 | https://devpost.com/software/mysvod-by-vid30 |
@@ -591,11 +599,11 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | netpositive.money | (not surfaced) | Website + calculator to offset Bitcoin mining CO2 via voluntary decentralized action | bitcoin | fulmo-2021-mar | https://wiki.fulmo.org/wiki/Challenges_March_2021 |
 | NEX_FACE | Hugo Espiritu, Joseph Netti | NEX chrome-extension facial recognition | shitcoin | mit-bitcoin-2018 | https://devpost.com/software/nex_face |
 | Next Gen NeoBank | Raj Karia | Hybrid bank combining DeFi and traditional banking features | unclear | bitcoin-bankathon-2021 | https://devpost.com/software/next-gen-neobank |
-| NitlaTech El Salvador | Jonathan Cruz, Josué Daniel Cruz Dubón, Roberto Ayala, Jose Marvin Henriquez, +2 | Marketplace connecting merchants to banking via smart contracts | unclear | bitcoin-bankathon-2021 | https://devpost.com/software/nitlatech |
+| NitlaTech El Salvador | Jonathan Cruz, Josué Daniel Cruz Dubón, Roberto Ayala, Jose Marvin Henriquez, +2 | Marketplace connecting merchants to banking via smart contracts | excluded | bitcoin-bankathon-2021 | https://devpost.com/software/nitlatech |
 | nixify Hashpool | vnprc | Nixify the Hashpool dev environment | bitcoin | bitcoinpp-ecash-2024 | https://devpost.com/software/nixify-hashpool |
 | nlightning mind | Mars Robertson | (tagline not visible) | bitcoin | bitcoin-games-2019 | https://devpost.com/software/nlightning-mind |
 | No2ndBest | Tamir R, Vered R | Bitcoin maximalist arcade game | bitcoin | bitcoin-2025-official | https://devpost.com/software/no2ndbest |
-| NoBell | Kunal Gupta, Anna Burdet, Ashish Godia, Nezha Amine, +1 | Decentralized peer-to-peer equity marketplace on Bitcoin with AI risk scoring | unclear | mit-bitcoin-2026 | https://devpost.com/software/nobell |
+| NoBell | Kunal Gupta, Anna Burdet, Ashish Godia, Nezha Amine, +1 | Decentralized peer-to-peer equity marketplace on Bitcoin with AI risk scoring | shitcoin | mit-bitcoin-2026 | https://devpost.com/software/nobell |
 | Nomomailstr | AEHW1 Walton | Email replacement using Nostr for private purchasing (built with Replit; Replit demo link 404) | unclear | bitcoinpp-privacy-2025 | https://devpost.com/software/nomomailstr |
 | Non Fungible Analytics | Chris Aeberli, Lihan Yao, Arpit Jain, Ultan O Rourke, +2 | NFT-analytics on Stacks Blockchain | shitcoin | mit-bitcoin-2022 | https://devpost.com/software/non-fungible-analytics |
 | Nostr DataMarket | FloripaCoin Comunidade, George Alexandre Silva, Lorenzo Maturano, Nicolas Auler | Data marketplace for sensor data and environmental metrics using NIP-90 | bitcoin | bitcoinpp-beach-2025 | https://devpost.com/software/nostr-datamarket |
@@ -615,7 +623,7 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Oibri | Dhruv G, Usman Shahid | Blockchain-based freelance platform | unclear | distributed-markets-2017 | https://devpost.com/software/oribri |
 | Old | Zhan Yu Ang, Ken Kruger | (no tagline) | unclear | consensus-building-blocks-2018 | https://devpost.com/software/moon-xvafj9 |
 | OmniBOLT | omnilaboratory | Smart assets Lightning transactions specification and implementation | unclear | fulmo-2020-jun | https://wiki.fulmo.org/wiki/Lightning_HackSprint_June_2020 |
-| OnChain Trophy | dheavyside Heavyside, OCM 9425 | Digital trophies with provenance stored forever on blockchain | unclear | bitcoin-olympics-2023 | https://devpost.com/software/onchain-trophy |
+| OnChain Trophy | dheavyside Heavyside, OCM 9425 | Digital trophies with provenance stored forever on blockchain | bitcoin | bitcoin-olympics-2023 | https://devpost.com/software/onchain-trophy |
 | Op-return onchain | Ján Sáreník, Clint Nelson | OP_RETURN output writing on keyless LN Anchor address | bitcoin | bitcoin-2025-official | https://devpost.com/software/op-return-onchain |
 | OpBits | Aaron Yan, LeonClancy, Lance He | Integrated Bitcoin trust interface for time-locked deposits and hybrid custody | bitcoin | bitcoinpp-sovereignty-2025 | https://devpost.com/software/opbits |
 | OpenAutoPay | Sagun Garg, themikemoniker | AI workforce payments using Lightning, L402, Nostr | bitcoin | bitcoinpp-pool-2025 | https://devpost.com/software/openautopay |
@@ -631,6 +639,7 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Ordinals Archive | Jason Traub | Search index and archive for Bitcoin blockchain data | bitcoin | bitcoin-2025-official | https://devpost.com/software/ordinals-archive |
 | Ordweb | Daveed Benjamin, Phahsa Ras | Making Bitcoin a modern day Library of Alexandria | bitcoin | bitcoin-olympics-2023 | https://devpost.com/software/ordweb |
 | Origami Bitcoin | (not listed) | (tagline not visible) | bitcoin | bitcoin-games-2019 | https://devpost.com/software/origami-bitcoin |
+| OwnStack | Rebecca Oyeyiola, Abiodun Toluwani | Bitcoin-native business infrastructure for WhatsApp and Instagram sellers: Nostr identity, invoicing, Lightning payments | bitcoin (adj:nostr) | hack4freedom-lagos-2026 | https://github.com/oyeyiolarebecca/Ownstack |
 | P2P Markets, Escrow Functions | W E Perry | Online peer-to-peer two-way auction market | unclear | consensus-building-blocks-2016 | https://devpost.com/software/p2p-markets-escrow-functions |
 | PARASITE MESSAGING | Florian Temel, Hans L | Using existing platforms parasitically for censorship-resistant communication | bitcoin | bitcoinpp-privacy-2025 | https://devpost.com/software/parasite-messaging |
 | Partnerfy | Luca Gontijo, Renato Britto | Desktop app issuing and redeeming covenant-based vouchers on Liquid testnet | bitcoin | satshack-3-2025 | https://devpost.com/software/partnerfy |
@@ -647,22 +656,22 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | PayLinkr | Arowolokehinde Kehinde, John David | Request and accept Bitcoin payments via secure, shareable links using sBTC | shitcoin | bitcoin-2025-official | https://devpost.com/software/paylinkr |
 | PayRoot | Muthukumar V | Decentralized employee compensation and customer investment using Taproot Assets | bitcoin | mit-bitcoin-2025 | https://devpost.com/software/payroot |
 | payTL | Jason White, Jeremy White | Payment transaction language | unclear | distributed-markets-2017 | https://devpost.com/software/paytl |
-| PCES | Sergio Martinez, Carolina Velasquez, Esteban Velasquez, Paola Giraldo, +2 | Create an open remittance platform any person and third party can use | unclear | bitcoin-bankathon-2021 | https://devpost.com/software/pces |
+| PCES | Sergio Martinez, Carolina Velasquez, Esteban Velasquez, Paola Giraldo, +2 | Create an open remittance platform any person and third party can use | shitcoin | bitcoin-bankathon-2021 | https://devpost.com/software/pces |
 | Pea(nut)Pal | Egge Egge | Cashu and Nostr-based point-of-sale system for Lightning transactions (winner, Honorable Mentions) | bitcoin | bitcoinpp-privacy-2025 | https://devpost.com/software/pea-nut-pal |
-| peerfyu | Ayomide Adewale, Fatima Uthman | Decentralized platform connecting brands and consumers using tokenized assets | unclear | bitcoin-games-2024 | https://devpost.com/software/peerfyu |
-| PenguinShooter | Robin BR | (tagline not visible) | unclear | bitcoin-games-2019 | https://devpost.com/software/penguinshooter |
-| Person8 | Terje Norderhaug, Juliet Oberding, Rune Norderhaug, Erik Norderhaug | A Lifeline for Digital Nomads | unclear | bitcoin-games-2019 | https://devpost.com/software/person8 |
-| PigChain | Anne Figueirôa, Nicolli Santana, Arielly Lima, Paulo Vitor Almeida, +1 | Financial literacy platform with token rewards for teens | unclear | mit-bitcoin-2025 | https://devpost.com/software/pigchain |
+| peerfyu | Ayomide Adewale, Fatima Uthman | Decentralized platform connecting brands and consumers using tokenized assets | shitcoin | bitcoin-games-2024 | https://devpost.com/software/peerfyu |
+| PenguinShooter | Robin BR | (tagline not visible) | bitcoin | bitcoin-games-2019 | https://devpost.com/software/penguinshooter |
+| Person8 | Terje Norderhaug, Juliet Oberding, Rune Norderhaug, Erik Norderhaug | A Lifeline for Digital Nomads | excluded | bitcoin-games-2019 | https://devpost.com/software/person8 |
+| PigChain | Anne Figueirôa, Nicolli Santana, Arielly Lima, Paulo Vitor Almeida, +1 | Financial literacy platform with token rewards for teens | excluded | mit-bitcoin-2025 | https://devpost.com/software/pigchain |
 | pikayou | sam thomson | False bottom encryption | bitcoin | bitcoinpp-sovereignty-2025 | https://devpost.com/software/pikayou |
 | Plant Green | Nikhil Kumar | Student-powered tree planting, carbon neutrality on blockchain | unclear | mit-bitcoin-2023 | https://devpost.com/software/plant-green |
 | PlayerGraph | Travis Hunter | Players own match history and reputation on blockchain | unclear | mit-bitcoin-2026 | https://devpost.com/software/playergraph |
 | Pleb Priority | Michael Tidwell | (elevator pitch only) | bitcoin | bitcoinpp-pool-2025 | https://devpost.com/software/pleb-priority |
 | Podcast Buddy | Jason Traub | Real-time summary of the last several minutes of audio (GPT summarizer, Python stack); excluded: no bitcoin, Lightning, value4value, or podcasting 2.0 integration | excluded | bitcoinpp-ai-turbo-2025 | https://devpost.com/software/podcast-buddy |
-| POLLOFEED | Joe Chimienti | (tagline not visible) | unclear | bitcoin-games-2019 | https://devpost.com/software/pollofeed |
+| POLLOFEED | Joe Chimienti | (tagline not visible) | bitcoin | bitcoin-games-2019 | https://devpost.com/software/pollofeed |
 | Portal | Alekos Filini, Cristian Di Carlo, miche1e Natali, Denis Mehilli | Sovereign digital identity, powered by Bitcoin & Nostr | bitcoin | bitcoin-2025-official | https://devpost.com/software/portal-oqpz8a |
 | Pos Quantum Resistant Bitcoin Address | Johnatan Kayevo | Post-quantum resistant address category for Bitcoin Core | bitcoin | mit-bitcoin-2025 | https://devpost.com/software/pos-quantum-resistant-bitcoin-address |
 | PoXAgents | Nestor Campos | Terminal for Stacks and sBTC interaction using AI | shitcoin | bitcoin-2025-official | https://devpost.com/software/poxagents |
-| Predicto | Soham Mhatre | LSTM-based cryptocurrency price prediction website | unclear | bitcoin-olympics-2023 | https://devpost.com/software/predicto-5d7k1n |
+| Predicto | Soham Mhatre | LSTM-based cryptocurrency price prediction website | excluded | bitcoin-olympics-2023 | https://devpost.com/software/predicto-5d7k1n |
 | Private Bills | Tiago Marinho (Polichain) | Bitcoin-to-fiat bill payment marketplace via Lightspark | bitcoin | satshack-2-2024 | https://eventornado.com/submission/private-bills?s=1 |
 | project | DHARANEESH E M | goooodd | unclear | mit-bitcoin-2023 | https://devpost.com/software/project-oic69s |
 | Project Forward | Thomas Sarek, Tristan Thoma, Mahesh Hariharasubramanian, Sergio Prada, +1 | Social currency for volunteers redeemable for gift cards | unclear | consensus-building-blocks-2018 | https://devpost.com/software/project-forward-tbor6l |
@@ -674,15 +683,15 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Prometheus Bot | Javi Ocampo, Leandra Tejedor, Jianduo Guo, Jonathan Hefter, +1 | AI/ML bot for generative NFT art using poetry as input | unclear | mit-bitcoin-2022 | https://devpost.com/software/prometheus-bot |
 | Proof of Phone | Igor Barinov, Pavel Go | KYC oracle on Ethereum platform | shitcoin (ethereum) | consensus-building-blocks-2016 | https://devpost.com/software/proof-of-phone |
 | Proof-of-purpose | Arun Mehta, Priyanka Kanojia, Amulya Penikalapati, Brent Garey | Solving AI Alignment with Bitcoin | bitcoin | mit-bitcoin-2026 | https://devpost.com/software/proof-of-purpose |
-| ProofOfReach | ProofOfReach |  | unclear | bitcoin-2025-official | https://devpost.com/software/proofofreach |
-| Prosure | Mark-David Ojukwu, Olamide Adebara, Ayomide Adebara, Rogue-in-Anarchy Eje, +1 | Decentralized insurance platform for DeFi hack protection | unclear | bitcoin-games-2024 | https://devpost.com/software/prosure |
-| proxyChat | Omar Sagga, ezegom | Decentralized end-to-end encrypted group chatting | unclear | mit-bitcoin-2018 | https://devpost.com/software/dechat-jh902i |
+| ProofOfReach | ProofOfReach |  | excluded | bitcoin-2025-official | https://devpost.com/software/proofofreach |
+| Prosure | Mark-David Ojukwu, Olamide Adebara, Ayomide Adebara, Rogue-in-Anarchy Eje, +1 | Decentralized insurance platform for DeFi hack protection | shitcoin | bitcoin-games-2024 | https://devpost.com/software/prosure |
+| proxyChat | Omar Sagga, ezegom | Decentralized end-to-end encrypted group chatting | excluded | mit-bitcoin-2018 | https://devpost.com/software/dechat-jh902i |
 | PulseMesh | Vishnu Purohitham | Transforms smartphones into a DePIN sensor network | unclear | mit-bitcoin-2026 | https://devpost.com/software/pulsemesh |
-| Purple Squirrel Media | Matthew Karsten | Engagement tools for web3 to distribute, engage and monetize new audiences | unclear | bitcoin-games-2024 | https://devpost.com/software/purple-squirrel-media-jonl6y |
+| Purple Squirrel Media | Matthew Karsten | Engagement tools for web3 to distribute, engage and monetize new audiences | shitcoin | bitcoin-games-2024 | https://devpost.com/software/purple-squirrel-media-jonl6y |
 | pyBlock | curly60e | Python Bitcoin block info and transaction tools | bitcoin | fulmo-2020-jun, fulmo-2020-dec | https://wiki.fulmo.org/wiki/Lightning_HackSprint_June_2020 |
 | qip wallet | moon shine, Joshua Obigwe, Christabel Uduma, Scott Lexium | Non-custodial wallet for Bitcoin management and inscription | bitcoin | bitcoin-olympics-2023 | https://devpost.com/software/qip-wallet |
 | Quantum | Greg Waltman | Energy production with blockchain | unclear | consensus-building-blocks-2017 | https://devpost.com/software/quantum-0kmv3h |
-| QuickBlocks | Thomas Jay Rush, Navroop Sahdev, Liam Glennon, Vadym Hrusha | Accounting for the Revolution | unclear | consensus-building-blocks-2017 | https://devpost.com/software/quickblocks |
+| QuickBlocks | Thomas Jay Rush, Navroop Sahdev, Liam Glennon, Vadym Hrusha | Accounting for the Revolution | shitcoin | consensus-building-blocks-2017 | https://devpost.com/software/quickblocks |
 | Quickening (Room77 POS) | arcbtc | Point-of-sale for Lightning payments on the M5Stack hardware kit | bitcoin | fulmo-2020-may, fulmo-2020-jun | https://github.com/arcbtc/M5StackSats |
 | QuietGain DCA | Vibhav Sharma | Privacy-first Bitcoin DCA using Silent Payments, Nostr, quantum-safe Lightning | bitcoin | bitcoinpp-sovereignty-2025 | https://devpost.com/software/quietgain-dca |
 | QuizNutz | Tobben67, knockoph, ralph231 | Quiz game where answering questions correctly earns bitcoin rewards | bitcoin | lightning-plus-plus-berlin-2025 | https://devpost.com/software/quiznutz |
@@ -700,17 +709,17 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Rekeyed | Chris Buonocore, brandon in | Accountless IPFS Storage backed by Neo Blockchain | shitcoin | mit-bitcoin-2018 | https://devpost.com/software/mithack |
 | REKTBOT 9000 | roland-bewick, rene179, frnandu, stackingsaunter | Autonomous AI agent trading leveraged Bitcoin futures with live Nostr tracking | bitcoin | lightning-plus-plus-berlin-2025 | https://devpost.com/software/rektbot-9000 |
 | Relay Shadow DVM | Vincenzo Imperati | Privacy-focused relay suggestions based on threat models; excluded: pure Nostr DVM for relay selection (Node.js/PostgreSQL/Nostr/WebSockets/React), no bitcoin/Lightning code anywhere | excluded | bitcoinpp-privacy-2025 | https://devpost.com/software/relay-shadow-dvm |
-| Reltime Defi Ecosystem | Frode van der Laak | Global financial ecosystem with peer-to-peer lending and remittance services | unclear | bitcoin-bankathon-2021 | https://devpost.com/software/reltime-defi |
+| Reltime Defi Ecosystem | Frode van der Laak | Global financial ecosystem with peer-to-peer lending and remittance services | shitcoin | bitcoin-bankathon-2021 | https://devpost.com/software/reltime-defi |
 | Remitflex | Kazeem David, Samuel Tosin | Seamless remittances with bill payment options | bitcoin | mit-bitcoin-2024 | https://devpost.com/software/remitflex |
 | renterd on Akash | figurestudios Berglund | Persistent storage using Sia on Akash | shitcoin | mit-bitcoin-2023 | https://devpost.com/software/renterd-on-akash |
 | RepNet | Sarah Wooders, Ryan Senanayake, Michael Shumikhin | Distributed reputation network on blockchain | unclear | mit-bitcoin-2018 | https://devpost.com/software/repnet |
 | Request-Invoice c-lightning Plugin | community | HTTP server/API for invoice creation; onion service and demo tipbot | bitcoin | fulmo-2020-jun | https://wiki.fulmo.org/wiki/Lightning_HackSprint_June_2020 |
 | ResponsiBit | Logan Ryan Golema | Responsibility Chart LApp for children to learn about crypto while earning | bitcoin | bitcoin-games-2019 | https://devpost.com/software/responsibit |
 | Retail IoT (RIoT) | Gus Rivera, Renan Huanca | Streamlined inventory management | unclear | consensus-building-blocks-2016 | https://devpost.com/software/riot-retail-iot |
-| Reviu | Jordan Louie, F O, Ehu Shubham Gaming, E0 Ge, +2 | Anonymous peer review verified by reputation | unclear | mit-bitcoin-2025 | https://devpost.com/software/reviu |
+| Reviu | Jordan Louie, F O, Ehu Shubham Gaming, E0 Ge, +2 | Anonymous peer review verified by reputation | shitcoin | mit-bitcoin-2025 | https://devpost.com/software/reviu |
 | RHOC-tipbot | Li Chen | Tipbot for RChain's RHOC token | shitcoin | mit-bitcoin-2018 | https://devpost.com/software/rhoc-tipbot |
 | Ride The Lightning | Ride-The-Lightning | Web UI for managing Lightning nodes (LND + CLN + Eclair) | bitcoin | fulmo-2020-may | https://wiki.fulmo.org/wiki/Lightning_HackSprint |
-| Rigid | - | Blockchain clinical trials. 4th place | unclear | miami-bitcoin-2017 | - |
+| Rigid | - | Blockchain clinical trials. 4th place | excluded | miami-bitcoin-2017 | - |
 | RiskChain | Stanislav Uzunchev | Analyze Bitcoin addresses for abuse reports and suspicious activity | bitcoin | bitcoin-2025-official | https://devpost.com/software/riskchain |
 | RLLR - Real Liquid Leveraged Assets | Ben Schiller, Hiro H, Nate Bragg, Ankur Thakur | Bitcoin DeFi yield app rooted in time-proven economic principles | bitcoin | bitcoin-olympics-2023 | https://devpost.com/software/rllr-real-liquid-leveraged-assets |
 | Roostock Bridge | Stefan Batalka | Stake weighted attestation protocol allows instantaneous bridging between Rootstock and any chain | shitcoin | bitcoin-games-2024 | https://devpost.com/software/roostock-bridge |
@@ -719,10 +728,9 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Rootstock Wallet: Empowering Native TRBTC Transactions | Saptarsi Halder | Secure, scalable RBTC transactions made simple | shitcoin | bitcoin-games-2024 | https://devpost.com/software/rootstock-wallet-empowering-native-trbtc-transactions |
 | RouteX | WillK13 Kaminski, ArbertXu, Arya Gupta | Optimizes transaction Bitcoin propagation | bitcoin | mit-bitcoin-2026 | https://devpost.com/software/routex-4zp923 |
 | rTip | hchhatbar, Chaitanya Atluru | Tips and reviews | unclear | pnp-ccn-bithack-2015 | https://devpost.com/software/rtip |
-| Runtime BTC Knots policy changes | Jason Foura | Change Knots policy without recompilation | bitcoin | bitcoinpp-pool-2025 | https://devpost.com/software/runtime-btc-knots-policy-changes |
-| Safe Interchain | Shubham Shankaram | Android app for secure Bitcoin to IBTC conversions | unclear | bitcoin-olympics-2023 | https://devpost.com/software/safe-interchain |
-| safeRx | Vishnu Sundaresan, Shashank Acharya | Prescriptions as fractional NFTs to curb fraud | unclear | mit-bitcoin-2023 | https://devpost.com/software/saferx |
-| Satback | pseudozach Z | (tagline not visible) | unclear | bitcoin-games-2019 | https://devpost.com/software/satback |
+| Safe Interchain | Shubham Shankaram | Android app for secure Bitcoin to IBTC conversions | shitcoin | bitcoin-olympics-2023 | https://devpost.com/software/safe-interchain |
+| safeRx | Vishnu Sundaresan, Shashank Acharya | Prescriptions as fractional NFTs to curb fraud | shitcoin | mit-bitcoin-2023 | https://devpost.com/software/saferx |
+| Satback | pseudozach Z | (tagline not visible) | bitcoin | bitcoin-games-2019 | https://devpost.com/software/satback |
 | SatChat | Douglas James Butner | 1 SAT for every message you send. Max 10 SATs per day | bitcoin | bitcoin-2025-official | https://devpost.com/software/satchat-6kwxnc |
 | SatFi | Edward Balcius, Almir Borovci, madisonoliviaa Powers | First Special Satoshi lending platform using ordinals and DLC | bitcoin | bitcoin-olympics-2023 | https://devpost.com/software/satfi |
 | Satisfy | Hero Yang, L Z, Zhaopeng Sun, Adrian Wong | Green RWA on Bitcoin with real yield | bitcoin | bitcoin-2025-official | https://devpost.com/software/satisfy |
@@ -739,15 +747,15 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | SatoshiShield | Haakon Nilsen | Rate your bitcoin address hygiene in seconds | bitcoin | bitcoinpp-privacy-2025 | https://devpost.com/software/satoshishield |
 | SatoshiSpark | Jeremiah Ope | Zero-key Flask tool using Bitcoin, Lightning, and Taproot | bitcoin | mit-bitcoin-2025 | https://devpost.com/software/satoshispark |
 | SatoshiTips | Mike Harshaw | Bitcoin testnet tipping via QR code scanning | bitcoin | bitcoin-2025-official | https://devpost.com/software/satoshitips |
+| SatQuest | Stephanie Ademuyiwa | Mobile game teaching bitcoin and Lightning across 26 levels; players get non-custodial wallets and earn real sats | bitcoin | hack4freedom-lagos-2026 | https://github.com/aizuanjeme/satquest |
 | Sats for Shops | murdawkmedia Murphy, spretto pretto | Honor-based bounty board where Bitcoin communities pool sats to incentivize local merchant adoption | bitcoin | bitcoinpp-sovereignty-2025 | https://devpost.com/software/sats-for-shops |
 | Sats Pocket |  | Futuristic Bitcoin micro-wallet with stunning UI | bitcoin | bitcoin-2025-official | https://devpost.com/software/sats-pocket |
 | sats-staker | Agnes Umanah | Earn Secure Bitcoin Yield with sBTC, Non-Custodial, Transparent, and On-Chain | shitcoin | bitcoin-2025-official | https://devpost.com/software/sats-staker |
 | SatsPay | Soham Ghugare | Bitcoin-powered Buy Now, Pay Later platform using sBTC | shitcoin | bitcoin-2025-official | https://devpost.com/software/satspay |
 | SatsQueue | Ibis Prevedello (SatsFlow) | Lightning, nostr, Lightning Network | bitcoin | satshack-2-2024 | https://eventornado.com/submission/contract-management-platform?s=1 |
 | SatsTheWay | Jonathan McAlpine, Rebecca McAlpine | Open nostr standard for finite state machines with paywall steps | bitcoin | bitcoin-2025-official | https://devpost.com/software/sats-the-way |
-| SatStreet | Prakash Kumar, Ananda Kumar | Transparent, demand-driven marketplace with prices based on real interest | unclear | bitcoin-2025-official | https://devpost.com/software/satstreet |
+| SatStreet | Prakash Kumar, Ananda Kumar | Transparent, demand-driven marketplace with prices based on real interest | excluded | bitcoin-2025-official | https://devpost.com/software/satstreet |
 | Satworks | vishak nair, Rishabh Suravaram, Rokithkumar Manivelraja, Sumanth Kamath, +1 | Bitcoin-powered gig platform | bitcoin | mit-bitcoin-2026 | https://devpost.com/software/satworks |
-| Saving Satoshi | (not surfaced) | Game-based educational tool for would-be Bitcoin developers | bitcoin | lol-1-2022 | - |
 | sBTC Dashboard | Muhammad Atif Latif | Visualize the Future of Bitcoin with sBTC Analytics | shitcoin | bitcoin-2025-official | https://devpost.com/software/sbtc-dashboard |
 | sBtc Pay | Arya Pathak | First decentralized recurring payment system powered by Bitcoin | shitcoin | bitcoin-2025-official | https://devpost.com/software/sbtc-pay |
 | sBTC pulse | Henry Agukwe, Muritadhor Arowolo | Smart analytics Dashboard that turn Bitcoin staking data into wins | shitcoin | bitcoin-2025-official | https://devpost.com/software/sbtc-pulse |
@@ -756,14 +764,13 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Scale Bridge | Michael Tidwell | Bitcoin's L1 can't scale; voucher-code onboarding to Anduro L2 | shitcoin | bitcoin-games-2024 | https://devpost.com/software/scale-bridge |
 | Scooter Wisdom Store | Sjors | HTTPS + BTCPay integration for a Lightning-paid quotes shop | bitcoin | lightning-hack-day-hk-2019 | https://lightning.bitcoin.org.hk/results |
 | Script Lab | bellujrb, Laura Pimentel, Juan Correia | Visual block programming for Bitcoin Script | bitcoin | mit-bitcoin-2025, satshack-2-2024 | https://devpost.com/software/script-lab |
-| SecureSwap | Ryan Chen, Maisha Miah, apasingh Singh | Never get scammed again | unclear | mit-bitcoin-2024 | https://devpost.com/software/secureswap |
+| SecureSwap | Ryan Chen, Maisha Miah, apasingh Singh | Never get scammed again | shitcoin | mit-bitcoin-2024 | https://devpost.com/software/secureswap |
 | SendMany App | fusion44 | Background threading for invoice/message fetching in the SendMany LN wallet | bitcoin | fulmo-2020-may | https://wiki.fulmo.org/wiki/Lightning_HackSprint |
 | Senfina Tapvolt | Marlino Almeida, MartelAxe | Mint and transfer taproot assets with Lightning Node | bitcoin | mit-bitcoin-2025 | https://devpost.com/software/senfina-tapvolt |
 | Setbounty | - | GitHub bug bounties paid in BTC. 3rd place | bitcoin | miami-bitcoin-2017 | https://github.com/setlife-network/setbounty |
 | Shadow plugin | (not surfaced) | c-lightning plugin generating a different node ID per invoice | bitcoin | strike-2019 | https://devpost.com/software/fakechannels |
 | Sharity | Viral Thakkar, +2 | Simplifying expense sharing with a futuristic approach | unclear | mit-bitcoin-2022 | https://devpost.com/software/sharity |
 | Shine Wallet | Anthony Ronning | Cross-platform mobile Lightning wallet built on Blockstack | bitcoin | bitcoin-games-2019 | https://devpost.com/software/shine-wallet |
-| Shopstr | calvadev | Global decentralized Nostr marketplace with Bitcoin | bitcoin | bitcoin-games-2024 | https://devpost.com/software/shopstr |
 | sidequest | Brandon Smith, Russell Ballard Jr, noireconnect2024 Jones, tierra-d, +1 | Web3 platform bringing Vibe-2-Earn to life | unclear | bitcoin-games-2024 | https://devpost.com/software/sidequest-xd3uz4 |
 | Silence payments | Rob N, spacebear, Johnny Hash | GitHub extension incentivizing thoughtful comments via satoshi payments | bitcoin | bitcoinpp-privacy-2025 | https://devpost.com/software/silence-payments |
 | Simple BTC | msourial | Making Bitcoin as simple as texting. No seed phrases, no technical jargon | bitcoin | bitcoin-2025-official | https://devpost.com/software/the-btc-bot |
@@ -778,7 +785,7 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Smart City Fabric: UrbanBlock OS | Gokul Krishnan, Nilesh Shah, Dom Steil | Smart city using blockchain | unclear | consensus-building-blocks-2017 | https://devpost.com/software/smart_city_application |
 | Smart City Protocol | Morgan, Leon Do, Chase J Thompson, Vishal Vinayak | Smart city infrastructure on Ethereum | shitcoin (ethereum) | consensus-building-blocks-2017 | https://devpost.com/software/smart-city-protocol |
 | Smart Contract GPT | Markeljan Sokoli, binayatripathi Tripathi | Write and deploy Clarity smart contracts with ai | shitcoin | bitcoin-olympics-2023 | https://devpost.com/software/smart-contract-gpt |
-| SmartAirbnb | Azusa Kikuchi, Shihpin Lin, Sokhna Vor, Peiyi Shen | Decentralized Airbnb smart payment | unclear | consensus-building-blocks-2016 | https://devpost.com/software/smartairbnb |
+| SmartAirbnb | Azusa Kikuchi, Shihpin Lin, Sokhna Vor, Peiyi Shen | Decentralized Airbnb smart payment | shitcoin | consensus-building-blocks-2016 | https://devpost.com/software/smartairbnb |
 | Smartmall | (Team not listed) | NFT marketplace for artists and collectors | unclear | bitcoin-olympics-2023 | https://devpost.com/software/smartmall |
 | SmartRaise | F O, yusefnathanson, Samarth Sandeep, William Lopez-Cordero | Decentralized philanthropic fundraising | unclear | mit-bitcoin-2018 | https://devpost.com/software/smartraise |
 | Solana blog app | Sahil Khan | Decentralized Blogging on the Blockchain | shitcoin | bitcoin-games-2024 | https://devpost.com/software/solana-blog-app |
@@ -798,23 +805,23 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | SplitBite | Madeline Paech | Restaurant table reservation + bill-splitting (Bolt.New stack; won Best Beginner Hack); excluded: no bitcoin/Lightning integration, only aspirational future-tense mention | excluded | bitcoinpp-ai-turbo-2025 | https://devpost.com/software/brunchdate |
 | Splitoshi | Bufo Bufo | Lightning-based payment settlement app for group expenses | bitcoin | bitcoinpp-privacy-2025 | https://devpost.com/software/splitoshi |
 | Splitr | Jorge Santana, Herberson Miranda | Easy expense splitting with friend groups through Nostr; excluded: React/Node/Bootstrap/Nostr stack with no bitcoin/Lightning code, satoshi conversion listed as future unimplemented | excluded | bitcoinpp-beach-2025 | https://devpost.com/software/splitr |
-| SpotMe | Will King | P2P payday loan alternative | unclear | distributed-markets-2017 | https://devpost.com/software/spotme-9dhg1c |
+| SpotMe | Will King | P2P payday loan alternative | excluded | distributed-markets-2017 | https://devpost.com/software/spotme-9dhg1c |
 | SquaredLab BTC² | Divy Vaid, James Moore, Kyle Moore | DeFi protocol to re-imagine leverage without liquidation (Solidity/Uniswap) | shitcoin | bitcoin-olympics-2023 | https://devpost.com/software/squaredlab-btc |
 | Stack Smart Satoshis | (team unlisted) | Engaging infographics about stacking Bitcoin and securing financial futures | bitcoin | bitcoin-games-2024 | https://devpost.com/software/stack-smart-satoshis |
 | Stacks Defi Agent | Abhishek Singh | AI assistant for Stacks blockchain and DeFi ecosystem | shitcoin | bitcoin-2025-official | https://devpost.com/software/stacks-defi-agent |
 | Standard Sats | Ilya Evdokimov, Anton Gushcha | Synthetic stablecoins and fiat-denominated assets on Bitcoin Lightning Network using hosted channels; maintains constant nominal values in local currencies while staying 100% compatible with existing LN specifications | bitcoin | bitcoin-bankathon-2021 | https://devpost.com/software/standard-sats |
-| STAR-EX <V2> CROSS-CRAFTING | Dale Watson, Niels Bundgaard | A cross-chain, cross-platform ecosystem fostering blockchain collaboration | unclear | bitcoin-games-2024 | https://devpost.com/software/star-ex-v2 |
+| STAR-EX <V2> CROSS-CRAFTING | Dale Watson, Niels Bundgaard | A cross-chain, cross-platform ecosystem fostering blockchain collaboration | shitcoin | bitcoin-games-2024 | https://devpost.com/software/star-ex-v2 |
 | Stockyard | Dev Bharel, DanielFallon, Kelvin Fichter | Global commodities market for secondary markets | unclear | distributed-markets-2017 | https://devpost.com/software/stockyard |
 | Stream | vraj himanshu reshamdalal, Blake Elias, anukriti jain, Phillip Kinney | Python library for developers to interact with Lightning invoices between clients and servers | bitcoin | mit-bitcoin-2022 | https://devpost.com/software/stream |
 | Stringer Safety | (not surfaced) | App keeping independent journalists safe in conflict zones (Maple AI); excluded: HRF recap + stringersafety.com show no bitcoin/Lightning integration, BTC prize payment is not load-bearing | excluded | hrf-ai-hack-2026 | - |
 | Sublime | Richard Bensberg, Duc Bui | Liquid-based cross-currency asset swapping with minimized counterparty risk | bitcoin | bitcoin-games-2019 | https://devpost.com/software/sublime |
 | Substrate | Steve Rapp | Blockchain-enabled mesh network | unclear | distributed-markets-2017 | https://devpost.com/software/substrate |
 | Suggestr | Conner Ow, Satoshi Sea | Get paid to post content your Nostr audience wants to see | bitcoin | bitcoinpp-beach-2025 | https://devpost.com/software/suggestr |
-| Super Mario Sats | - | Modified NES ROM of Super Mario that rewards players with sats for collecting in-game coins. Most Polished, 2.6M sats | bitcoin | satsx-2023 | https://github.com/PlebLab/PlebLab_Hackathons/issues/13 |
-| SupplyDock | Kevin Liang, Krishaan Thyagarajan, Aaron Chen, Thomas Tesselaar, +1 | Bringing trust to the African resource economy | unclear | mit-bitcoin-2022 | https://devpost.com/software/supplydock |
+| SupplyDock | Kevin Liang, Krishaan Thyagarajan, Aaron Chen, Thomas Tesselaar, +1 | Bringing trust to the African resource economy | shitcoin | mit-bitcoin-2022 | https://devpost.com/software/supplydock |
 | Supporttr | - | Micro-donation Android app. 2nd place | bitcoin | berlin-bitcoin-2014 | - |
 | SwiftClaim | Manaswi Rajput, Ibrahim Baramatiwala, Urja Saha | Blockchain-based automated insurance claim payouts | unclear | mit-bitcoin-2025 | https://devpost.com/software/swiftclaim |
-| Swiss RE Micro-Insurance Prototype | Bernard Lin, Tristan Thoma, Anne Connelly, Lukas Schack | Blockchain-based drought micro-insurance for African farmers, mPesa payout | unclear | consensus-building-blocks-2017 | https://devpost.com/software/swissreinsruance |
+| Swiss RE Micro-Insurance Prototype | Bernard Lin, Tristan Thoma, Anne Connelly, Lukas Schack | Blockchain-based drought micro-insurance for African farmers, mPesa payout | shitcoin | consensus-building-blocks-2017 | https://devpost.com/software/swissreinsruance |
+| Talk2Pay | Wuraola Omilabu, Daniella Abibi, Hasbiyallah Oyebo, Rebecca Ojo | Lightweight bitcoin merchant payments via QR, payment links, WhatsApp, and USSD | bitcoin | hack4freedom-lagos-2026 | https://github.com/hasbiyallah01/Talk2pay |
 | TapHeir | Emerson Liu | Privacy-First Bitcoin Inheritance | bitcoin | bitcoinpp-sovereignty-2025 | https://devpost.com/software/tapheir |
 | TapTap | Nestor Campos | Web app to manage Taproot Assets | bitcoin | mit-bitcoin-2024 | https://devpost.com/software/taptap-48ryak |
 | tbDEX Go | Andrew Glago, Eloke Ikiliagwu | Local payments for travelers and tourists in Africa (2nd, $10K) | unclear | tbd-abc-2024 | - |
@@ -822,11 +829,11 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Testnet4 Reorg Min Difficulty Pool | Fabian Jahr | Mining pool exploring testnet4 reorg behavior at minimum difficulty | bitcoin | bitcoinpp-ecash-2024 | https://devpost.com/software/testnet4-reorg-min-difficulty-pool |
 | THE BITCOIN BABY | Kelley Weaver, Sarah Cohen, Nikki Brown, Kili Wall | If you don't have Bitcoin, you should get on that! | bitcoin | bitcoin-games-2019 | https://devpost.com/software/the-bitcoin-baby |
 | The Bitcoin Quorum | Vishnu S | JARVIS for corporate treasuries behind 3-of-4 multisig vault | bitcoin | mit-bitcoin-2026 | https://devpost.com/software/the-bitcoin-quorum |
-| The Coffee Chain | Nimit Sawhney, Josh Mather, Tony Rose, Kurt Rudolph | Decentralized coffee supply chain and crop financing over Hyperledger (Winner) | unclear | distributed-markets-2017 | https://devpost.com/software/the-coffee-chain |
+| The Coffee Chain | Nimit Sawhney, Josh Mather, Tony Rose, Kurt Rudolph | Decentralized coffee supply chain and crop financing over Hyperledger (Winner) | shitcoin | distributed-markets-2017 | https://devpost.com/software/the-coffee-chain |
 | The Fintech Card | Malesela Mogale, Pumla Cawe, Karabo Konopi, Kabelo Sefume, +1 | Bank the unbanked via blockchain platforms | unclear | bitcoin-olympics-2023 | https://devpost.com/software/the-fintech-card-hyqoka |
 | The FUDPLUG | Dan V3r0wski, J M, Severoni | Personalised Metamask-like assistant with AntiScam Suite for Bitcoin | bitcoin | bitcoin-olympics-2023 | https://devpost.com/software/the-fudplug |
 | The Future is Digital | Lungile Msweli | Empowering Global Transactions. Innovate. Transact. Thrive. | unclear | bitcoin-games-2024 | https://devpost.com/software/unlocking-tomorrow-bitcoin-revealed |
-| The Origins Project | Nick Addison, Samuel Brooks, R J | Blockchain trust for consumer purchasing decisions | unclear | consensus-building-blocks-2018 | https://devpost.com/software/the-origins-project |
+| The Origins Project | Nick Addison, Samuel Brooks, R J | Blockchain trust for consumer purchasing decisions | shitcoin | consensus-building-blocks-2018 | https://devpost.com/software/the-origins-project |
 | The Pachaverse | Daveed Benjamin, Allah El, Brendan, Phahsa Ras, +1 | Entertainment/music/artifacts centered on Bitcoin | bitcoin | bitcoin-games-2024 | https://devpost.com/software/i-got-a-dog-in-this-fight |
 | The Power of Bitcoin: Embrace the Future | Syreeta Blakely, cleophusharbison, Moriah Girley, Travis Kellogg | (tagline not visible) | bitcoin | bitcoin-games-2024 | https://devpost.com/software/the-future-of-bitcoin |
 | The Role of Legal Clarity for Bitcoin Adoption | Shekinah Apedo | Content on regulatory frameworks driving Bitcoin adoption | bitcoin | bitcoin-games-2024 | https://devpost.com/software/the-role-of-legal-clarity-for-bitcoin-adoption |
@@ -835,7 +842,7 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | TheOrdinaryBitcoinBlog | John Osezele, Wilson Zheng, Kevin Gallagher | Bitcoin education with interactive quizzes | bitcoin | bitcoin-2025-official | https://devpost.com/software/theordinarybitcoinblog |
 | Time Into Sats | Horologger None | System for mitigating risks by streaming Lightning invoices during sessions | bitcoin | bitcoin-games-2024 | https://devpost.com/software/time-into-sats |
 | Tiny Satoshi | Anipy A | 2D RPG game designed to make Bitcoin self-custody education fun | bitcoin | bitcoin-2025-official | https://devpost.com/software/tiny-satoshi |
-| TipBits | Zen Zen | Cashless tipping app for service industry workers | unclear | bitcoin-2025-official | https://devpost.com/software/tipbits-ivdmho |
+| TipBits | Zen Zen | Cashless tipping app for service industry workers | excluded | bitcoin-2025-official | https://devpost.com/software/tipbits-ivdmho |
 | Titan Protocol | Michael Ghen, Michael Vy | Non-custodial asset exchange using rainbow channels on Lightning | bitcoin | bitcoin-games-2019 | https://devpost.com/software/titan-protocol |
 | Tlanetia | Sebastian Gomez Gomez, Felipe Garzon, Diana Ramirez, Jimmy Hernandez, +2 | Bitcoin savings networks with microcredit for financially excluded women | bitcoin | bitcoin-bankathon-2021 | https://devpost.com/software/tlanetia |
 | ToeDip | Nico Preti | Stratum handshake to test mining pool connection | bitcoin | bitcoin-2025-official, bitcoinpp-pool-2025 | https://devpost.com/software/toedip-fgs65r |
@@ -850,7 +857,7 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Transport Monitor | Manu Gupta, Saumya Sinha, Deepti Gupta | Incident management solution using Lightning Network and Rootstock (submitted to multiple events under different taglines; flagged for scope review in phase-3c-review-list.md §5a) | shitcoin | bitcoin-olympics-2023, bitcoin-games-2024 | https://devpost.com/software/zkp-transport-monitor |
 | Treasure Share | Kevin Lin, +1 | Using bitcoin technology to inspire charitable collaboration | bitcoin | bay-bithack-2014 | https://devpost.com/software/treasure-share |
 | Tribunal | Nikhil K H, Aqeel Zaman, Rajiv Premnath Menon, Chandan Gowda K S, +1 | Bitcoin marketplace for AI agents with escrow and juror dispute resolution | bitcoin | mit-bitcoin-2026 | https://devpost.com/software/tribunal |
-| Trixels | Luke Rhoads | Combines r/place and NounsDAO | unclear | mit-bitcoin-2022 | https://devpost.com/software/trixels |
+| Trixels | Luke Rhoads | Combines r/place and NounsDAO | shitcoin | mit-bitcoin-2022 | https://devpost.com/software/trixels |
 | Trophic | John Sterlacci | Distributed inventory system with inventory liquidity | unclear | consensus-building-blocks-2018 | https://devpost.com/software/trophic-zgh0no |
 | TrustChain | Himani Chandra | Decentralized reputation through Bitcoin transaction staking | bitcoin | mit-bitcoin-2025 | https://devpost.com/software/trustchain |
 | TrustPay | GG Ginsberg | Decentralized credit identity | unclear | mit-bitcoin-2026 | https://devpost.com/software/trustpay-ew7j3o |
@@ -860,22 +867,22 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Un Millon de Amigos El Salvador | Juan Carlos Vera, Rana Kanaan | Use bitcoins and mobile phones to enable charities and NGOs that support women in El Salvador to fundraise, manage donations, and issue tax receipts | bitcoin | bitcoin-bankathon-2021 | https://devpost.com/software/un-millon-de-amigos-el-salvador |
 | Uncover Ocean | Jay Zalani | Decentralized NFT marketplace built for Rootstock network with IPFS features | shitcoin | bitcoin-games-2024 | https://devpost.com/software/uncover-ocean |
 | Understanding Lightning Network Channel Balances | Billy Garrison | Educational resource on Lightning channel liquidity management | bitcoin | strike-2019 | https://devpost.com/software/understanding-lightning-network-channel-balances |
-| UnionD | Hugo OConnor, Thomas Sarek, Jonathan Hamel | Unions-as-a-Service for labor in the 21st century | unclear | consensus-building-blocks-2016 | https://devpost.com/software/uniond-1xqsh6 |
+| UnionD | Hugo OConnor, Thomas Sarek, Jonathan Hamel | Unions-as-a-Service for labor in the 21st century | shitcoin | consensus-building-blocks-2016 | https://devpost.com/software/uniond-1xqsh6 |
 | Universal ID |  | Blockchain government ID spanning multiple protocols | unclear | mit-bitcoin-2023 | https://devpost.com/software/universal-id |
 | UNVEIL | Aishwar Govil, Tarun Angrish, Rakshita Jaiswal, Nihar Sanda, +1 | Journalists stake Bitcoin to publish anonymously with reader voting | bitcoin | mit-bitcoin-2025 | https://devpost.com/software/unveil |
 | Updoot | (not listed) | Decentralized crowd-sourced business review forum with user payments | unclear | bitcoin-games-2019 | https://devpost.com/software/updoot |
 | UTXO Global | UTXO Global | Manage your Bitcoin & other UTXO assets directly in your browser | bitcoin | bitcoin-games-2024 | https://devpost.com/software/utxo-global |
 | UTXO Planner | Heyang Ni | Bitcoin coin-selection advisor visualizing fee, privacy, fragmentation tradeoffs | bitcoin | mit-bitcoin-2026 | https://devpost.com/software/utxo-planner |
-| VAIP | Jennifer Ye, HillsyAI, Adam Lubomirski | Verifiable, on-chain reputation for AI agents | unclear | mit-bitcoin-2026 | https://devpost.com/software/vaip |
+| VAIP | Jennifer Ye, HillsyAI, Adam Lubomirski | Verifiable, on-chain reputation for AI agents | shitcoin | mit-bitcoin-2026 | https://devpost.com/software/vaip |
 | Valet | Chidire David, Valet Dev | Lightweight non-custodial Bitcoin wallet built for wider accessibility | bitcoin | bitcoin-2025-official | https://devpost.com/software/valet-lightning-enabled-wallet |
-| ValGun | Parth Sarthi, Scott Hickmann, Shubh Khanna, Manav Shah, +1 | Validation protocol for decentralised databases | unclear | mit-bitcoin-2022 | https://devpost.com/software/valgun |
+| ValGun | Parth Sarthi, Scott Hickmann, Shubh Khanna, Manav Shah, +1 | Validation protocol for decentralised databases | excluded | mit-bitcoin-2022 | https://devpost.com/software/valgun |
 | Vbtc | Colin Thomas, kerok-kristoffer Kero | Permanently preserve critical aircraft maintenance + flight currency records on bitcoin | bitcoin | bitcoinpp-ai-turbo-2025 | https://devpost.com/software/vbtc |
 | Veins | Jerin Lee | Explorer for JoyID wallet (location-based) | shitcoin | mit-bitcoin-2023 | https://devpost.com/software/veins |
-| VeriBloc | Stephanie Ng, Uyen Hoang, +1 | Bridging Data, Building Trust | unclear | mit-bitcoin-2024 | https://devpost.com/software/veribloc |
-| VERIDION-X | Shreeram Sankar | First gig economy for fraud detection | unclear | mit-bitcoin-2026 | https://devpost.com/software/veridion-x |
+| VeriBloc | Stephanie Ng, Uyen Hoang, +1 | Bridging Data, Building Trust | shitcoin | mit-bitcoin-2024 | https://devpost.com/software/veribloc |
+| VERIDION-X | Shreeram Sankar | First gig economy for fraud detection | bitcoin | mit-bitcoin-2026 | https://devpost.com/software/veridion-x |
 | VeriFood | Nicholas Murray, Yi Zu, Cristina Gravel Gamero, Carlos Lovera, +2 | Farm-to-table visibility and accountability | unclear | consensus-building-blocks-2018 | https://devpost.com/software/consensus-hackathon |
 | Veriphresh | Michael Tidwell, Michael Iglesias | Supply chain solution proving produce freshness | unclear | consensus-building-blocks-2018 | https://devpost.com/software/veriphresh |
-| VitaData | Dennis Z, Wei Zhang, Victor Cao, An Li, +1 | Decentralized Health Data Crowdsourcing Platform | unclear | mit-bitcoin-2018 | https://devpost.com/software/vitadata |
+| VitaData | Dennis Z, Wei Zhang, Victor Cao, An Li, +1 | Decentralized Health Data Crowdsourcing Platform | shitcoin | mit-bitcoin-2018 | https://devpost.com/software/vitadata |
 | VittaSutra | Ujjawal Maheshwari, Ananya Singh, Soham Juneja | Transparency tracker for government expenditure | shitcoin | bitcoin-2025-official | https://devpost.com/software/vittasutra |
 | VlogSwap | pony montana | Video content marketplace platform | unclear | bitcoinpp-scaling-2025 | https://devpost.com/software/vlogswap |
 | Voice Of Bitcoin (Bitcoin For Everyone) | Viraj Anchan | (tagline not visible) | bitcoin | bitcoin-games-2019 | https://devpost.com/software/voice-of-bitcoin |
@@ -889,8 +896,8 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | WaveSend | Dannilo Souza, Karen Guedes, Juan Colchete | Bitcoin integration via SMS/LoRa for financial services | bitcoin | mit-bitcoin-2025 | https://devpost.com/software/wavesend |
 | WE ARE ALL SATOSHI | Ky Primo | Short powerful video encompassing Bitcoin's essence | bitcoin | bitcoin-games-2019 | https://devpost.com/software/we-are-all-satoshi |
 | We fixed a whole bunch of Neo issues | Alex Hulbert, Sathvik Birudavolu, Dan Cline | CityOfZion repo fixes + Elixir NeoVM wrapper | shitcoin | mit-bitcoin-2018 | https://devpost.com/software/we-fixed-a-whole-bunch-of-neo-issues |
-| Weather Latte | Parth Nagraj, Daniel Azubuine | Weather app recommending beverages using Skynet-stored reviews | unclear | mit-bitcoin-2022 | https://devpost.com/software/weather-latte |
-| Web3Connects | Adrian Koegl, Shashank Nathani, Hannah Steele, Sharique Merchant | Decentralized freelancing platform | unclear | mit-bitcoin-2022 | https://devpost.com/software/web3connects |
+| Weather Latte | Parth Nagraj, Daniel Azubuine | Weather app recommending beverages using Skynet-stored reviews | excluded | mit-bitcoin-2022 | https://devpost.com/software/weather-latte |
+| Web3Connects | Adrian Koegl, Shashank Nathani, Hannah Steele, Sharique Merchant | Decentralized freelancing platform | shitcoin | mit-bitcoin-2022 | https://devpost.com/software/web3connects |
 | web3lancer | Nath Favour | Decentralized marketplace for Web3 talent | bitcoin | bitcoin-2025-official | https://devpost.com/software/web3lancer-78syn4 |
 | Weenode | fulmo, stefanwouldgo | Bitcoin fullnode on old Android phones; c-lightning porting work | bitcoin | fulmo-2020-may, fulmo-2020-jun | https://wiki.fulmo.org/wiki/Lightning_HackSprint |
 | What Bitcoin is Not | Lee May Nikoletos | Growth Hack video commercial discussing expenses Bitcoin does not require | bitcoin | bitcoin-games-2019 | https://devpost.com/software/what-bitcoin-is-not |
@@ -898,13 +905,15 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Why Bitcoin is a Powerful Investment for your future | Brandon Smith | Educational content on Bitcoin as investment asset | bitcoin | bitcoin-games-2024 | https://devpost.com/software/why-bitcoin-is-a-powerful-investment-for-your-future |
 | Why Bitcoin? | Manojit Ghosh | (tagline not visible) | bitcoin | bitcoin-games-2019 | https://devpost.com/software/why-bitcoin |
 | Wiki Lightning Spam Protection | pseudozach | Anti-spam for wiki edits using Lightning payments | bitcoin | fulmo-2020-may, fulmo-2020-jun, fulmo-2020-dec, fulmo-2021-mar | fulmo-2020-may: https://wiki.fulmo.org/wiki/Challenges_May_2020; fulmo-2020-jun: https://wiki.fulmo.org/wiki/Bounties_June_2020; fulmo-2020-dec: https://wiki.fulmo.org/wiki/Challenges_December_2020; fulmo-2021-mar: https://wiki.fulmo.org/wiki/Challenges_March_2021 |
-| xBTCBot | Richard Lu, Forest Yan, ekt-2003 Ta | BRC-20 inscription and Q&A bot; repo analysis shows real bitcoin L1 writes via server-custodied key path (UniSat as indexer only), sats-connect is address-read only with no Stacks execution; scope unclear because BRC-20 itself is debated | unclear | bitcoin-olympics-2023 | https://devpost.com/software/xbtcbot |
+| xBTCBot | Richard Lu, Forest Yan, ekt-2003 Ta | BRC-20 inscription and Q&A bot; repo analysis shows real bitcoin L1 writes via server-custodied key path (UniSat as indexer only), sats-connect is address-read only with no Stacks execution; scope unclear because BRC-20 itself is debated | bitcoin | bitcoin-olympics-2023 | https://devpost.com/software/xbtcbot |
 | Xendit | Juan Gonzalez, +3 | The simpler way to manage global accounts (Winner); 2014 submission used bitcoin as cross-border rail alongside fiat per Berkeley Haas writeup; company pivoted away post-YC 2015 | bitcoin | bay-bithack-2014 | https://devpost.com/software/xendit |
 | Ydentity AltID & Authorizer | Frederic Alex, Mike Priest, Dr Fred Jumelle | Alternative identity document for neobanking using bitcoin operations | bitcoin | bitcoin-bankathon-2021 | https://devpost.com/software/ydentity |
 | Yemca Smart Watering App | (solo/unspecified) | Business-credit and fund-distribution platform built on Stellar network with Kiva protocol (masterlist description previously incorrect, corrected 2026-04-20 per Devpost walk) | shitcoin | bitcoin-bankathon-2021 | https://devpost.com/software/yemca |
 | Yourspace v2 | MK Fain | Myspace on Nostr | bitcoin | bitcoinpp-sovereignty-2025 | https://devpost.com/software/yourspace-v2 |
 | zapback | ek _ | Facebook pokes but with p2p zaps to win a pool | bitcoin | bitcoinpp-ai-turbo-2025 | https://devpost.com/software/zapback |
+| ZapCart | Enyi Gloria, Enyi Hannah, Achusim Ebube | Mobile POS for small traders: Lightning QR checkout via Breez, inventory, offline mode | bitcoin | hack4freedom-lagos-2026 | https://github.com/gloria2807/ZapCart |
 | Zaplit | Andrea Diaz Correia, Juan José Ramírez, Agustin Kassis, Andres Chapo | Dead-simple bill splitting using Lightning and Nostr Wallet Connect | bitcoin | bitcoinpp-beach-2025 | https://devpost.com/software/zaplit |
+| Zappr | Abdullahi Ummu Salmat, Ibrahim Ashiah Adejoke, Adegboye Oluwadarasimi Busayomi | Multilingual Nostr, Lightning, and AI assistant for conversational bitcoin payments | bitcoin (adj:nostr) | hack4freedom-lagos-2026 | https://github.com/Salmatcre8/zappr |
 | Zapread.com LNURL-AUTH library | Horndev | C# LNURL-AUTH library for .NET-based websites | bitcoin | fulmo-2020-may | https://wiki.fulmo.org/wiki/Lightning_HackSprint |
 | ZapTaxi | Siddharth Singh, Oren Zomer | Nostr+Lightning P2P communication between Taxi drivers & riders | bitcoin | bitcoinpp-sovereignty-2025 | https://devpost.com/software/zaptaxi |
 | Zero Bridge | Ludovit Scholtz, JC qjawe.near | Bitcoin to Algorand to RSK wrapped bitcoin bridge | shitcoin | bitcoin-bankathon-2021 | https://devpost.com/software/zero-bridge |
@@ -919,13 +928,13 @@ Sources: Devpost, DoraHacks, BOLT.FUN, Gitcoin, GitHub, Fulmo wiki, Taikai, Even
 | Blust | Rhett Sampson, Mark Pereira | World's first legal P2P movie distribution and sharing network approved by Hollywood | unclear | consensus-building-blocks-2018 | https://devpost.com/software/blust |
 | Connext | Chaqorn Supasi, Punchpat Lueprasert, Klongtham Ajcharanukul, Passakorn Khemmarattrakul, Worajit Manachaiyarak | Encourage connections between local producers and consumers while learning FinTech | unclear | mit-bitcoin-2022 | https://devpost.com/software/connext-lf4e8v |
 | Foodie | Salman Rahim | Know your food (food supply chain on Ethereum) | shitcoin | consensus-building-blocks-2018 | https://devpost.com/software/foodie-6yq9mz |
-| iLearnX | Mis311 Hanamura, Aviral Gupta, Saheed Lukman, Cosmas Koech | Help people with different backgrounds start making web3 projects via online course library and hackathons | unclear | mit-bitcoin-2022 | https://devpost.com/software/ilearnx |
+| iLearnX | Mis311 Hanamura, Aviral Gupta, Saheed Lukman, Cosmas Koech | Help people with different backgrounds start making web3 projects via online course library and hackathons | shitcoin | mit-bitcoin-2022 | https://devpost.com/software/ilearnx |
 | Integrity | Guy Ravine | AI consensus on the blockchain | unclear | consensus-building-blocks-2018 | https://devpost.com/software/integrity |
 | KYF: Know Your Food | Amir Y, Dom Steil, Pat Needham | Know your food through blockchain | unclear | consensus-building-blocks-2018 | https://devpost.com/software/kyf-know-your-food |
 | Market Chain | Kevin Reinoso, Hai Dang, Brahma Sen, David Yu | Platform connecting the entire supply chain of food | unclear | consensus-building-blocks-2018 | https://devpost.com/software/mktchain |
 | Marriage Budgeting | Jonathan Gan, Mohinish Teja | App that unites all forms of assets for budgeting using Web3 | unclear | mit-bitcoin-2022 | https://devpost.com/software/marriage |
 | NashHash | Matteo Leibowitz, Talal Toukan, Gilad Penn | Platform for game-theory type games using real economic incentives (Ethereum-based) | shitcoin | consensus-building-blocks-2018 | https://devpost.com/software/nashhash |
 | Partiko | DSofter Wang, Charlie Jack, Bill Xing | Easy-to-use decentralized social network on Steem blockchain | shitcoin | consensus-building-blocks-2018 | https://devpost.com/software/partiko-v1odiq |
-| Sphinx Chat App | (not surfaced) | Create and customize tribe group chats (Lightning-native messaging) | unclear | fulmo-2020-dec | https://wiki.fulmo.org/wiki/Challenges_December_2020 |
+| Sphinx Chat App | (not surfaced) | Create and customize tribe group chats (Lightning-native messaging) | bitcoin | fulmo-2020-dec | https://wiki.fulmo.org/wiki/Challenges_December_2020 |
 | TruckLovely | Tom Thompson | Truck routing and customer management SaaS product | unclear | consensus-building-blocks-2018 | https://devpost.com/software/trucklovely |
 | Zed | Mark Pereira | The next evolution of money from centralized to decentralized digital currency | unclear | consensus-building-blocks-2018 | https://devpost.com/software/zed |

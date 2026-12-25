@@ -9,22 +9,24 @@
 | organizer | Vinteum |
 | location | Brazil (hybrid, São Paulo) |
 | team | polichain (GitHub org) |
-| builders | polichain |
-| product_type | app, service |
+| builders | Turina7, paollacq, senderro |
+| product_type | web-app, demo |
 | categories | lightning, invoicing |
 | specs | bolt11 |
 | language | TypeScript (Next.js) |
 | source_code | https://github.com/polichain/ChatBTC |
-| description | Lets a user chat with an OpenAI-powered assistant by paying sats over Lightning per 5-message bundle, avoiding the signup-and-subscription model. |
-| ideas_matches | bitcoin-as-product-enabler |
+| description | Lets a user chat with a Gemini assistant that prices each reply at one sat per token and creates a Lightning invoice for it on a Lightspark node in third party custody, with the demo paying that invoice from a second Lightspark test node instead of the user's own wallet. |
+| ideas_matches | monetize-per-use |
 | link | https://github.com/polichain/ChatBTC |
 | origin_listing | https://eventornado.com/event/satshack |
 | last_activity | Built at SatsHack II (R$85K prize pool, 2024). Payment rails via Lightspark. Usage-based micropayment model, a clean demonstration of the "bitcoin removes the subscription wall" pattern. Repo last commits around the hackathon window; no sustained maintenance surfaced. |
-| license | (not surfaced) |
+| license | MIT (stated in README; no LICENSE file) |
 | status | dormant |
-| status_confidence | moderate |
+| status_confidence | high |
+| status_evidence | Last commit on main 2024-10-29 and latest deployments the same day; repo open; chatbtc.vercel.app still loads (2026-12-25) but rule 6 window has passed. |
+| status_checked | 2026-12-25 |
 | awards | none surfaced |
 | sources | https://github.com/polichain/ChatBTC (primary evidence that the product exists; README content dates to the SatsHack II hackathon window) |
-| notes | Secondary-source attribution only. Product is not in the SatsHack II gallery (10 submissions extracted via Claude-in-Chrome on 2026-04-18 by the audit pass). The Polichain team (Tiago Marinho) did participate at SatsHack II but submitted a different product, Private Bills (now indexed as a breadth row in the same masterlist section). ChatBTC may actually belong to ai4all-2023 (BOLT.FUN tournament, gallery URL source-dead) pending organizer data. Event attribution held as-is for now per 2026-04-19 audit review; re-key if BOLT.FUN data confirms ai4all-2023 as the correct home. |
-| first_added | pre-2026-04-20 |
-| last_analyzed | 2026-04-22 |
+| notes | The repo description reads SatsHack 2024. Product is not in the SatsHack II gallery (10 submissions extracted via Claude-in-Chrome on 2026-04-18 by the audit pass). The Polichain team (Tiago Marinho) did participate at SatsHack II but submitted a different product, Private Bills (now indexed as a breadth row in the same masterlist section). |
+| first_added | before 2026-04-20 |
+| last_analyzed | 2026-12-25 |
